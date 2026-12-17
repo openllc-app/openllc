@@ -43,4 +43,8 @@
 
 **完成标志**是每项义务都有适用性依据、期间、截止日、处理状态和证据位置。仍未确定的事项应列明下一次跟进日。
 
+## 在线继续
+
+[核对关联交易与申报范围](https://openllc.app/answers/federal/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=08_annual_guide) · [按已有公司进度开始](https://app.openllc.app/app/start/existing?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=08_annual_action)
+
 [← 资金回国](07-funds.md) · [目录](README.md) · [下一章 · 退出与归档 →](09-exit.md)

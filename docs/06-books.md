@@ -38,4 +38,8 @@
 - [ ] 按公司、产品和币种复核汇总，公共费用没有重复。
 - [ ] 导出当月报表并保存原始凭证，更新[所有人往来表](checklists.md)。
 
+## 在线继续
+
+[核对结算批次与银行实收](https://openllc.app/answers/settle/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=06_books_guide) · [在本机记录收支](https://app.openllc.app/app/finance?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=06_books_action)
+
 [← Stripe 收款](05-payments.md) · [目录](README.md) · [下一章 · 资金回国 →](07-funds.md)

@@ -1,5 +1,7 @@
 # 空白核对表
 
+[在线继续 · 查看六个免费工具](https://openllc.app/tools/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=docs_checklists)
+
 [返回目录](README.md) · [术语表](glossary.md)
 
 在本机复制需要的表格，另存到**仓库外的私人目录**。建议用短编号指向加密保存的凭证。不要在表中抄录完整税号、银行账号、证件号或验证码。GitHub 上显示的复选框供阅读，不会替你保存办理进度。

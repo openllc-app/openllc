@@ -1,5 +1,7 @@
 # 中英文术语速查
 
+[在线继续 · 查找术语对应的办理步骤](https://openllc.app/terms/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=docs_glossary)
+
 遇到表单先看字段属于谁。公司名称、个人姓名和品牌可能同时出现在同一页。下表用于定位问题，最终以该表本身的定义为准。
 
 ## 注册与治理

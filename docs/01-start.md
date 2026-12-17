@@ -37,4 +37,8 @@
 
 还没决定时，填写[业务概况表](checklists.md)。已经有公司可以直接看[企业开户](04-banking.md)或[支付接入](05-payments.md)。
 
+## 在线继续
+
+[核对 Stripe 支持范围](https://openllc.app/answers/assess/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_guide) · [做一次收款自查](https://app.openllc.app/tools/check?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_action)
+
 [返回目录](README.md) · [下一章 · Wyoming 自助注册 →](02-wyoming.md)

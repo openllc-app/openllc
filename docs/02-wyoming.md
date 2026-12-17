@@ -48,4 +48,8 @@
 
 取得正式结果后，记录法定名称、Filing ID、Initial Filing、实际生效日及登记状态。把签署的运营协议与草稿分开保存，另留成员、管理安排和实际出资凭证。以登记记录为依据安排[年报核对](08-annual.md)，再确认是否已有 EIN。
 
+## 在线继续
+
+[按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://app.openllc.app/tools/cost?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)
+
 [← 收款需求](01-start.md) · [目录](README.md) · [下一章 · EIN 与 SS-4 →](03-ein.md)

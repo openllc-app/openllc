@@ -41,4 +41,8 @@
 - 等待超过预期，先备好申请记录，再通过 IRS 官网公布的联系渠道查询。不要同时用多种渠道重复申请。
 - 收到分配通知后，核对公司名称和号码，安全保存原件。只有申请副本时，在清单上保留「等待回复」。
 
+## 在线继续
+
+[选择 EIN 申请方式](https://openllc.app/answers/prepare/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_guide) · [手动核对 SS-4 栏位](https://app.openllc.app/tools/ss4?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_action)
+
 [← 注册](02-wyoming.md) · [目录](README.md) · [下一章 · 企业开户 →](04-banking.md)

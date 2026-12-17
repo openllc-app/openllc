@@ -42,4 +42,8 @@
 
 **完成标志**是每一段交易都有可解释的事实、日期、金额和凭证。只按最终目标账户的实际入账汇总实收，中间账户留作核对。仍在审核或发生退汇时保留原记录和跟进编号。
 
+## 在线继续
+
+[核对付款依据和账户用途](https://openllc.app/answers/funds/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_guide) · [整理资金回国资料清单](https://app.openllc.app/tools/funds?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_action)
+
 [← 对账](06-books.md) · [目录](README.md) · [下一章 · 年度合规 →](08-annual.md)

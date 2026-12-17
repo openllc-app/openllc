@@ -1,5 +1,7 @@
 # 官方来源与勘误
 
+[在线继续 · 查看公开勘误与版本记录](https://openllc.app/updates/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=docs_sources)
+
 最近核对日期为 **2026 年 12 月 17 日**。链接可能变更。先确认域名、机构、受理业务和适用地区，再看生效日期或修订月份。准备提交时重新打开原始页面，旧版离线手册不会自动更新。
 
 ## 登记、代理与年报

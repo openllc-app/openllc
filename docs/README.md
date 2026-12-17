@@ -1,5 +1,7 @@
 # 美国单人 LLC 自助手册
 
+[在线继续 · 看看工作台如何使用](https://openllc.app/workbench/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=docs_readme)
+
 [项目首页](../README.md) · [办理清单](checklists.md) · [术语表](glossary.md) · [官方来源](sources.md)
 
 **建议从最早一个还没有结果的事项开始。** 如果公司已经成立，先拿出成立文件并查有没有申请过 EIN。已经提交的申请从回执开始跟进，避免重复办理。

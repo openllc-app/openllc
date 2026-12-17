@@ -32,4 +32,10 @@
 
 **完成标志**是每个涉及的机构均有独立结果或待跟进记录。不要以余额为零、已停止使用网站或本机清单打勾代替正式结果。
 
+## 在线继续
+
+[核对退出前的遗留事项](https://openllc.app/answers/close/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_guide) · [查看本机备份与恢复](https://app.openllc.app/app/backup?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_action)
+
+本机备份工具用于保存或读取 OpenLLC 中的记录，无法办理公司解散。
+
 [← 年度维护](08-annual.md) · [目录](README.md) · [复制核对表 →](checklists.md)

@@ -4,7 +4,15 @@
 
 面向中国独立开发者、数字游民和一人公司的美国 LLC 自助手册。以非美国居民在怀俄明州（Wyoming）新设普通单人 LLC 为主线，从判断是否需要公司开始，一直写到开户、收款、资金回国、年度维护和退出。
 
-[从头阅读](docs/README.md)　·　[下载手册 ZIP](https://github.com/openllc-app/openllc/archive/refs/heads/main.zip)　·　[复制办理清单](docs/checklists.md)　·　[在线知识库](https://openllc.app/guides/)
+[从头阅读](docs/README.md)　·　[下载手册 ZIP](https://github.com/openllc-app/openllc/archive/refs/heads/main.zip)　·　[复制办理清单](docs/checklists.md)　·　[在线知识库](https://openllc.app/guides/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_guides)
+
+## 从手册到自己的办理清单
+
+想按自己的情况逐项核对？选择起点，回答几个问题，就能在浏览器里生成个人行动方案。**无需注册**，可以跳过不确定的问题。
+
+[已有产品，先评估收款](https://app.openllc.app/app/start/pay?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_pay)　·　[准备注册美国公司](https://app.openllc.app/app/start/register?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_register)　·　[已有公司，继续办理](https://app.openllc.app/app/start/existing?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_existing)
+
+也可以[先看看在线工作台怎样使用](https://openllc.app/workbench/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_workbench)。上述链接只标记公开来源和入口，不会传入你的公司资料或本地表格。
 
 ## 你现在办到哪一步了？
 
@@ -30,13 +38,13 @@
 2. **业务实际在哪里开展？** 写下你的居住地、日常办公地点和客户所在地。把能证明每项事实的材料列在旁边。
 3. **哪个条件还不确定？** 对照 [Stripe 美国账户要求](https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US) 和[跨地区开户要求](https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US)。如果只有注册代理地址，先确认渠道是否接受你的实际安排，再决定是否付注册费。
 
-可以直接复制[一页业务概况](docs/checklists.md)，也可以[在线生成个人行动方案](https://app.openllc.app/app/start/pay)。成立 LLC 不保证银行开户或支付审核通过。
+可以直接复制[一页业务概况](docs/checklists.md)，也可以[在线生成个人行动方案](https://app.openllc.app/app/start/pay?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_example)。成立 LLC 不保证银行开户或支付审核通过。
 
 ## 离线阅读
 
 下载 ZIP 并解压，双击根目录的 `openllc-handbook.html`。无需安装依赖或登录账户，支持浏览器查找和打印为 PDF。也可以直接在 GitHub 阅读 `docs/` 中的 Markdown。
 
-| | 本仓库 | [OpenLLC Cloud](https://openllc.app/) |
+| | 本仓库 | [OpenLLC Cloud](https://openllc.app/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_cloud) |
 | --- | --- | --- |
 | 适合做什么 | 查阅流程、打印手册、复制空白核对表、提交勘误 | 搜索知识库、生成行动方案、跟踪任务、管理公司资料 |
 | 数据放在哪里 | 离线手册没有输入框和后台，不自动保存进度。你填写的副本由你保管 | 游客方案保存在当前浏览器，登录后可使用云端功能。详见[服务与数据说明](https://openllc.app/service/) |

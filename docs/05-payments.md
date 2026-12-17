@@ -34,4 +34,8 @@
 
 **完成标志**是能从真实订单追溯到银行入账，或能说清当前停在哪一步、由谁跟进。
 
+## 在线继续
+
+[查看美国账户申请条件](https://openllc.app/answers/stripe/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_guide) · [按现有收款情况生成清单](https://app.openllc.app/app/start/pay?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_action)
+
 [← 企业开户](04-banking.md) · [目录](README.md) · [下一章 · 记账与对账 →](06-books.md)

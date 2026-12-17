@@ -229,6 +229,29 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <h3>选择公司形式和州</h3>
 <p>本手册以单人 LLC 为例。若已有公司、有多名出资人、计划融资、在美国雇人或存放货物，先把持有关系与经营地点列出来，核实其他州的登记和税务事项。可从 <a href="https://legacy.sba.gov/business-guide/launch-your-business/register-your-business">SBA 的登记指引</a> 和 <a href="https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc">IRS 对 LLC 的分类说明</a>开始。</p>
 <p>决策时对比至少两个完整年度的支出。把设立费、支付处理费、注册代理、邮件服务、年报许可税、记账与专业服务分开。无法确认的项目保留为「待报价」，不要按零元计算。</p>
+<p>以 2026 税年普通 LLC 为例，先看设立与一次年度州费，另列代理、刷卡、加急和专业服务。实际经营地可能另有登记义务。</p>
+<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<thead>
+<tr>
+<th>州</th>
+<th>普通设立</th>
+<th>一次年度义务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>怀俄明州</td>
+<td><a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州费 100 美元</a></td>
+<td><a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">年报许可税</a>至少 60 美元，按适用资产复核，通常在成立周年所在月的 1 日到期</td>
+</tr>
+<tr>
+<td>特拉华州</td>
+<td><a href="https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf">州费 110 美元</a></td>
+<td><a href="https://corp.delaware.gov/alt-entitytaxinstructions/">年度税 400 美元</a>，通常在次年 6 月 1 日前缴清，普通 LLC 无需交该州公司注册部门的年度报告</td>
+</tr>
+</tbody>
+</table></div>
+<p>特拉华州年度税<a href="https://legis.delaware.gov/BillDetail?legislationId=143069">调整自 2026 年 1 月 1 日生效</a>。若投资人提到 Delaware Corporation，请重新确认实体形式。<a href="https://openllc.app/answers/wyoming-vs-delaware/">比较选州条件与跨州经营情形</a>。</p>
 <h3>离开本章前</h3>
 <ul>
 <li class="todo">□　已写明销售方、实际经营地和拟用结算账户。</li>
@@ -308,6 +331,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 </tbody>
 </table></div>
 <p>比较套餐时问清政府费用是否包含、代理续费价、是否默认加入年报代办、取消截止日，以及谁持有账户和申请原件。代理续费和州年报分开记，详见<a href="#annual">年度维护</a>。</p>
+<p>按最低许可税、两次网上刷卡的假设，设立和首次州年报共 102.40 + 61.44 = 163.84 美元。另加首期代理、代理续费、邮件和适用的税务服务。同一项费用不要既放进套餐又单独计算。<a href="https://openllc.app/answers/wyoming-llc-cost/">查看逐项预算和报价填写示例</a>。</p>
 <h3>4. 提交前最后一次核对</h3>
 <ul>
 <li class="todo">□　选择新设实体的正确类型。逐字符比对拟用名称和 LLC 后缀。</li>
@@ -470,6 +494,9 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <p><a href="#ein">← EIN</a> · <a href="#contents">目录</a> · <a href="#payments">下一章 · Stripe 收款 →</a></p>
 <p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="payments"><h2>05 · 接入 Stripe，核实第一笔付款</h2>
 <p>在这里把收款拆成三件事。支付渠道是否愿意为你处理这项业务，客户能否完成付款，以及结算款能否到达你的银行账户。每件事都应有单独的证据。</p>
+<h3>先确认谁把软件卖给客户</h3>
+<p>使用普通 Stripe Payments，通常由你的业务主体作为销售方。使用 <a href="https://www.paddle.com/help/start/intro-to-paddle/how-paddle-is-able-to-take-on-your-vat-and-tax-responsibilities">Paddle 转售模式</a>时，先向采购方确认能否接受平台开具的销售凭证。Stripe 也有独立的 <a href="https://docs.stripe.com/payments/managed-payments">Managed Payments</a> 服务，比较时分开核对。</p>
+<p>例如每月 100 笔订阅，每笔 20 美元，假设都是美国境内卡、无换汇退款。按 <a href="https://stripe.com/pricing">Stripe 美国公布价</a>测算，标准支付费为 88 美元，按量订阅计费再加 14 美元。按 <a href="https://www.paddle.com/pricing">Paddle Checkout 公布价</a>测算为 150 美元。以上仅比较所列费用，另查税务分工、地区限制和实际报价。<a href="https://openllc.app/answers/stripe-vs-paddle/">改用其他订单金额和笔数试算</a>。</p>
 <h3>开通前先核实账户地区</h3>
 <p>依据 <a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">Stripe 的美国账户说明</a>，用已注册的企业申请美国账户时要核实美国登记信息和主要业务实际开展地点。若拟开户地区和主要经营地区不同，应再对照<a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">跨地区条件</a>，核实当地实体、税号、实际地址、电话、证件、网站与结算银行要求。</p>
 <p><a href="https://docs.stripe.com/get-started/account/set-up">Stripe 账户设置文档</a>指出，正式激活后不能直接更改业务所属国家。在激活前确认地区，避免后续需要重新申请。</p>
@@ -638,6 +665,8 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <p>本人是境外公司的【真实身份】，拟因【真实业务原因】从该公司账户收到【币种和金额范围】。请问此类个人账户能否受理？需要哪些来源、双方关系及用途材料？如果后续汇往本人在内地的账户，还需提供哪些资料？</p>
 </blockquote>
 <p>分别向汇出行、香港银行和境内收款行确认各自涉及的环节。记录回复日期和受理渠道。即使香港账户与境内账户同名，也要保留最初公司的付款依据。不要借用他人的账户或额度。</p>
+<h4>银行都确认可以办理后，怎样比较成本？</h4>
+<p>固定同一笔本金、报价时点和最终收款币种。分开记录从本金扣除的费用和另付费用。若经香港收付，逐段记录银行回单和实际兑换价，避免把香港入账和最终实收重复相加。任一环节无法确认账户用途时，先停下核实。<a href="https://openllc.app/answers/china-transfer/">查看两条路径的询证问题与费用算例</a>。</p>
 <h3>境内入账和结汇</h3>
 <p><strong>收汇、账户入账和兑换人民币要分开询问。</strong> 先确认款项属于哪类业务、适用何种账户，再问能否结汇和要提交的证据。</p>
 <ul>

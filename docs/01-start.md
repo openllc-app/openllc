@@ -29,6 +29,15 @@
 
 决策时对比至少两个完整年度的支出。把设立费、支付处理费、注册代理、邮件服务、年报许可税、记账与专业服务分开。无法确认的项目保留为「待报价」，不要按零元计算。
 
+以 2026 税年普通 LLC 为例，先看设立与一次年度州费，另列代理、刷卡、加急和专业服务。实际经营地可能另有登记义务。
+
+| 州 | 普通设立 | 一次年度义务 |
+| --- | --- | --- |
+| 怀俄明州 | [州费 100 美元](https://sos.wyo.gov/Business/docs/BusinessFees.pdf) | [年报许可税](https://wyobiz.wyo.gov/Business/AnnualReport.aspx)至少 60 美元，按适用资产复核，通常在成立周年所在月的 1 日到期 |
+| 特拉华州 | [州费 110 美元](https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf) | [年度税 400 美元](https://corp.delaware.gov/alt-entitytaxinstructions/)，通常在次年 6 月 1 日前缴清，普通 LLC 无需交该州公司注册部门的年度报告 |
+
+特拉华州年度税[调整自 2026 年 1 月 1 日生效](https://legis.delaware.gov/BillDetail?legislationId=143069)。若投资人提到 Delaware Corporation，请重新确认实体形式。[比较选州条件与跨州经营情形](https://openllc.app/answers/wyoming-vs-delaware/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=decision_wyoming_vs_delaware)。
+
 ## 离开本章前
 
 - [ ] 已写明销售方、实际经营地和拟用结算账户。

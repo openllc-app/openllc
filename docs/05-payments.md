@@ -2,6 +2,12 @@
 
 在这里把收款拆成三件事。支付渠道是否愿意为你处理这项业务，客户能否完成付款，以及结算款能否到达你的银行账户。每件事都应有单独的证据。
 
+## 先确认谁把软件卖给客户
+
+使用普通 Stripe Payments，通常由你的业务主体作为销售方。使用 [Paddle 转售模式](https://www.paddle.com/help/start/intro-to-paddle/how-paddle-is-able-to-take-on-your-vat-and-tax-responsibilities)时，先向采购方确认能否接受平台开具的销售凭证。Stripe 也有独立的 [Managed Payments](https://docs.stripe.com/payments/managed-payments) 服务，比较时分开核对。
+
+例如每月 100 笔订阅，每笔 20 美元，假设都是美国境内卡、无换汇退款。按 [Stripe 美国公布价](https://stripe.com/pricing)测算，标准支付费为 88 美元，按量订阅计费再加 14 美元。按 [Paddle Checkout 公布价](https://www.paddle.com/pricing)测算为 150 美元。以上仅比较所列费用，另查税务分工、地区限制和实际报价。[改用其他订单金额和笔数试算](https://openllc.app/answers/stripe-vs-paddle/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=decision_stripe_vs_paddle)。
+
 ## 开通前先核实账户地区
 
 依据 [Stripe 的美国账户说明](https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US)，用已注册的企业申请美国账户时要核实美国登记信息和主要业务实际开展地点。若拟开户地区和主要经营地区不同，应再对照[跨地区条件](https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US)，核实当地实体、税号、实际地址、电话、证件、网站与结算银行要求。

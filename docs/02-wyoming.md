@@ -35,6 +35,8 @@
 
 比较套餐时问清政府费用是否包含、代理续费价、是否默认加入年报代办、取消截止日，以及谁持有账户和申请原件。代理续费和州年报分开记，详见[年度维护](08-annual.md)。
 
+按最低许可税、两次网上刷卡的假设，设立和首次州年报共 102.40 + 61.44 = 163.84 美元。另加首期代理、代理续费、邮件和适用的税务服务。同一项费用不要既放进套餐又单独计算。[查看逐项预算和报价填写示例](https://openllc.app/answers/wyoming-llc-cost/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=decision_wyoming_llc_cost)。
+
 ## 4. 提交前最后一次核对
 
 - [ ] 选择新设实体的正确类型。逐字符比对拟用名称和 LLC 后缀。

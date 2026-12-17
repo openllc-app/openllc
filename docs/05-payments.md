@@ -20,6 +20,8 @@
 
 如果一家公司经营两款产品，给每个产品单独留存网址、定价、交付及退款规则。提交公司层面的业务介绍时，明确说明本次收款覆盖哪些产品。
 
+订阅产品可按[定价、取消与退款示例](https://openllc.app/answers/stripe-website/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_stripe_website)走一遍客户流程。多个产品另查[销售主体、品牌和账户如何对应](https://openllc.app/answers/stripe-accounts/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_stripe_accounts)及 [Stripe 多账户说明](https://docs.stripe.com/get-started/account/multiple-accounts)。
+
 ## 如何记录第一笔真实交易
 
 | 里程碑 | 需要的证据 | 常见误判 |
@@ -33,6 +35,11 @@
 如果客户已付款而银行还没有入账，先查款项是否仍在支付平台余额中、是否已生成结算、是否有退款或限制通知。保留原订单，不要要求客户为同一笔成功交易再次付款。
 
 **完成标志**是能从真实订单追溯到银行入账，或能说清当前停在哪一步、由谁跟进。
+
+## 没到账，先确认谁在等钱
+
+- **商家在等银行入账**。找到 Payout 批次，按净额和预计到账日查流水。需要银行追查时，查看 [Stripe 的 Trace ID 说明](https://docs.stripe.com/payouts/trace-id)和[结算状态排查步骤](https://openllc.app/answers/stripe-payout/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_stripe_payout)。
+- **客户在等银行卡退款**。查原扣款是否已经撤销，再看退款详情里有没有 ARN 等银行参考号。参见 [Stripe 退款说明](https://docs.stripe.com/refunds)和[给客户的回复示例](https://openllc.app/answers/stripe-refund/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_stripe_refund)。
 
 ## 在线继续
 

@@ -48,6 +48,12 @@
 
 取得正式结果后，记录法定名称、Filing ID、Initial Filing、实际生效日及登记状态。把签署的运营协议与草稿分开保存，另留成员、管理安排和实际出资凭证。以登记记录为依据安排[年报核对](08-annual.md)，再确认是否已有 EIN。
 
+### 对方另要 Certificate of Good Standing 怎么办？
+
+[州务卿在线服务](https://wyobiz.wyo.gov/Business/Default.aspx)提供免费打印和核验。打开[证书页面](https://wyobiz.wyo.gov/Business/ViewCertificate.aspx)，生成新证书时，在 Generate 区输入公司的 Filing ID。已有证书要验真时，在 Validate 区输入文件上的 Certificate ID。先核对收件方要求的文件名称和出具日期，再决定是否需要重新生成。
+
+[查看查号、下载和核验步骤](https://openllc.app/answers/good-standing/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_good_standing)
+
 ## 在线继续
 
 [按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://app.openllc.app/tools/cost?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)

@@ -22,6 +22,10 @@ Mercury 的 [Getting an EIN](https://support.mercury.com/hc/en-us/articles/28771
 
 如果页面还问美国业务、资金来源、预期交易量或账户用途，应分项回答。只有计划时写明是计划，用可解释的假设估算。不要把示例中的价格或客户当作自己的事实。
 
+### 住家办公，地址证明该查哪几个字段？
+
+按 [Mercury 地址核验说明](https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address)核对姓名、地址和日期。银行或水电账单应在最近 90 天内，租约等有期限的文件须当前有效。不要交手机截图。遇到中文地址转写差异，保留原件并先询问翻译要求。[查看地址材料示例和英文询问方式](https://openllc.app/answers/mercury-address/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_mercury_address)。
+
 ## 收到补件请求
 
 | 通知在问什么 | 先核对 | 需要避免 |

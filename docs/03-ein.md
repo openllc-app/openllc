@@ -41,6 +41,8 @@
 - 等待超过预期，先备好申请记录，再通过 IRS 官网公布的联系渠道查询。不要同时用多种渠道重复申请。
 - 收到分配通知后，核对公司名称和号码，安全保存原件。只有申请副本时，在清单上保留「等待回复」。
 
+如果开户机构要求提供 EIN 证明，先确认它接受哪些文件。符合条件的申请人可在 IRS 企业税务账户查找数字版 CP 575，也可由有权人通过上述 IRS 入口请求 Letter 147C。[查看原通知遗失后的处理步骤](https://openllc.app/answers/received/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_received)。
+
 ## 在线继续
 
 [选择 EIN 申请方式](https://openllc.app/answers/prepare/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_guide) · [手动核对 SS-4 栏位](https://app.openllc.app/tools/ss4?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_action)

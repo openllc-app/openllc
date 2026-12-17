@@ -10,9 +10,9 @@
 
 想按自己的情况逐项核对？选择起点，回答几个问题，就能在浏览器里生成个人行动方案。**无需注册**，可以跳过不确定的问题。
 
-[已有产品，先评估收款](https://app.openllc.app/app/start/pay?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_pay)　·　[准备注册美国公司](https://app.openllc.app/app/start/register?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_register)　·　[已有公司，继续办理](https://app.openllc.app/app/start/existing?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_existing)
+[已有产品，先评估收款](https://openllc.app/start/pay/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_pay)　·　[准备注册美国公司](https://openllc.app/start/register/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_register)　·　[已有公司，继续办理](https://openllc.app/start/existing/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_existing)
 
-也可以[先看看在线工作台怎样使用](https://openllc.app/workbench/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_workbench)。上述链接只标记公开来源和入口，不会传入你的公司资料或本地表格。
+需要持续管理公司，可以[进入工作台](https://app.openllc.app/)。也可以[先了解免费方案和工作台的区别](https://openllc.app/workbench/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_workbench)。上述链接只标记公开来源和入口，不会传入你的公司资料或本地表格。
 
 ## 你现在办到哪一步了？
 
@@ -38,7 +38,7 @@
 2. **业务实际在哪里开展？** 写下你的居住地、日常办公地点和客户所在地。把能证明每项事实的材料列在旁边。
 3. **哪个条件还不确定？** 对照 [Stripe 美国账户要求](https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US) 和[跨地区开户要求](https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US)。如果只有注册代理地址，先确认渠道是否接受你的实际安排，再决定是否付注册费。
 
-可以直接复制[一页业务概况](docs/checklists.md)，也可以[在线生成个人行动方案](https://app.openllc.app/app/start/pay?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_example)。成立 LLC 不保证银行开户或支付审核通过。
+可以直接复制[一页业务概况](docs/checklists.md)，也可以[在线生成个人行动方案](https://openllc.app/start/pay/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=readme_example)。成立 LLC 不保证银行开户或支付审核通过。
 
 ## 离线阅读
 
@@ -54,7 +54,7 @@
 
 ## 勘误与适用范围
 
-最近核对日期为 **2026 年 12 月 17 日**。欢迎按[贡献说明](CONTRIBUTING.md)提交官方页面变化、表格修订和流程卡点。涉及个人资料的问题请通过[私密支持入口](https://app.openllc.app/app/support)联系，或写信至 [hello@openllc.app](mailto:hello@openllc.app)。
+最近核对日期为 **2026 年 12 月 17 日**。欢迎按[贡献说明](CONTRIBUTING.md)提交官方页面变化、表格修订和流程卡点。涉及个人资料的问题请通过[私密支持入口](https://app.openllc.app/support)联系，或写信至 [hello@openllc.app](mailto:hello@openllc.app)。
 
 本手册提供一般性信息和材料整理方法。多人持有、公司税务分类选择、美国雇员或库存、涉及多个州、收到税务通知等情形需要另行判断。具体法律、税务、外汇及开户问题，请向对应机构或具备相应资质的专业人士确认。
 

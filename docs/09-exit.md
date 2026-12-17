@@ -34,7 +34,7 @@
 
 ## 在线继续
 
-[核对退出前的遗留事项](https://openllc.app/answers/close/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_guide) · [查看本机备份与恢复](https://app.openllc.app/app/backup?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_action)
+[核对退出前的遗留事项](https://openllc.app/answers/close/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_guide) · [查看本机备份与恢复](https://openllc.app/tools/backup/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_action)
 
 本机备份工具用于保存或读取 OpenLLC 中的记录，无法办理公司解散。
 

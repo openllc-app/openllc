@@ -48,6 +48,6 @@
 
 ## 在线继续
 
-[核对付款依据和账户用途](https://openllc.app/answers/funds/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_guide) · [整理资金回国资料清单](https://app.openllc.app/tools/funds?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_action)
+[核对付款依据和账户用途](https://openllc.app/answers/funds/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_guide) · [整理资金回国资料清单](https://openllc.app/tools/funds/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_action)
 
 [← 对账](06-books.md) · [目录](README.md) · [下一章 · 年度合规 →](08-annual.md)

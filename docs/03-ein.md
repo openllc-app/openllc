@@ -45,6 +45,6 @@
 
 ## 在线继续
 
-[选择 EIN 申请方式](https://openllc.app/answers/prepare/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_guide) · [手动核对 SS-4 栏位](https://app.openllc.app/tools/ss4?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_action)
+[选择 EIN 申请方式](https://openllc.app/answers/prepare/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_guide) · [手动核对 SS-4 栏位](https://openllc.app/tools/ss4/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_action)
 
 [← 注册](02-wyoming.md) · [目录](README.md) · [下一章 · 企业开户 →](04-banking.md)

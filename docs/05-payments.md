@@ -49,6 +49,6 @@
 
 ## 在线继续
 
-[查看美国账户申请条件](https://openllc.app/answers/stripe/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_guide) · [按现有收款情况生成清单](https://app.openllc.app/app/start/pay?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_action)
+[查看美国账户申请条件](https://openllc.app/answers/stripe/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_guide) · [按现有收款情况生成清单](https://openllc.app/start/pay/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_action)
 
 [← 企业开户](04-banking.md) · [目录](README.md) · [下一章 · 记账与对账 →](06-books.md)

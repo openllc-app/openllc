@@ -58,6 +58,6 @@
 
 ## 在线继续
 
-[按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://app.openllc.app/tools/cost?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)
+[按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://openllc.app/tools/cost/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)
 
 [← 收款需求](01-start.md) · [目录](README.md) · [下一章 · EIN 与 SS-4 →](03-ein.md)

@@ -41,6 +41,6 @@ Mercury 的 [Getting an EIN](https://support.mercury.com/hc/en-us/articles/28771
 
 ## 在线继续
 
-[核对开户资格与材料](https://openllc.app/answers/mercury/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=04_banking_guide) · [起草英文业务简介](https://app.openllc.app/tools/intro?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=04_banking_action)
+[核对开户资格与材料](https://openllc.app/answers/mercury/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=04_banking_guide) · [起草英文业务简介](https://openllc.app/tools/intro/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=04_banking_action)
 
 [← EIN](03-ein.md) · [目录](README.md) · [下一章 · Stripe 收款 →](05-payments.md)

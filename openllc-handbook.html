@@ -138,20 +138,20 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <p><a href="#license">MIT 许可证</a> · 政府表格和第三方资料按各自发布方的条款使用。</p>
 <p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="contents"><h2>美国单人 LLC 自助手册</h2>
 <p><a href="https://openllc.app/workbench/">在线继续 · 看看工作台如何使用</a></p>
-<p><a href="#start">项目首页</a> · <a href="#checklists">办理清单</a> · <a href="#glossary">术语表</a> · <a href="#sources">官方来源</a></p>
+<p><a href="https://github.com/openllc-app/openllc">项目首页</a> · <a href="#checklists">办理清单</a> · <a href="#glossary">术语表</a> · <a href="#sources">官方来源</a></p>
 <p><strong>建议从最早一个还没有结果的事项开始。</strong> 如果公司已经成立，先拿出成立文件并查有没有申请过 EIN。已经提交的申请从回执开始跟进，避免重复办理。</p>
-<h3>三条阅读路线</h3>
-<h4>准备注册</h4>
+<h2>三条阅读路线</h2>
+<h3>准备注册</h3>
 <p><a href="#choose">01 收款需求与选州</a> → <a href="#wyoming">02 Wyoming 自助注册</a> → <a href="#ein">03 EIN</a></p>
 <p>先取得渠道对关键条件的答复，再决定是否注册。州登记完成后，当天就记录年报月份和第一笔出资或垫付，不用等到开始收款。</p>
-<h4>正在办理</h4>
+<h3>正在办理</h3>
 <p><a href="#ein">03 EIN 与传真</a> → <a href="#bank">04 企业开户与补件</a> → <a href="#payments">05 Stripe 接入</a></p>
 <p>等待期间可以准备证明材料和产品网站。为每次提交分别留存副本、时间、编号和下一次跟进日期。页面显示「已发送」时，先不要勾选「已获批」。</p>
-<h4>已有公司</h4>
+<h3>已有公司</h3>
 <p><a href="#books">06 记账与对账</a> → <a href="#funds">07 资金回国</a> → <a href="#annual">08 年度合规</a> → <a href="#exit">09 退出与归档</a></p>
 <p>将公司、产品和个人分开记录。准备开新产品时，先判断能否复用现有主体。考虑停业时，先核对尚未履行的客户承诺和应保留的资料。</p>
-<h3>给自己留一份办理记录</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>给自己留一份办理记录</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>状态</th>
@@ -159,8 +159,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>下一步</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>准备中</td>
 <td>一份有待核实项的草稿</td>
 <td>补齐证据，核对最新说明</td>
@@ -180,15 +179,17 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>与本公司对应的正式结果</td>
 <td>保存原件，记录下一项责任和日期</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>若你平时使用 Git 管理文档，请把<a href="#checklists">空白记录表</a>复制到仓库外再填写。这里的勾选只供自己核对，不能替代外部办理或申报。</p>
 <p><a href="#choose">从收款需求开始 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="choose"><h2>01 · 先确认收款需求，再决定是否注册</h2>
+<h2>分题阅读</h2>
+<p>每章末尾的「本章问答」链接到可独立阅读和修订的<a href="#contents">专题原稿</a>。问题、示例和参考链接放在同一篇 Markdown 中。需要查表时可打开<a href="#ref-intro">补充参考</a>和<a href="#glossary">术语表</a>。参与修订前请阅读<a href="https://github.com/openllc-app/openllc/blob/main/CONTRIBUTING.md">贡献说明</a>。</p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="choose"><h2>01 · 先确认收款需求，再决定是否注册</h2>
 <p><strong>本章要做完的事</strong>是写下一项有依据的决定。可以沿用现有主体、继续评估新公司，也可以先暂停申请。美国客户、美元定价、美国银行账户和美国公司是四个独立条件。</p>
-<h3>先用一张订单还原业务</h3>
+<h2>先用一张订单还原业务</h2>
 <p>假设你在中国开发一款面向设计师的排期工具，每月收费 12 美元。先写下客户从哪里找到产品、谁与客户签约、谁收款、由谁提供退款。已有平台代收时，查看合同和客户收据上的销售方，再判断换渠道后哪些责任要由自己承担。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>要回答的问题</th>
@@ -196,8 +197,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>容易混淆的地方</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>谁是法律上的销售方？</td>
 <td>服务协议、收据、合同</td>
 <td>网站品牌和销售方可能不同</td>
@@ -217,20 +217,19 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>户名、币种、银行所在地区和支持的账户类型</td>
 <td>能接收转账不代表支付渠道接受这个账户</td>
 </tr>
-</tbody>
-</table></div>
-<h3>先验证最难满足的条件</h3>
+</tbody></table></div>
+<h2>先验证最难满足的条件</h2>
 <p>以 Stripe 为例，按顺序查看<a href="https://stripe.com/global">支持地区</a>、<a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">美国账户条件</a>、<a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">跨地区申请要求</a>和<a href="https://stripe.com/legal/restricted-businesses">受限业务</a>。对于不明确的情况，先说明事实，再请渠道确认。</p>
 <p>可以复制下面的问题，把方括号替换成实际情况。</p>
 <blockquote>
 <p>I live in [country or region] and operate [product] from [location]. My customers are mainly in [markets]. I am considering a single-member LLC in Wyoming. Which business address, identity and payout account documents would you accept for this setup?</p>
 </blockquote>
 <p>不要用虚构的美国办公室、员工或交易来补齐申请。若无法提供某项证明，询问是否有适用的替代材料，保留答复日期和适用条件。</p>
-<h3>选择公司形式和州</h3>
+<h2>选择公司形式和州</h2>
 <p>本手册以单人 LLC 为例。若已有公司、有多名出资人、计划融资、在美国雇人或存放货物，先把持有关系与经营地点列出来，核实其他州的登记和税务事项。可从 <a href="https://legacy.sba.gov/business-guide/launch-your-business/register-your-business">SBA 的登记指引</a> 和 <a href="https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc">IRS 对 LLC 的分类说明</a>开始。</p>
 <p>决策时对比至少两个完整年度的支出。把设立费、支付处理费、注册代理、邮件服务、年报许可税、记账与专业服务分开。无法确认的项目保留为「待报价」，不要按零元计算。</p>
 <p>以 2026 税年普通 LLC 为例，先看设立与一次年度州费，另列代理、刷卡、加急和专业服务。实际经营地可能另有登记义务。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>州</th>
@@ -238,8 +237,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>一次年度义务</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>怀俄明州</td>
 <td><a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州费 100 美元</a></td>
 <td><a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">年报许可税</a>至少 60 美元，按适用资产复核，通常在成立周年所在月的 1 日到期</td>
@@ -249,28 +247,28 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td><a href="https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf">州费 110 美元</a></td>
 <td><a href="https://corp.delaware.gov/alt-entitytaxinstructions/">年度税 400 美元</a>，通常在次年 6 月 1 日前缴清，普通 LLC 无需交该州公司注册部门的年度报告</td>
 </tr>
-</tbody>
-</table></div>
-<p>特拉华州年度税<a href="https://legis.delaware.gov/BillDetail?legislationId=143069">调整自 2026 年 1 月 1 日生效</a>。若投资人提到 Delaware Corporation，请重新确认实体形式。<a href="https://openllc.app/answers/wyoming-vs-delaware/">比较选州条件与跨州经营情形</a>。</p>
-<h3>离开本章前</h3>
+</tbody></table></div>
+<p>特拉华州年度税<a href="https://legis.delaware.gov/BillDetail?legislationId=143069">调整自 2026 年 1 月 1 日生效</a>。若投资人提到 Delaware Corporation，请重新确认实体形式。<a href="#answer-wyoming-vs-delaware">比较选州条件与跨州经营情形</a>。</p>
+<h2>离开本章前</h2>
 <ul>
-<li class="todo">□　已写明销售方、实际经营地和拟用结算账户。</li>
-<li class="todo">□　已核对产品是否受限制，至少记录一个具体的准入问题及其答复。</li>
-<li class="todo">□　已明确为什么需要新公司，或为什么暂时继续使用现有安排。</li>
+<li><input type="checkbox" disabled=""> 已写明销售方、实际经营地和拟用结算账户。</li>
+<li><input type="checkbox" disabled=""> 已核对产品是否受限制，至少记录一个具体的准入问题及其答复。</li>
+<li><input type="checkbox" disabled=""> 已明确为什么需要新公司，或为什么暂时继续使用现有安排。</li>
 </ul>
 <p>还没决定时，填写<a href="#checklists">业务概况表</a>。已经有公司可以直接看<a href="#bank">企业开户</a>或<a href="#payments">支付接入</a>。</p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/assess/">核对 Stripe 支持范围</a> · <a href="https://openllc.app/tools/check/">做一次收款自查</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-assess">核对 Stripe 支持范围</a> · <a href="https://openllc.app/tools/check/">做一次收款自查</a></p>
 <p><a href="#contents">返回目录</a> · <a href="#wyoming">下一章 · Wyoming 自助注册 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="wyoming"><h2>02 · 在 Wyoming 自主注册单人 LLC</h2>
+<section id="answer-assess"><h3>中国独立开发者接入 Stripe，一定要注册美国公司吗？</h3><p>先看现有销售主体所在地区、业务类型和结算银行是否符合 Stripe 条件。仅凭客户在美国、按美元收费或已有收入，无法判断是否需要新增美国公司。</p><small>Stripe · 以当前账户页面为准 · 2026-12-17.2</small><h4>一张订单上出现了哪几个名字？</h4><p>找一张订单、客户账单和银行入账单。分别抄下销售方的法定名称、用户看到的产品名和收款账户持有人。品牌与公司名称不一致时，准备官网页脚、合同或商号登记说明两者关系。</p><h4>先核地区，再核产品能否受理</h4><p>分别记录本人居住地、实际经营地、公司注册地和申请账户地区。先查 Stripe 支持地区，再按产品实际功能查受限业务清单。美国客户、美元定价或持有美国 LLC 都不能单独证明符合美国账户条件。</p><h4>什么时候先停下来问 Stripe？</h4><p>若已有主体可以申请，先核对网站和结算银行。如果打算在主要经营地之外开户，请列出当地实体、实体地址、税号、电话、证件及银行账户的缺口。存在无法满足的要求时，先向 Stripe 说明实际情况，确认后再支付注册或代理费用。</p><p><a href="https://stripe.com/global">Stripe · 支持地区</a> · <a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">Stripe · 美国账户要求</a> · <a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">Stripe · 跨地区开户条件</a> · <a href="https://stripe.com/legal/restricted-businesses">Stripe · 禁止和受限业务</a></p></section><section id="answer-stripe-vs-paddle"><h3>独立开发者卖 SaaS，Stripe 和 Paddle 怎么选？</h3><p>先确认谁向客户销售软件、谁处理销售税和退款，再看费率。希望用自己的主体直接销售，可先评估 Stripe Payments。希望由平台作为记录商户转售软件，可先评估 Paddle。两边都要核实地区、业务和结算资格。</p><small>自营数字产品 · 美国 Stripe 标准卡价与 Paddle Checkout 公布价示例 · 美元 · 2026-12-17.1</small><h4>先让一笔真实订单帮你选模式</h4><p>设想企业客户采购年费软件，要求合同、发票与收款方名称一致。先问采购部门是否接受平台作为转售方。若要求直接向你的公司付款，就先确认该公司能否签约、收款及履行税务责任。个人用户自助订阅则要重点检查结账、账单名称、取消和售后。</p><blockquote>记录商户（Merchant of Record，MoR）指在交易中承担销售方职责的一方。Stripe 另有 Managed Payments 提供 MoR 服务，适用条件与价格另查。下表只比较普通 Payments 和 Paddle 的转售模式。</blockquote><h4>两种方案，哪些工作还要自己做？</h4><p>Paddle 作为转售方处理其覆盖交易的销售税和增值税。用普通 Stripe Payments 时，销售方要安排适用的税务登记、计算、申报与缴纳。两种方案下都要交付产品、核对平台结算单，并另外处理自身的记账、所得税和公司维护。</p><div class="table" tabindex="0"><table><thead><tr><th>要核对的事</th><th>Stripe Payments</th><th>Paddle</th></tr></thead><tbody><tr><td>交易销售方</td><td>你的业务主体</td><td>Paddle 转售</td></tr><tr><td>交易间接税</td><td>你安排，可另选工具</td><td>平台处理覆盖的交易</td></tr><tr><td>客户支持</td><td>自行安排交易与产品支持</td><td>平台提供买家交易支持，产品仍由你负责</td></tr><tr><td>对账起点</td><td>付款与结算批次</td><td>平台交易与结算单</td></tr></tbody></table></div><h4>同样每月收 100 笔，每笔 20 美元，要付多少？</h4><p>假设交易均成功，以美元结算，客户使用美国境内卡，计费基数合计 2,000 美元。美国 Stripe Payments 按 2.9% 加每笔 0.30 美元，合计 88 美元。另使用按量计价的 Stripe Billing 收订阅费，按订阅额的 0.7% 再计 14 美元。Paddle Checkout 按 5% 加每笔 0.50 美元，合计 150 美元。</p><blockquote>此例两种订阅方案相差 48 美元。如果每月自行处理额外事务用去 3 小时，按每小时 20 美元估算就是 60 美元。只有确实能省下这些工作时，才把这笔时间成本放进比较。</blockquote><h4>这笔差价没有算进哪些费用？</h4><p>拿最近一个月的数据，分开统计本地卡、国际卡、不同币种和退款。上例不含国际卡附加费、换汇、税款、额外税务产品、争议、退款、跨境结算和自定义费率。核实实际计费基数和订单币种后再比。Paddle 对低于 10 美元的产品建议另行询价。</p><h4>付注册费或切换渠道之前，先做一轮核验</h4><p>分别核实主体所在地、实际运营地、产品限制、身份与网站审核、可用结算银行和周期。把产品网址、目标市场及真实主体提交给拟使用的平台确认。用沙盒演练订阅、取消、退款与续费失败，确认能导出对账数据。已有订阅时先确认合同和支付方式能否迁移，切换前防止重复扣费。</p><blockquote>向平台问「我的销售主体在 ___，团队实际在 ___，向 ___ 的用户卖 ___。能否用现有主体申请并结算至 ___ 的同名账户？收据上显示谁，取消与退款分别由谁处理？」</blockquote><p><a href="https://stripe.com/pricing">Stripe · 美国卡支付与订阅计费</a> · <a href="https://www.paddle.com/pricing">Paddle · Checkout 定价与服务范围</a> · <a href="https://www.paddle.com/help/start/intro-to-paddle/how-paddle-is-able-to-take-on-your-vat-and-tax-responsibilities">Paddle · 转售模式与交易税</a> · <a href="https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle">Paddle · 地区限制</a> · <a href="https://www.paddle.com/help/start/account-verification/what-is-account-verification">Paddle · 账户申请审核</a> · <a href="https://docs.stripe.com/payments/managed-payments">Stripe · Managed Payments 与普通支付的职责区别</a> · <a href="https://stripe.com/global">Stripe · 支持地区</a> · <a href="https://stripe.com/legal/restricted-businesses">Stripe · 禁止和受限业务</a></p></section><section id="answer-path"><h3>注册公司前，怎样判断还缺哪些资料？</h3><p>用一页资料把业务、经营地点和渠道要求对上。先比较继续用现有主体、另设公司和暂缓申请三种选择。</p><small>主体与选州自查 · 收款条件以 Stripe 为例 · 2026-12-17.1</small><h4>先写清楚谁付钱、买什么、怎样交付</h4><p>用一个真实产品做样本，记下网址、客户类型、收费币种与周期、交付方式、客服和退款入口。再列预计每月交易笔数、客单价及主要市场，明确区分已有流水与预测。</p><h4>选州前先核对业务在哪里发生</h4><p>列出实际办公地点、员工和库存所在州。若与拟注册州不同，请先向相关州核实额外登记和持续维护要求。比较注册、代理、年报、会计及退出成本，其他州不要沿用 Wyoming 的金额或日期。</p><h4>怎样得到一个可以执行的结论？</h4><p>在每项条件旁写明已满足、待补材料或待向机构确认。若开户行要求的地址、业务或人员证明无法提供，先保留机构回复。确认主体形式和州之后，再选择自行提交或购买服务。</p><p><a href="https://docs.stripe.com/get-started/account/set-up">Stripe · 账户设置与业务验证</a> · <a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">Stripe · 跨地区开户条件</a></p></section><section id="answer-wyoming-vs-delaware"><h3>Wyoming 和 Delaware 怎么选？美国单人 LLC 的州费与维护对比</h3><p>若两州都适合你的业务，只比较普通 LLC 设立和一次最低年度州费，怀俄明州合计 160 美元，特拉华州 510 美元。两地设立费只差 10 美元，主要差在以后每年的支出。先确认实际经营州和实体类型，再比较这笔钱。</p><small>普通美国本土 LLC · 2026 税年口径 · 不含公司制企业与系列 LLC · 2026-12-17.1</small><h4>先排除需要在第三个州登记的情况</h4><p>写出团队实际办公、雇员常驻和存货所在地。如果准备在某州长期开展业务，先向该州登记部门核实是否需要办理外州企业登记（foreign qualification），另向税务部门确认纳税义务。原设立州和经营州可能分别有持续费用。</p><blockquote>例如开发者在上海远程交付软件，后来准备在美国另一个州聘用全职员工。签约前先把该州的登记、雇佣和年度成本加入比较，再决定注册在哪个州。</blockquote><h4>用同一范围比较两州的 LLC 费用</h4><p>以下按一次普通设立及其后一次年度义务列示，单位为美元。为方便比较，表内排除刷卡、加急、证书、注册代理、税务服务和其他州的费用。怀俄明州按最低许可税展示，实际金额随适用资产变化。</p><div class="table" tabindex="0"><table><thead><tr><th>项目</th><th>怀俄明州 WY</th><th>特拉华州 DE</th></tr></thead><tbody><tr><td>设立费</td><td>100</td><td>110</td></tr><tr><td>年度州费</td><td>最低 60</td><td>400</td></tr><tr><td>两项合计</td><td>最低 160</td><td>510</td></tr><tr><td>年度手续</td><td>年报及许可税</td><td>缴年度税</td></tr><tr><td>通常到期</td><td>成立周年所在月的 1 日</td><td>次年 6 月 1 日</td></tr></tbody></table></div><blockquote>怀俄明州的许可税按州内适用资产乘 0.0002 与 60 美元取高。按 40 万美元适用资产算，年度许可税为 80 美元，此时两项州费合计为 180 美元。</blockquote><h4>为什么有的 Delaware 攻略还写 300 美元？</h4><p>特拉华州已签署的调费法案将普通 LLC 年度税从 300 调至 400 美元，年度税调整自 2026 年 1 月 1 日生效。2026 税年通常最迟于 2027 年 6 月 1 日支付。普通 LLC 无需向该州公司注册部门交年度报告，仍要缴年度税。不要套用 Corporation 的申报表和日期。</p><blockquote>特拉华州按该年内是否存在有效登记判断，年度税不按月份折算。若公司在 2026 年 12 月成立并生效，也要为该年度留足 400 美元。处理往年欠款时按相应税年向州政府查账。</blockquote><h4>哪种情况值得继续比较特拉华州？</h4><p>两州都要安排符合要求的注册代理。若你独自经营订阅产品，没有额外经营州要求，也没有合同指定设立州，可以先用 Wyoming 做低成本预算。若合伙安排、现有合同或投资条款提到 Delaware，先问清要求的是 Delaware LLC 还是 Corporation。若要求发行公司股票，暂停套用本页的 LLC 比价。</p><h4>付款前，把决定写成三句话</h4><p>写下实际经营地点和需要额外登记的州、选择这种公司形式的原因、两年内要承担的费用与日期。若收款是最紧迫的目标，再核实支付渠道对主体、实际经营地和银行的要求。选择注册州本身不能解决收款资格问题。</p><blockquote>可复制「我在 ___ 开展业务，另需核实 ___ 州的登记。合同要求的实体类型是 ___。选择 ___ 州后，首笔支出为 ___，下次州级义务到期日为 ___。」</blockquote><p><a href="https://corp.delaware.gov/alt-entitytaxinstructions/">特拉华州 · LLC 年度税、到期日和适用期间</a> · <a href="https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf">特拉华州 · LLC 设立表和费用（PDF）</a> · <a href="https://legis.delaware.gov/BillDetail?legislationId=143069">特拉华州议会 · 年度税调整与生效日期</a> · <a href="https://corp.delaware.gov/howtoform/">特拉华州 · 设立和注册代理要求</a> · <a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州务卿 · 设立费与年报许可税（PDF）</a> · <a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">怀俄明州州务卿 · 年报说明</a> · <a href="https://sos.wyo.gov/Business/CommercialRegAgent.aspx">州务卿 · 商业注册代理</a> · <a href="https://legacy.sba.gov/business-guide/launch-your-business/register-your-business">美国小企业管理局 · 跨州登记</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="wyoming"><h2>02 · 在 Wyoming 自主注册单人 LLC</h2>
 <p>适用于在怀俄明州新设的普通 LLC，只有一名成员。已在别处设立、准备到 Wyoming 登记经营的实体，或 Series LLC、DAO 等特殊类型，请先确认应走的程序。</p>
-<h3>1. 查名并确认提交方式</h3>
+<h2>1. 查名并确认提交方式</h2>
 <p>打开 <a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz 企业查询</a>。先搜拟用全名，再去掉后缀搜核心词，检查相近名称和不同拼写。准备一个备选名称。名称要包含州认可的实体标识，例如 LLC。</p>
 <p>查不到同名记录不能保证名称获准。提交前再看 <a href="https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx">WyoBiz 网上登记说明</a>。当前页面提示，以字母 A 开头的名称需走纸质人工审核。遇到该类限制时，不要为了绕过页面提示反复创建申请。</p>
-<h3>2. 确认代理和地址</h3>
+<h2>2. 确认代理和地址</h2>
 <p>通过<a href="https://sos.wyo.gov/Business/CommercialRegAgent.aspx">州务卿的注册代理资料</a>核对资格。要求代理提供法定名称、州内实际街道和套间号、书面同意文件、服务清单和续费条件。与代理确认是否接收税务来函、普通信件和快递，扫描、转寄或保留原件怎么收费。</p>
 <p>拿出 <a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf">Articles of Organization 及代理同意书原表</a>，将三种地址分栏核对。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>原表</th>
@@ -278,8 +276,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>核对方法</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>第 3 项 · Registered Agent</td>
 <td>注册代理名称与 Wyoming 实际地址</td>
 <td>对照代理提供的资料，不能只写邮政信箱或投递箱</td>
@@ -294,72 +291,69 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>公司的主要办公地址</td>
 <td>按实际情况填写，不能仅因购买了代理服务就直接复用其地址</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>进入<a href="https://wyobiz.wyo.gov/Business/RegistrationType.aspx">登记向导</a>时，请先读公开信息提示。不要把护照号、个人税号、银行卡信息或与登记无关的资料写进公开栏位或附件。</p>
-<h3>3. 比较一份真实报价</h3>
+<h2>3. 比较一份真实报价</h2>
 <p>下表以普通 LLC 在网上提交、注册代理另收每年 25 美元为例。州收费见<a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州政府费表</a>，网上处理费见<a href="https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx">登记说明</a>。代理金额是假设报价，未计转寄、额外证明、专业服务和其他州的费用。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>项目</th>
 <th>算法</th>
-<th style="text-align:right">示例金额</th>
+<th>示例金额</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>州设立费</td>
 <td>一次</td>
-<td style="text-align:right">100.00 美元</td>
+<td>100.00 美元</td>
 </tr>
 <tr>
 <td>网上支付处理费</td>
 <td>100 × 2.4%，最低 1 美元</td>
-<td style="text-align:right">2.40 美元</td>
+<td>2.40 美元</td>
 </tr>
 <tr>
 <td>第一年注册代理</td>
 <td>按示例报价</td>
-<td style="text-align:right">25.00 美元</td>
+<td>25.00 美元</td>
 </tr>
 <tr>
 <td><strong>上述三项合计</strong></td>
 <td>100 + 2.40 + 25</td>
-<td style="text-align:right"><strong>127.40 美元</strong></td>
+<td><strong>127.40 美元</strong></td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>比较套餐时问清政府费用是否包含、代理续费价、是否默认加入年报代办、取消截止日，以及谁持有账户和申请原件。代理续费和州年报分开记，详见<a href="#annual">年度维护</a>。</p>
-<p>按最低许可税、两次网上刷卡的假设，设立和首次州年报共 102.40 + 61.44 = 163.84 美元。另加首期代理、代理续费、邮件和适用的税务服务。同一项费用不要既放进套餐又单独计算。<a href="https://openllc.app/answers/wyoming-llc-cost/">查看逐项预算和报价填写示例</a>。</p>
-<h3>4. 提交前最后一次核对</h3>
+<p>按最低许可税、两次网上刷卡的假设，设立和首次州年报共 102.40 + 61.44 = 163.84 美元。另加首期代理、代理续费、邮件和适用的税务服务。同一项费用不要既放进套餐又单独计算。<a href="#answer-wyoming-llc-cost">查看逐项预算和报价填写示例</a>。</p>
+<h2>4. 提交前最后一次核对</h2>
 <ul>
-<li class="todo">□　选择新设实体的正确类型。逐字符比对拟用名称和 LLC 后缀。</li>
-<li class="todo">□　核实注册代理同意、地址、联系人、组织人及签字人身份。组织人是办理设立手续的人，不能仅凭签字推断成员权益。</li>
-<li class="todo">□　核实生效日期、需要公开的字段及费用。无法做出页面要求的声明时先暂停。</li>
-<li class="todo">□　网上和纸质方式只选其一。纸质申请按原表检查签字、代理同意书、付款及寄送要求。原表列出的处理时间为州务卿收件后最多 15 个工作日，另计邮递和补正。</li>
+<li><input type="checkbox" disabled=""> 选择新设实体的正确类型。逐字符比对拟用名称和 LLC 后缀。</li>
+<li><input type="checkbox" disabled=""> 核实注册代理同意、地址、联系人、组织人及签字人身份。组织人是办理设立手续的人，不能仅凭签字推断成员权益。</li>
+<li><input type="checkbox" disabled=""> 核实生效日期、需要公开的字段及费用。无法做出页面要求的声明时先暂停。</li>
+<li><input type="checkbox" disabled=""> 网上和纸质方式只选其一。纸质申请按原表检查签字、代理同意书、付款及寄送要求。原表列出的处理时间为州务卿收件后最多 15 个工作日，另计邮递和补正。</li>
 </ul>
-<h3>5. 确认公司真的成立了</h3>
+<h2>5. 确认公司真的成立了</h2>
 <p>保存提交副本、付款凭证、申请编号和来信。扣款后查不到结果，先从原申请和州官方记录核实，不要立即重付。需要补正时保留通知、期限、修改前后两个版本和新回执。</p>
 <p>取得正式结果后，记录法定名称、Filing ID、Initial Filing、实际生效日及登记状态。把签署的运营协议与草稿分开保存，另留成员、管理安排和实际出资凭证。以登记记录为依据安排<a href="#annual">年报核对</a>，再确认是否已有 EIN。</p>
-<h4>对方另要 Certificate of Good Standing 怎么办？</h4>
+<h3>对方另要 Certificate of Good Standing 怎么办？</h3>
 <p><a href="https://wyobiz.wyo.gov/Business/Default.aspx">州务卿在线服务</a>提供免费打印和核验。打开<a href="https://wyobiz.wyo.gov/Business/ViewCertificate.aspx">证书页面</a>，生成新证书时，在 Generate 区输入公司的 Filing ID。已有证书要验真时，在 Validate 区输入文件上的 Certificate ID。先核对收件方要求的文件名称和出具日期，再决定是否需要重新生成。</p>
-<p><a href="https://openllc.app/answers/good-standing/">查看查号、下载和核验步骤</a></p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/wyoming/">按五个步骤核对设立资料</a> · <a href="https://openllc.app/tools/cost/">试算注册和续费成本</a></p>
+<p><a href="#answer-good-standing">查看查号、下载和核验步骤</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-wyoming">按五个步骤核对设立资料</a> · <a href="https://openllc.app/tools/cost/">试算注册和续费成本</a></p>
 <p><a href="#choose">← 收款需求</a> · <a href="#contents">目录</a> · <a href="#ein">下一章 · EIN 与 SS-4 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="ein"><h2>03 · EIN 与 Form SS-4</h2>
+<section id="answer-wyoming-llc-cost"><h3>怀俄明州 LLC 注册到底要多少钱？从设立算到第一次续费</h3><p>自己在线注册普通 Wyoming LLC，州设立费和刷卡费合计 102.40 美元。按最低许可税在线报一次年报，再付 61.44 美元。两笔合计 163.84 美元，预算里还要给注册代理、邮件和税务工作留出位置。</p><small>怀俄明州新设普通单人 LLC · 美元 · 设立及一次年报 · 2026-12-17.1</small><h4>先定比较范围，避免把两份报价算重</h4><p>把成立当天要付的钱、本次付款覆盖到哪一天、下一次什么时候扣款分别记下来。这里比较一次设立、首期代理、一次代理续费和一次州年报。代理按合同续费，年报按成立月份到期，税务工作还有自己的期限。三者很可能不在同一天。</p><blockquote>假设 5 月 15 日成立，下一年的州年报到期日为 5 月 1 日。若代理服务按周年续费，代理账单可能到 5 月中旬才来。先在日历里分开记这两个日期。</blockquote><h4>一份能照着改的美元预算</h4><p>下面的州费取自州务卿收费表和在线入口，按网上刷卡处理费 2.4% 且最低 1 美元计算。代理与税务服务用虚构报价演示，假设首期和续期代理各 50 美元、一次税务服务 350 美元，普通邮件已经包含。请用自己的合同替换。</p><div class="table" tabindex="0"><table><thead><tr><th>项目</th><th>设立时</th><th>后续预留</th></tr></thead><tbody><tr><td>州费</td><td>100.00</td><td>60.00</td></tr><tr><td>刷卡费</td><td>2.40</td><td>1.44</td></tr><tr><td>代理示例</td><td>50.00</td><td>50.00</td></tr><tr><td>税务示例</td><td>另行安排</td><td>350.00</td></tr><tr><td>小计</td><td>152.40</td><td>461.44</td></tr></tbody></table></div><blockquote>按表中假设，先付 152.40 美元，再预留 461.44 美元，合计 613.84 美元。若税务报价未定，把确定的 263.84 美元记作已知小计，保留一个待询价项。</blockquote><h4>什么时候年报会高于 60 美元？</h4><p>先用州工作表确认在怀俄明州境内持有并使用的适用资产。许可税取 60 美元与适用资产乘 0.0002 两者中较高者。资产达到 30 万美元时两者相等。不要把全球销售额、Stripe 流水或银行余额直接填进资产栏。</p><blockquote>适用资产为 40 万美元时，许可税为 80 美元，线上刷卡费 1.92 美元。若年报费用超过 500 美元，按州系统指引改走纸质流程，另核对付款和邮寄成本。</blockquote><h4>哪些项目要另外询价？</h4><p>通过 IRS 直接申请 EIN 免费。第三方代填、转寄和翻译可以单独收费。问清代理是否接收 IRS 信件、是否按封收费、服务结束后如何取回文件。税务报价要列明记账期间、申报表、延期和补正范围。外国人持有的美国单人 LLC 即使还没有销售，也应核查出资等关联交易是否触发申报。</p><h4>怎样用费用工具比较 DIY 和套餐？</h4><p>选「设立和一次续费」。两列共用的州设立费填 100，每次年报许可税填 60，首期代理或套餐及每次代理续费分别填两家的净报价。若套餐已经包含共同州费，先扣除那一项。工具不会自动加刷卡费，最后按各自实际支付方式另加处理费、税务、邮件和其他州的支出。</p><blockquote>第三方报价 249 美元，书面确认包含 100 美元州费，刷卡费另算。套餐栏应填 149。拿不到续期价格就留空，避免把未知费用按零计算。</blockquote><p><a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州务卿 · 设立费与年报许可税（PDF）</a> · <a href="https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx">WyoBiz · 网上登记要求与刷卡费用</a> · <a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">怀俄明州州务卿 · 年报说明</a> · <a href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number">IRS · EIN 申请入口和条件</a> · <a href="https://www.irs.gov/instructions/i5472">IRS · Form 5472 申报说明</a></p></section><section id="answer-compare"><h3>美国 LLC 自己注册和找代理，首年费用和续费怎么比？</h3><p>把同一州、同一种实体、同样年限的费用放在一起。首年、第二年和可选服务分别核算。</p><small>费用比较 · 州政府价格示例仅适用 Wyoming · 2026-12-17.2</small><h4>先把套餐拆成四行</h4><p>逐项核对州政府收费、注册代理、普通邮件转寄和代填服务。报价已含州费时，在费用工具的套餐栏扣除已单列的州费。网上支付的处理费也只计算一次，不能直接用一家服务商的打包州费替代州政府标准。</p><h4>分清代理续费和年报代办</h4><p>查看第二年代理价格、续费日、取消截止日，以及年报代办是否自动加入。询问代办服务费与州年报许可税是否分开扣款。决定自己提交年报时，先确认代办方未提交或计划扣款。</p><h4>付费前确认能拿回哪些资料</h4><p>请对方列出交付物、账户控制权、是否提供州登记编号、原件下载方式和取消后的信件处理。保留当日服务条款与收据。换代理、改地址和改负责人是不同事项，逐项核实州和 IRS 的更新要求。</p><p><a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州务卿 · 设立费与年报许可税（PDF）</a> · <a href="https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx">WyoBiz · 网上登记要求与刷卡费用</a> · <a href="https://sos.wyo.gov/Business/CommercialRegAgent.aspx">州务卿 · 商业注册代理</a> · <a href="https://www.irs.gov/forms-pubs/about-form-8822-b">IRS · 地址与负责人变更（8822-B）</a></p></section><section id="answer-wyoming"><h3>如何在 Wyoming 自己注册单人 LLC？</h3><p>适用于在怀俄明州新设普通 LLC、只有一名成员的情形。已在其他州或国家成立的公司来州登记、系列 LLC 和 DAO 需另查适用手续。</p><small>怀俄明州 · 在本州新设普通单人 LLC · 2026-12-17.1</small><h4>在 WyoBiz 查询候选名称</h4><p>进入企业查询，分别搜索全名、关键词和不同拼写。名称要带州认可的实体后缀，例如 LLC。相似名称、特殊用词或不确定的标点先核实。按在线入口当前提示，名称以字母 A 开头须走纸质人工审查。查无同名不等于名称已获批。</p><h4>向注册代理索取书面同意</h4><p>确认代理具备在州内担任 Registered Agent 的资格。核对代理法定名称、怀俄明州实际街道地址和套间号。仅有邮政信箱或投递箱不够。按所选方式取得并保管代理同意文件，纸质办理时核对随表提交要求。另问普通信件、税务来函是否转寄。</p><h4>代理地址、通信地址和主要办公地址怎么区分？</h4><p>对照 Articles of Organization 第 3 至 5 项。第 3 项填写注册代理资料，第 4 项是公司能实际收信的地址，第 5 项是主要办公地址。若拟复用一处地址，先核实用途、事实与授权。在线登记有公开信息提示，不要在备注里添加证件号或银行资料。</p><h4>选择实体类型并在付款前复核</h4><p>从州务卿登记说明进入办理入口，核对新设的有限责任公司类型。逐项比对名称、代理、地址、联系人、组织人和签署身份。州设立费为 100 美元，在线按 2.4% 计刷卡处理费，最低 1 美元。州费与代理报价要分开。纸质件按原表核对签名、附件、付款抬头与收件地址。</p><blockquote>只计算州费和刷卡费，100 + 2.40 = 102.40 美元。还需另计代理、转寄和可选服务。</blockquote><h4>扣款后怎样判断是否成立？</h4><p>保存完整提交副本、付款凭证和申请编号。在线结果不明时，先查官方记录及通知，再联系州务卿，避免重复付款。纸质说明列出的处理时间为收件后最多 15 个工作日，另计邮递及补正。核实成立文件后才记录 Filing ID 和生效日期。</p><p><a href="https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx">WyoBiz · 网上登记要求与刷卡费用</a> · <a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz · 企业名称与登记查询</a> · <a href="https://sos.wyo.gov/Business/CommercialRegAgent.aspx">州务卿 · 商业注册代理</a> · <a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf">州务卿 · LLC 成立表及代理同意书（PDF）</a> · <a href="https://wyobiz.wyo.gov/Business/RegistrationType.aspx">WyoBiz · 选择登记类型与公开信息提示</a> · <a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州务卿 · 设立费与年报许可税（PDF）</a></p></section><section id="answer-formed"><h3>已收到成立文件，先核对哪些字段？</h3><p>先确认收到的是登记结果、申请回执还是补正通知。只有登记结果能用于核对公司成立档案。</p><small>跨州通用 · 州登记查询以 Wyoming 为例 · 2026-12-17.1</small><h4>从州登记记录核对法定名称</h4><p>用登记州的查询入口搜索公司。将法定名称、实体类型、州登记编号和状态与成立文件逐项比对。把产品名、内部简称和正式登记名称分开记录。州登记编号与联邦 EIN 用途不同。</p><h4>区分提交、初次登记和生效日期</h4><p>保留各自日期及来源。若选择延迟生效，请按官方文件确认生效时间。Wyoming 年报查询要核对 Initial Filing 字段。先归档成立文件和代理同意书，再核实公司是否已经申请 EIN。</p><h4>提交后仍在等回复或需要补正</h4><p>先核实收件机构、编号、通知日期、待改字段和回复期限。委托第三方时要求提供提交凭证。只在已核实的官方或原服务入口补正，归档本次版本及回执。申请仍在处理时，请勿重复申请。</p><h4>换了代理或地址，需要通知 IRS 吗？</h4><p>逐项核对 IRS 留存的通信地址、经营地点与实际负责人。上述信息变化时查 Form 8822-B。负责人变更须在 60 天内向 IRS 报告。仅更换州注册代理时，不要直接推断 IRS 资料也变了，分别核对两边的记录。</p><p><a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz · 企业名称与登记查询</a> · <a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf">州务卿 · LLC 成立表及代理同意书（PDF）</a> · <a href="https://www.irs.gov/forms-pubs/about-form-8822-b">IRS · 地址与负责人变更（8822-B）</a></p></section><section id="answer-agreement"><h3>运营协议草稿，动笔前要核对哪些资料？</h3><p>先核实本公司的登记资料、成员关系和拟定的管理安排。按实际情况选择合适的模板。</p><small>怀俄明州 · 单人 LLC · 2026-12-17.1</small><h4>先确认模板范围</h4><p>将登记州、法定名称、成员人数与实际经营安排逐一比对。怀俄明州单人 LLC 示例假定只有一名成员。拟增加成员、由经理管理或安排特殊表决权时，暂停套用样稿，先请专业人士核对。</p><h4>签署前核对实际出资和权限</h4><p>核对成员姓名、出资币种和金额、管理权限、签署日期及授权人。没有实际发生的出资不要写成已经支付。把可编辑草稿和最终签署件分别保存，另附支持出资记录的凭证。</p><p><a href="https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc">IRS · LLC 分类与成员说明（不审核协议条款）</a></p></section><section id="answer-good-standing"><h3>怀俄明州 LLC 存续证明怎么免费下载和验真？</h3><p>在 WyoBiz 可以免费生成和核验 Certificate of Good Standing。下载新证书用公司的 Filing ID，核验已有证书用文件上的 Certificate ID。两项操作在同一页。</p><small>怀俄明州 · WyoBiz 已登记的 LLC · 2026-12-17.1</small><h4>先看对方要哪一份文件</h4><p>打开银行或合作方的原始通知，逐字核对文件名。对方要的是 Articles of Organization，就去企业档案找设立文件。要的是 Certificate of Good Standing，才进入存续证明页面。收到付费代办函时，先确认自己是否真的需要这份证明，以及收件方对出具日期有没有要求。</p><blockquote>如果通知写着 “Certificate of Good Standing issued within the last 30 days”，就按收件方要求核对出具日期。这里的 30 天仅是示例。</blockquote><h4>找不到 Filing ID，怎样按公司名查询？</h4><p>打开下方 WyoBiz 企业查询，用成立文件上的英文名称搜索。逐字比对法定名称、实体类型和成立日期，避免选到同名或相似公司。复制州务卿分配的 Filing ID，保留连字符。这里用州登记编号，IRS 分配的 EIN 不能替代。</p><h4>在 Generate 区生成并保存 PDF</h4><p>从下方证书入口进入 Generate，输入 Filing ID。打开生成的文件，核对公司全称、出具日期和证书编号，保留原始 PDF。若查不到公司，先回企业查询核对编号。能查到公司却无法生成时，查看州登记状态及年报记录，向州务卿核实原因。</p><h4>收到一份证书，如何用 Certificate ID 验真？</h4><p>回到同一入口的 Validate 区，输入证书上的 Certificate ID。查到记录时，系统会返回一份验证 PDF。将验证结果与收到的文件逐项比对。若编号无效或名称不符，暂停转交，联系出具方重新核实。</p><p><a href="https://wyobiz.wyo.gov/Business/ViewCertificate.aspx">WyoBiz · 生成与核验存续证明</a> · <a href="https://wyobiz.wyo.gov/Business/Default.aspx">怀俄明州务卿 · 在线服务与免费证书</a> · <a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz · 企业名称与登记查询</a> · <a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">怀俄明州州务卿 · 年报说明</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="ein"><h2>03 · EIN 与 Form SS-4</h2>
 <p><strong>EIN</strong> 是 IRS 分配给企业等主体的联邦识别号。直接向 IRS 申请免费。州登记编号、产品名称、代理发票都不能代替 EIN。</p>
-<h3>先确认是否需要新申请</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>先确认是否需要新申请</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>当前状态</th>
 <th>下一步</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>还没提交</td>
 <td>核实公司已成立，再选适用申请方式</td>
 </tr>
@@ -375,25 +369,23 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>已分配但找不到通知</td>
 <td>先查原始记录，再通过 <a href="https://www.irs.gov/businesses/employer-identification-number">IRS EIN 页面</a>核对找回方式或请求 Letter 147C</td>
 </tr>
-</tbody>
-</table></div>
-<h3>选择申请渠道</h3>
+</tbody></table></div>
+<h2>选择申请渠道</h2>
 <ol>
 <li>打开 <a href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number">IRS 在线申请条件</a>。核对主要经营地点是否在美国或其属地、负责人是否具备所需 SSN 或 ITIN，以及本人是否有权申请。仅有 Wyoming 注册代理地址不能回答这些问题。</li>
 <li>不符合在线条件时，打开 <a href="https://www.irs.gov/filing/where-to-file-your-taxes-for-form-ss-4">SS-4 受理分流表</a>。按表中关于主要业务、办公室或机构所在地的条件判断。若适用第二行，传真还需区分从美国境内或境外发出。使用网络传真前，向服务商确认实际发送地和回传能力。</li>
 <li>电话申请有专门的国际申请人条件，详见 <a href="https://www.irs.gov/instructions/iss4">SS-4 填写说明</a>。不能仅因申请人居住在海外，就推定美国新设 LLC 可以电话取得号码。</li>
 </ol>
-<h3>对照原表逐项复核</h3>
+<h2>对照原表逐项复核</h2>
 <p>先下载 <a href="https://www.irs.gov/pub/irs-pdf/fss4.pdf">IRS Form SS-4</a>，把表格和说明的修订月份并排核对。以下按 <strong>2026 年 12 月修订版</strong>整理部分易错项目。版本不同请回到对应说明，不要照搬栏号。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>栏位</th>
 <th>先确认什么</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>1、2</td>
 <td>成立文件上的完整法定名称及不同于法定名称的商号。保留 LLC 等后缀</td>
 </tr>
@@ -421,10 +413,9 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>9a、10</td>
 <td>联邦税务分类及申请原因。若因 Form 5472 义务申请，核对说明中的专门情形。不能只根据“单人 LLC”选框</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>还需核对开始营业日期、会计年度、雇员安排、业务内容、过往申请、授权代理及签字权限。完整税号应只在确有需要的安全渠道填写。</p>
-<h3>发送、等待和跟进</h3>
+<h2>发送、等待和跟进</h2>
 <ul>
 <li>发送当天重新核实官方传真或邮寄入口。确认回传号码能够收件，账户在等待期间仍可用。留存实际发送的签署件、时间、页数与回执。</li>
 <li>核对网络传真服务的收费、号码有效期、存储和删除政策。发送成功不代表 IRS 已分配号码。</li>
@@ -432,31 +423,33 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <li>等待超过预期，先备好申请记录，再通过 IRS 官网公布的联系渠道查询。不要同时用多种渠道重复申请。</li>
 <li>收到分配通知后，核对公司名称和号码，安全保存原件。只有申请副本时，在清单上保留「等待回复」。</li>
 </ul>
-<p>如果开户机构要求提供 EIN 证明，先确认它接受哪些文件。符合条件的申请人可在 IRS 企业税务账户查找数字版 CP 575，也可由有权人通过上述 IRS 入口请求 Letter 147C。<a href="https://openllc.app/answers/received/">查看原通知遗失后的处理步骤</a>。</p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/prepare/">选择 EIN 申请方式</a> · <a href="https://openllc.app/tools/ss4/">手动核对 SS-4 栏位</a></p>
+<p>如果开户机构要求提供 EIN 证明，先确认它接受哪些文件。符合条件的申请人可在 IRS 企业税务账户查找数字版 CP 575，也可由有权人通过上述 IRS 入口请求 Letter 147C。<a href="#answer-received">查看原通知遗失后的处理步骤</a>。</p>
+<h2>在线继续</h2>
+<p><a href="#answer-prepare">选择 EIN 申请方式</a> · <a href="https://openllc.app/tools/ss4/">手动核对 SS-4 栏位</a></p>
 <p><a href="#wyoming">← 注册</a> · <a href="#contents">目录</a> · <a href="#bank">下一章 · 企业开户 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="bank"><h2>04 · 企业开户与补件</h2>
+<section id="answer-tin"><h3>美国税号指 EIN、ITIN 还是 SSN？</h3><p>TIN 是纳税人识别号的统称。看到税号字段时，先确认它问的是经营主体还是个人，再看页面指定的号码类型。</p><small>美国税号 · 术语辨析 · 2026-12-17.1</small><h4>按原文识别号码</h4><p>EIN 是雇主识别号，ITIN 是个人纳税人识别号，SSN 是社会保障号码。可以从 IRS 的 TIN 页面查看各自的用途。</p><h4>确认资料属于谁</h4><p>看到 Tax ID 时，先看字段上方写的是公司、实际负责人还是受益人。公司 EIN 不能随意代替个人识别号。如果网页只接受一种号码而你没有，询问该机构是否有适用的其他验证入口，不要填占位数字。</p><p><a href="https://www.irs.gov/tin/taxpayer-identification-numbers-tin">IRS · 纳税人识别号</a></p></section><section id="answer-prepare"><h3>没有 SSN 或 ITIN，怎么申请美国公司 EIN？</h3><p>没有负责人的 SSN 或 ITIN，不能使用 IRS 在线申请工具。先确认公司已经成立、没有重复申请，再根据主要经营地点核对 SS-4 传真、邮寄或国际申请人电话渠道。直接向 IRS 申请免费。</p><small>美国公司 · EIN 申请 · 2026-12-17.2</small><h4>核对申请主体</h4><p>对照成立文件核实名称、公司形式和日期。先查本人、代理及历史邮件中是否已有 EIN 或未决申请。要求服务商提供已提交的副本和回执。遗失号码请走找回流程。</p><h4>把公司和负责人资料分开</h4><p>公司栏整理法定名称、商号、通信地址、实际经营地、成员数及申请原因。负责人通常是实际控制公司及其资产的自然人。注册代理、代填人或转寄服务商不会仅因提供服务而成为负责人。</p><h4>没有 SSN 或 ITIN，能在线申请吗？</h4><p>IRS 在线工具要求主要经营地点在美国或其属地，并具备负责人的 SSN 或 ITIN 等条件。只有美国注册地址不够。条件不符时按 SS-4 说明选择传真或邮寄。电话发号只适用于符合定义的国际申请人，不要仅凭创始人住在境外判断。</p><blockquote>例如公司在怀俄明州登记，创始人在上海办公，负责人没有 SSN 或 ITIN。先核实主要经营地和申请资格。即便代理能提供美国收件地址，也不能据此改选在线渠道。若负责人还在等个人税号，请先核对 SS-4 负责人栏说明。</blockquote><h4>怎样找到适用的 SS-4 传真或邮寄入口？</h4><p>先在 IRS 分流表中按主要营业地、办公室或机构所在地判断。若不在美国各州或华盛顿特区且符合表中第二行条件，传真还要区分从美国境内还是境外发出。可能有多个地址时先与 IRS 核实。发送当天重新打开官方表核对接收号码，不依赖截图。</p><p><a href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number">IRS · EIN 申请入口和条件</a> · <a href="https://www.irs.gov/instructions/iss4">IRS · SS-4 填写说明</a> · <a href="https://www.irs.gov/filing/where-to-file-your-taxes-for-form-ss-4">IRS · SS-4 邮寄与传真分流表</a></p></section><section id="answer-ss4"><h3>SS-4 怎么填？先核对名称与表格版本</h3><p>把手中的 SS-4 和对应版本的 IRS 说明放在一起，逐栏核对。字段映射仍待复核，示例只供手动检查。</p><small>IRS · SS-4 2026 年 12 月修订版 · 只供手动核对 · 2026-12-17.1</small><h4>对照原表和说明版本</h4><p>页首应写明 Form SS-4 和修订月份。本篇按 2026 年 12 月版核对。把原表与同版填写说明并排打开，先检查第 7 栏是否有 a 至 d 四项。旧版教程中的栏号可能已变化。当前工具只生成核对稿，不代填或提交原表。</p><h4>第一栏问的是谁的名称？</h4><p>第一栏 Legal name 填申请主体的法定名称。LLC 可对照成立文件，保留登记名称中的 LLC 等后缀。若另有不同的商号，第二栏 Trade name 才涉及该商号。</p><blockquote>Legal name · Leaf Studio LLC
+Trade name · Leaf Studio（虚构示例）</blockquote><h4>怎样核对收件地址？</h4><p>4a、4b 填写可收 IRS 来信的通信地址。实际地址不同时，再核对 5a、5b，实际地址不能只写邮政信箱。境外地址按本版说明填写城市、省或州、邮编和完整国家名。第 6 栏另问主要经营地点。</p><h4>第 7 栏该填 7a、7b 还是 7c、7d？</h4><p>本版 7a、7b 涉及未成年人申请。一般成年创始人的公司申请，看 7c 的实际负责人姓名及 7d 的识别号。只有负责人既没有、也不具备取得 SSN 或 ITIN 资格时，说明才允许在 7d 填 foreign 或 N/A。尚未申请、正在等待和不具备资格是三种情况。</p><h4>单人 LLC 怎样核对第 8、9、10 栏？</h4><p>按第 8 栏如实记录 LLC、成员数与设立地。第 9a 栏要结合税务分类和申请目的，第 10 栏说明申请原因。例如，为履行 Form 5472 义务申请 EIN 的外国人全资持有的美国税务忽略实体，IRS 对 9a 和 10 另有专门说明。尚未确定分类时，先核实，切勿按国籍自动选框。</p><h4>提交前逐项复核</h4><p>再核对开始营业日期、会计年度、雇员计划、主营业务、是否曾经申请及签名权限。如需回传，检查传真号码是否能接收文件。只选择一种方式提交，留存已签副本和发送结果。</p><p><a href="https://www.irs.gov/instructions/iss4">IRS · SS-4 填写说明</a> · <a href="https://www.irs.gov/pub/irs-pdf/fss4.pdf">IRS · 下载 SS-4 原表（PDF）</a> · <a href="https://www.irs.gov/filing/where-to-file-your-taxes-for-form-ss-4">IRS · SS-4 邮寄与传真分流表</a></p></section><section id="answer-wait"><h3>EIN 已提交，迟迟没有回复怎么办？</h3><p>先核对原申请的提交记录和接收方式，保留回执。不要因为暂时没有回复，就通过另一种方式重复申请。</p><small>美国公司 · EIN 申请 · 2026-12-17.1</small><h4>先确认申请是否已送出</h4><p>核对提交日期、方式、实际提交的副本和发送结果。手中只有草稿时，先确认是否真的提交过。</p><blockquote>示例记录 · 12 月 8 日发出传真，已保留发送结果，等待 IRS 回复。</blockquote><h4>多久需要跟进 EIN？</h4><p>IRS 对可回传的传真申请给出通常约 4 个工作日的参考。邮寄申请建议至少提前 4 至 5 周准备。实际时间还受收件、补正与送达影响。先确认签署、发送成功和回传渠道，未收到时不要直接重发。</p><h4>仍未收到时怎样跟进？</h4><p>列出公司法定名称、申请时间、渠道、回执和可接收回复的方式。通过 IRS 的 EIN 页面查找企业咨询入口，由有权人询问是否收到、是否已分配号码、是否需要更正。确认原件未送达或收到重新提交指示后，再采取相应行动。</p><h4>区分收到通知和已经办结</h4><p>先核对回复对应的主体和事项。若要求补件，记录缺少的材料。确认取得 EIN 后，再保存通知并整理开户资料。</p><p><a href="https://www.irs.gov/instructions/iss4">IRS · SS-4 填写说明</a> · <a href="https://www.irs.gov/filing/where-to-file-your-taxes-for-form-ss-4">IRS · SS-4 邮寄与传真分流表</a> · <a href="https://www.irs.gov/businesses/employer-identification-number">IRS · 雇主识别号</a></p></section><section id="answer-received"><h3>EIN 通知丢了怎么办？CP 575 和 147C 怎么补？</h3><p>已获 EIN 但找不到通知时，先查原始记录。符合条件的用户可从 IRS 企业税务账户下载数字版 CP 575，也可以向 IRS 申请 Letter 147C。找回证明无需重复申请 EIN。</p><small>美国公司 · EIN 申请 · 2026-12-17.2</small><h4>找不到原始 EIN 通知怎么办？</h4><p>先查成立时的邮件、银行留档和以往申报副本。确认 EIN 已分配后，符合条件者可登录 IRS Business Tax Account 查找数字版 CP 575。也可由有权人从下方 IRS 雇主识别号页面找到企业咨询电话，完成身份核验后请求 Letter 147C。若从未确认发号，先跟进原申请。</p><blockquote>手头只有 EIN 数字时，先确认对方要核对号码还是要 IRS 出具的文件。如果要证明，再核实接收方是否接受数字版 CP 575 或 Letter 147C。不要把自行填好的申请表当成发号通知。</blockquote><h4>按用途选择保存位置</h4><p>在个人设备或选定的公司资料库保存通知。完整税号不要写进普通备注、公开搜索或反馈。</p><h4>申请资料与证明文件怎么分？</h4><p>保存 IRS 分配通知及公司成立文件。仅有未获回传的 SS-4，不能据此确认 EIN 已经分配。向开户机构核实它接受哪些证明，以及银行记录名称能否与 IRS 记录对应。</p><p><a href="https://www.irs.gov/businesses/employer-identification-number">IRS · 雇主识别号</a> · <a href="https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents">Mercury · 申请文件与 EIN 证明</a> · <a href="https://www.irs.gov/forms-pubs/about-form-8822-b">IRS · 地址与负责人变更（8822-B）</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="bank"><h2>04 · 企业开户与补件</h2>
 <p>下面用 Mercury 的申请材料解释一般核对方法。换机构时，要重新查该机构的支持地区、账户类型、地址要求及费用。</p>
-<h3>申请前的三道检查</h3>
+<h2>申请前的三道检查</h2>
 <ol>
 <li><strong>业务与地区。</strong> 在 <a href="https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account">Mercury 开户资格</a>核对公司登记地、行业，以及现有或计划中的美国业务。按<a href="https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries">限制地区清单</a>逐一核实创始人居住地、经营地点和业务往来地区。不能只按国籍判断。</li>
 <li><strong>真实地址。</strong> 分清公司的注册地址、实际经营地和受益人住所。Mercury 对主要经营地址可接受符合条件的美国或境外实际地址，包括真实住宅。不能用注册代理地址、邮政信箱或 UPS Store 地址替代。按<a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">证明要求</a>核实抬头、出具日期和文件格式。</li>
 <li><strong>人员与文件。</strong> 整理正式成立文件、EIN 证明、实际持有关系及控制人资料。按当前规则列出直接或间接持有至少 25% 权益的受益人。按申请页面提供有效身份证明，国际申请人可查看护照要求。</li>
 </ol>
-<h4>还在等 EIN 怎么办？</h4>
+<h3>还在等 EIN 怎么办？</h3>
 <p>Mercury 的 <a href="https://support.mercury.com/hc/en-us/articles/28771757604244-Getting-an-EIN">Getting an EIN</a> 说明等待号码时可以尝试用填写完成的 SS-4 申请，并列出了获批后补交正式 EIN 的期限。另一方面，<a href="https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents">文件清单</a>核验已分配号码时列出 CP 575、147C 或 IRS 退回的 SS-4 等证明。</p>
 <p>先看申请页是在询问「是否正在申请」还是要求「证明已分配的号码」。如果允许后补，把本次通知中的期限记入日历。普通草稿或发送回执不能证明 IRS 已经发号。</p>
-<h3>一段可以核实的英文业务说明</h3>
+<h2>一段可以核实的英文业务说明</h2>
 <p>先写产品解决的问题、实际客户和收费方式，再对照产品页面检查。以下是虚构示例。</p>
 <blockquote>
 <p>We offer an online scheduling tool for freelance designers. Customers pay USD 12 per month and receive access through their web browser.</p>
 </blockquote>
 <p>如果页面还问美国业务、资金来源、预期交易量或账户用途，应分项回答。只有计划时写明是计划，用可解释的假设估算。不要把示例中的价格或客户当作自己的事实。</p>
-<h4>住家办公，地址证明该查哪几个字段？</h4>
-<p>按 <a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">Mercury 地址核验说明</a>核对姓名、地址和日期。银行或水电账单应在最近 90 天内，租约等有期限的文件须当前有效。不要交手机截图。遇到中文地址转写差异，保留原件并先询问翻译要求。<a href="https://openllc.app/answers/mercury-address/">查看地址材料示例和英文询问方式</a>。</p>
-<h3>收到补件请求</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h3>住家办公，地址证明该查哪几个字段？</h3>
+<p>按 <a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">Mercury 地址核验说明</a>核对姓名、地址和日期。银行或水电账单应在最近 90 天内，租约等有期限的文件须当前有效。不要交手机截图。遇到中文地址转写差异，保留原件并先询问翻译要求。<a href="#answer-mercury-address">查看地址材料示例和英文询问方式</a>。</p>
+<h2>收到补件请求</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>通知在问什么</th>
@@ -464,8 +457,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>需要避免</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>地址不一致</td>
 <td>这次核实个人住宅还是公司经营地址</td>
 <td>反复提交同一份代理账单</td>
@@ -485,34 +477,35 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>合同、订单或出资记录能否解释这笔钱</td>
 <td>把所有资金都写成客户收入</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>独立登录官方后台核对要求。保留每次提交的版本、回执和回复期限。不要向未经核验的发件人发送证件。本人无法提供所需材料时，先问可接受的替代方式。</p>
 <p><strong>完成标志</strong>是收到正式结果并在账户中核实可用功能、收款人名称、转账方式、币种和限制。只有审核回执时仍应记录为待确认。</p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/mercury/">核对开户资格与材料</a> · <a href="https://openllc.app/tools/intro/">起草英文业务简介</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-mercury">核对开户资格与材料</a> · <a href="https://openllc.app/tools/intro/">起草英文业务简介</a></p>
 <p><a href="#ein">← EIN</a> · <a href="#contents">目录</a> · <a href="#payments">下一章 · Stripe 收款 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="payments"><h2>05 · 接入 Stripe，核实第一笔付款</h2>
+<section id="answer-mercury"><h3>中国创始人申请 Mercury 企业账户，要先核哪些条件？</h3><p>先核对注册地、实际居住与经营地区、美国业务安排，再准备成立文件、身份和地址证明。此处是开户前自查，与 OpenLLC 的银行数据授权分开。</p><small>美国企业账户 · Mercury 申请示例 · 2026-12-17.1</small><h4>先查申请资格与地区限制</h4><p>Mercury 要求公司在美国或其属地成立并登记，且有现有或计划中的美国业务。对照最新限制清单核查创始人居住地、经营地和业务往来地区，并检查行业限制。只看护照国籍或只持有美国 LLC 都不足以判断能否获批。</p><h4>注册代理地址能作主要经营地址吗？</h4><p>Mercury 允许符合条件的美国或境外实际经营地址，包括真实住宅。其主要经营地址不接受注册代理地址、邮政信箱或 UPS Store 地址。另列受益人实际居住地址。核对证明文件姓名、地址和出具日期，按申请页提供所需文件。</p><h4>按公司、个人、业务三组整理材料</h4><p>公司备好州登记的成立文件和 IRS 证明。列出直接或间接持股至少 25% 的所有受益人，并按页面要求列控制人。国际申请人按要求准备有效护照。业务部分说明产品、客户、实际或计划中的美国业务、资金用途和预计规模，未发生的交易要写成预计。</p><h4>还在等 EIN，SS-4 能代替证明吗？</h4><p>Mercury 的 EIN 专页说明，等待号码时可以用填妥的 SS-4 尝试申请。若获批，页面列出 90 天内补交正式 EIN 的要求。核验已分配号码时，文件清单列出 CP 575、147C 或 IRS 退回的 SS-4。以本次审核要求为准，未收到 IRS 结果前不要标记已获号。</p><h4>提交后分别核对哪些结果？</h4><p>保存申请编号、提交材料清单、最近一封通知和补交期限。收到批准后，到官方账户核实收款人名称、支持的转账方式、账户限制和费用，再将对应账户交给支付渠道验证。不要向客服发送完整银行凭据。</p><p><a href="https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account">Mercury · 开户资格与持有人要求</a> · <a href="https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries">Mercury · 受限制国家和地区</a> · <a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">Mercury · 个人及经营地址证明</a> · <a href="https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents">Mercury · 申请文件与 EIN 证明</a> · <a href="https://support.mercury.com/hc/en-us/articles/28771757604244-Getting-an-EIN">Mercury · 等待 EIN 时如何申请</a></p></section><section id="answer-mercury-address"><h3>Mercury 开户可以用中国住址吗？地址证明怎么准备？</h3><p>如果你确实在中国家中办公，Mercury 的主要经营地址允许使用符合要求的境外住宅。先核对申请资格，再看通知要核验的是个人住址、公司经营地，还是两者都要。</p><small>美国企业账户 · Mercury 申请示例 · 2026-12-17.1</small><h4>个人住址、经营地址和注册代理地址怎么区分？</h4><p>个人住址填本人当前实际居住地。公司经营地址填开展日常工作的地点，居家办公时两者可能相同。Mercury 不接受用注册代理地址、邮政信箱或 UPS Store 地址充当主要经营地址。即便成立文件列着美国地址，也要按申请栏目的实际用途填写。</p><blockquote>例子里，创始人在杭州家中维护产品，怀俄明代理只负责收信。核对经营地时要能说明杭州的工作地点，代理合同只能说明代理服务。</blockquote><h4>银行账单、水电账单和租约分别看多久？</h4><p>Mercury 的地址核验说明要求银行或信用卡账单、水电等账单在最近 90 天内。租约、身份证明或保险文件应当前有效且未过期。银行账单要能看到姓名、地址和银行标识或抬头。检查出具日期，电子账单的下载日期不能说明账单是本期的。</p><h4>账单只有中文，或者抬头是家人怎么办？</h4><p>先把姓名、楼栋、单元、门牌号与申请记录逐项比对。文件只有家人姓名时，先找能证明本人或企业与地址关系的其他材料。若只有中文原件，或英文转写顺序不同，通过官方补件入口确认是否需要翻译和可接受的格式。保留原件，不自行覆盖文字。</p><blockquote>可向审核方询问 “My bank statement shows my name and home address in Chinese. Do you need a translation, and which formats do you accept?”</blockquote><h4>上传前排除截图和无效凭据</h4><p>按核验通知提交原件的清晰照片或直接扫描件，四角和关键字段要能看清。不要上传手机截屏、拍摄显示器的照片、粘贴到文档里的图片或网购收据。若银行只签发电子文件，先确认上传方式。仅通过官方账户提交，记录申请编号和补件时间。</p><p><a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">Mercury · 个人及经营地址证明</a> · <a href="https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account">Mercury · 开户资格与持有人要求</a></p></section><section id="answer-business"><h3>开户时，怎样用英文介绍我的产品？</h3><p>用一句话说清产品的用途、谁在使用、怎样收费。若问题在问资金用途或交易背景，先核对原题。</p><small>企业开户 · 英文表达示例 · 2026-12-17.1</small><h4>看懂银行问的是什么</h4><p>Business Description 在这个示例中指业务简介。先确认页面问的是公司整体业务，还是某款产品的具体用途。</p><blockquote>Business Description
+Describe your business.</blockquote><h4>整理三条可以核实的事实</h4><p>用三个短语列出产品用途、使用者和收费方式。以虚构产品为例，分别是排期工具、独立设计师、按月订阅。</p><blockquote>a scheduling tool · independent designers · a monthly subscription</blockquote><h4>把三条事实写成一句英文</h4><p>“We provide software.” 没有说明软件的用途。下面的例句表达的是“我们为独立设计师提供排期工具，按月收取订阅费”。请按实际情况替换模板中的三处占位符。</p><blockquote>We offer a scheduling tool for independent designers and charge a monthly subscription.</blockquote><h4>对照产品页面逐项检查</h4><p>用无痕窗口核对功能、定价、服务对象和收费周期。若公司经营多个产品，补充说明每款产品和公司的关系。把已有和计划中的美国业务分开写，删掉模板占位符。此处是表达示例，不代表银行会批准。</p><p><a href="https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account">Mercury · 开户资格与持有人要求</a></p></section><section id="answer-supplement"><h3>银行要求补件，先看通知里的哪几项？</h3><p>先核对申请主体、补件内容、指定入口和回复期限。地址证明以 Mercury 为例，具体材料按收到的通知核查。</p><small>美国企业账户 · Mercury 申请示例 · 2026-12-17.1</small><h4>对照原通知</h4><p>先从银行官网独立登录确认要求。逐条记录材料名称、接收渠道、有效期、回复期限及时区。地址补件时，先确认问的是企业实际经营地址还是个人住所，不要用代理账单替代未被认可的证明。</p><h4>保留这次提交的副本</h4><p>记录补交时间和实际提交内容。后续再更新公司档案时，不改写这次副本。</p><h4>等待外部结果</h4><p>提交回执只能证明已交材料。若迟迟未更新，沿原申请编号询问是否要补充或更正。不要另开重复申请，也不要把补件完成标成账户已开通。</p><p><a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">Mercury · 个人及经营地址证明</a> · <a href="https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents">Mercury · 申请文件与 EIN 证明</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="payments"><h2>05 · 接入 Stripe，核实第一笔付款</h2>
 <p>在这里把收款拆成三件事。支付渠道是否愿意为你处理这项业务，客户能否完成付款，以及结算款能否到达你的银行账户。每件事都应有单独的证据。</p>
-<h3>先确认谁把软件卖给客户</h3>
+<h2>先确认谁把软件卖给客户</h2>
 <p>使用普通 Stripe Payments，通常由你的业务主体作为销售方。使用 <a href="https://www.paddle.com/help/start/intro-to-paddle/how-paddle-is-able-to-take-on-your-vat-and-tax-responsibilities">Paddle 转售模式</a>时，先向采购方确认能否接受平台开具的销售凭证。Stripe 也有独立的 <a href="https://docs.stripe.com/payments/managed-payments">Managed Payments</a> 服务，比较时分开核对。</p>
-<p>例如每月 100 笔订阅，每笔 20 美元，假设都是美国境内卡、无换汇退款。按 <a href="https://stripe.com/pricing">Stripe 美国公布价</a>测算，标准支付费为 88 美元，按量订阅计费再加 14 美元。按 <a href="https://www.paddle.com/pricing">Paddle Checkout 公布价</a>测算为 150 美元。以上仅比较所列费用，另查税务分工、地区限制和实际报价。<a href="https://openllc.app/answers/stripe-vs-paddle/">改用其他订单金额和笔数试算</a>。</p>
-<h3>开通前先核实账户地区</h3>
+<p>例如每月 100 笔订阅，每笔 20 美元，假设都是美国境内卡、无换汇退款。按 <a href="https://stripe.com/pricing">Stripe 美国公布价</a>测算，标准支付费为 88 美元，按量订阅计费再加 14 美元。按 <a href="https://www.paddle.com/pricing">Paddle Checkout 公布价</a>测算为 150 美元。以上仅比较所列费用，另查税务分工、地区限制和实际报价。<a href="#answer-stripe-vs-paddle">改用其他订单金额和笔数试算</a>。</p>
+<h2>开通前先核实账户地区</h2>
 <p>依据 <a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">Stripe 的美国账户说明</a>，用已注册的企业申请美国账户时要核实美国登记信息和主要业务实际开展地点。若拟开户地区和主要经营地区不同，应再对照<a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">跨地区条件</a>，核实当地实体、税号、实际地址、电话、证件、网站与结算银行要求。</p>
 <p><a href="https://docs.stripe.com/get-started/account/set-up">Stripe 账户设置文档</a>指出，正式激活后不能直接更改业务所属国家。在激活前确认地区，避免后续需要重新申请。</p>
-<h3>用无痕窗口做一次客户检查</h3>
+<h2>用无痕窗口做一次客户检查</h2>
 <p>根据 <a href="https://docs.stripe.com/get-started/checklist/website">Stripe 网站检查清单</a>，从产品首页开始，不依赖自己的管理员权限。</p>
 <ul>
-<li class="todo">□　客户能看懂产品功能、付费后得到什么、多久能使用。</li>
-<li class="todo">□　价格明确标出币种、每次扣费金额、周期和试用结束条件。</li>
-<li class="todo">□　用户能找到取消订阅、退款、隐私说明及真实可用的客服联系方式。</li>
-<li class="todo">□　品牌、实际销售方和账单描述之间的关系可以解释。</li>
-<li class="todo">□　产品内容已对照<a href="https://stripe.com/legal/restricted-businesses">禁止与受限业务</a>核实，必要时先取得渠道答复。</li>
+<li><input type="checkbox" disabled=""> 客户能看懂产品功能、付费后得到什么、多久能使用。</li>
+<li><input type="checkbox" disabled=""> 价格明确标出币种、每次扣费金额、周期和试用结束条件。</li>
+<li><input type="checkbox" disabled=""> 用户能找到取消订阅、退款、隐私说明及真实可用的客服联系方式。</li>
+<li><input type="checkbox" disabled=""> 品牌、实际销售方和账单描述之间的关系可以解释。</li>
+<li><input type="checkbox" disabled=""> 产品内容已对照<a href="https://stripe.com/legal/restricted-businesses">禁止与受限业务</a>核实，必要时先取得渠道答复。</li>
 </ul>
 <p>如果一家公司经营两款产品，给每个产品单独留存网址、定价、交付及退款规则。提交公司层面的业务介绍时，明确说明本次收款覆盖哪些产品。</p>
-<p>订阅产品可按<a href="https://openllc.app/answers/stripe-website/">定价、取消与退款示例</a>走一遍客户流程。多个产品另查<a href="https://openllc.app/answers/stripe-accounts/">销售主体、品牌和账户如何对应</a>及 <a href="https://docs.stripe.com/get-started/account/multiple-accounts">Stripe 多账户说明</a>。</p>
-<h3>如何记录第一笔真实交易</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<p>订阅产品可按<a href="#answer-stripe-website">定价、取消与退款示例</a>走一遍客户流程。多个产品另查<a href="#answer-stripe-accounts">销售主体、品牌和账户如何对应</a>及 <a href="https://docs.stripe.com/get-started/account/multiple-accounts">Stripe 多账户说明</a>。</p>
+<h2>如何记录第一笔真实交易</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>里程碑</th>
@@ -520,8 +513,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>常见误判</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>测试结账跑通</td>
 <td>沙盒支付、失败提示和退款测试</td>
 <td>将测试交易计入实际收入</td>
@@ -546,89 +538,88 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>银行入账行与该批次的对应关系</td>
 <td>又增加一笔销售收入</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>如果客户已付款而银行还没有入账，先查款项是否仍在支付平台余额中、是否已生成结算、是否有退款或限制通知。保留原订单，不要要求客户为同一笔成功交易再次付款。</p>
 <p><strong>完成标志</strong>是能从真实订单追溯到银行入账，或能说清当前停在哪一步、由谁跟进。</p>
-<h3>没到账，先确认谁在等钱</h3>
+<h2>没到账，先确认谁在等钱</h2>
 <ul>
-<li><strong>商家在等银行入账</strong>。找到 Payout 批次，按净额和预计到账日查流水。需要银行追查时，查看 <a href="https://docs.stripe.com/payouts/trace-id">Stripe 的 Trace ID 说明</a>和<a href="https://openllc.app/answers/stripe-payout/">结算状态排查步骤</a>。</li>
-<li><strong>客户在等银行卡退款</strong>。查原扣款是否已经撤销，再看退款详情里有没有 ARN 等银行参考号。参见 <a href="https://docs.stripe.com/refunds">Stripe 退款说明</a>和<a href="https://openllc.app/answers/stripe-refund/">给客户的回复示例</a>。</li>
+<li><strong>商家在等银行入账</strong>。找到 Payout 批次，按净额和预计到账日查流水。需要银行追查时，查看 <a href="https://docs.stripe.com/payouts/trace-id">Stripe 的 Trace ID 说明</a>和<a href="#answer-stripe-payout">结算状态排查步骤</a>。</li>
+<li><strong>客户在等银行卡退款</strong>。查原扣款是否已经撤销，再看退款详情里有没有 ARN 等银行参考号。参见 <a href="https://docs.stripe.com/refunds">Stripe 退款说明</a>和<a href="#answer-stripe-refund">给客户的回复示例</a>。</li>
 </ul>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/stripe/">查看美国账户申请条件</a> · <a href="https://openllc.app/start/pay/">按现有收款情况生成清单</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-stripe">查看美国账户申请条件</a> · <a href="https://openllc.app/start/pay/">按现有收款情况生成清单</a></p>
 <p><a href="#bank">← 企业开户</a> · <a href="#contents">目录</a> · <a href="#books">下一章 · 记账与对账 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="books"><h2>06 · 一笔订单怎样对到银行入账</h2>
+<section id="answer-stripe"><h3>美国 LLC 申请 Stripe 账户，地址、业务和银行怎么核对？</h3><p>以美国账户为例，逐项核对注册主体、实际经营地、业务范围、网站、结算账户及审核状态。</p><small>Stripe · 以当前账户页面为准 · 2026-12-17.2</small><h4>核对已有主体</h4><p>Stripe 对已登记的美国账户要求主体在美国注册，同时要求实际主要经营地址，不能用邮政信箱代替。整理成立记录、税号、代表人和实际持有人资料。若主要经营地在境外，另查跨地区开户条件，先确认地址和银行是否符合要求。</p><h4>用未登录窗口检查客户能看到什么</h4><p>从产品链接进入定价、购买和客服页面。写清内容、币种、收费周期、交付时间、取消与退款方式、隐私说明和可用联系方式。多款产品应能说明实际销售方和账单显示名称。网页示例、虚构评价和空白政策页不能证明真实经营。</p><h4>申请账户前怎样核对地区与银行？</h4><p>在激活前核实账户国家或地区。Stripe 说明正式账户激活后不能直接更改业务所属国家。把开户地区、户名、银行账户类型和结算币种列给渠道核实，特别是实际经营地与开户地区不同的情形。</p><h4>测试通过后，怎样确认能收款和提现？</h4><p>先测试结账、失败提示与退款流程，再在正式 Dashboard 核实待办、收款和结算状态。测试付款、真实客户付款成功、发起结算和银行入账分别记录。若收款或结算受限，请按账户通知补正，不要自行制造交易。</p><p><a href="https://docs.stripe.com/get-started/account/set-up">Stripe · 账户设置与业务验证</a> · <a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">Stripe · 美国账户要求</a> · <a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">Stripe · 跨地区开户条件</a> · <a href="https://stripe.com/legal/restricted-businesses">Stripe · 禁止和受限业务</a> · <a href="https://docs.stripe.com/get-started/checklist/website">Stripe · 网站检查清单</a></p></section><section id="answer-stripe-website"><h3>Stripe 网站审核要准备什么？SaaS 订阅页自查清单</h3><p>用一个没登录过的浏览器打开提交给 Stripe 的网址。沿着定价、结账、取消和求助走一遍，确认访客能说清买到什么、何时扣款，以及遇到问题找谁。</p><small>Stripe · 自营 SaaS 订阅网站 · 2026-12-17.1</small><h4>登录前能看到产品、价格和交付方式吗？</h4><p>直接打开申请中填写的产品页。把实际功能、套餐限制、交付时间和价格放在购买前能看到的位置。明确写出 USD 等币种，区分月付金额与按年一次扣款的金额。登录后才可体验的产品，可以给访客看真实示例或使用说明。</p><blockquote>示例文案「个人版每月 12 美元，每月可导出 100 份报告。付款后立即开通，按月自动续费。」把数字和交付条件换成产品真实规则。</blockquote><h4>取消续订和申请退款，各自怎么操作？</h4><p>检查定价页、结账提示和政策页是否一致。分别写清试用结束后何时收费、如何关闭续订、取消后能用到哪一天，以及哪些订单可以申请退款、在哪里申请、需要提供什么。实际登录一个测试账户，按说明找到取消入口。</p><blockquote>假设用户周一取消了月付计划。先在系统里查明是否立刻失去访问权、本期费用如何处理、下期还会不会扣款，再把这三个答案写进帮助页。</blockquote><h4>客户找得到销售方和客服吗？</h4><p>让一位没用过产品的人从付款页找到销售方、支持邮箱和另一种实际可用的联系方式。检查邮箱能否收到来信，工单能否得到回复。Stripe 建议提供多种直接联系方式。再核对收据、网站品牌和银行卡账单显示名称是否能让客户认出这笔付款。</p><h4>在手机和无痕窗口各走一遍</h4><p>从真实提交网址出发，检查 HTTPS、产品说明、隐私政策、适用的服务地区限制和售后链接。遇到空白页、无权限或循环跳转时，记下具体网址并修复。用测试环境核对结账与取消结果。网站信息齐全后，仍要单独核查业务限制、主体和账户通知。</p><p><a href="https://docs.stripe.com/get-started/checklist/website">Stripe · 网站检查清单</a> · <a href="https://docs.stripe.com/get-started/account/statement-descriptors">Stripe · 银行卡账单显示名称</a> · <a href="https://stripe.com/legal/restricted-businesses">Stripe · 禁止和受限业务</a></p></section><section id="answer-stripe-accounts"><h3>一家美国 LLC 做多个产品，要开几个 Stripe 账户？</h3><p>先按销售主体和税号分组。不同主体各有独立税号时，要分别开设 Stripe 账户。同一主体下的多个产品可以共用主体资料开设多个账户，是否拆分还要看客户认得出的账单名称和对账方式。</p><small>Stripe · 自营产品，不含代第三方收款 · 2026-12-17.1</small><h4>第一步，把产品和实际销售方列在同一张表里</h4><p>每个产品写一行，依次记录网站、合同中的销售方、收据抬头和收款主体。对照成立文件和税号记录确认公司归属，不要在共享表里写完整税号。一个 Stripe 账户只能对应一家企业的法律主体和税号。不同公司的产品即使由同一人开发，也要分别核对。</p><h4>同一家公司，客户看到扣款后认得出来吗？</h4><p>对照产品首页、付款页、收据、客服邮箱和银行卡账单显示名称。若两个独立品牌共用一套公开资料会让客户认错商户，优先评估分开运营。Stripe 允许同一主体的多个项目在不同账户使用相同的企业和税务资料。每个账户仍要如实配置对外信息。</p><blockquote>例如同一款笔记工具的个人版和团队版共用品牌、客服与账单名称，可以先按套餐区分。另一款完全不同品牌的图像工具，先请用户试读账单名称，确认能否认出购买记录。</blockquote><h4>共用账户时，怎样分清两款产品的收入？</h4><p>为每笔订单保留内部产品编号、订单号和对应的支付记录。按产品分别核对原价、退款和费用，再将同一结算批次的净额与银行入账核对。混合批次不要全算到其中一款产品。共用成本单列，避免两边都记全额。</p><h4>分开账户后，收款银行也必须分开吗？</h4><p>Stripe 的多账户说明允许分别指定收款账户，也允许使用同一银行账户，仍需满足各账户的银行验证要求。分别记录账户名称、结算币种和银行尾号。切换后台后先确认左上角的账户，再查看客户、办理退款或导出报表。</p><p><a href="https://docs.stripe.com/get-started/account/multiple-accounts">Stripe · 同一主体与多个收款账户</a> · <a href="https://docs.stripe.com/get-started/account/statement-descriptors">Stripe · 银行卡账单显示名称</a> · <a href="https://docs.stripe.com/reports/payout-reconciliation">Stripe · 结算批次对账报告</a></p></section><section id="answer-first"><h3>支付渠道已经开通，第一笔款怎样核对？</h3><p>按产品找到真实客户付款记录，分别核对客户支付、退款和渠道结算。</p><small>Stripe · 以当前账户页面为准 · 2026-12-17.1</small><h4>找对应订单</h4><p>核实当前为正式环境，订单和支付记录对应同一产品，交易状态确已成功。记下订单号、支付标识、日期、币种和金额。授权中、失败、退款及争议单独标记，不能用一张结账成功页面截图代替实际支付记录。</p><h4>查看结算批次</h4><p>在 Stripe 查找到账对应的 Payout，按批次核对其包含的交易与手续费。自动结算可用结算对账报告。手动结算通常需要结合余额报告自行匹配，不能假设一笔转账只对应一张订单。</p><p><a href="https://docs.stripe.com/reports/payout-reconciliation">Stripe · 结算批次对账报告</a> · <a href="https://docs.stripe.com/get-started/account/set-up">Stripe · 账户设置与业务验证</a></p></section><section id="answer-stripe-payout"><h3>Stripe 显示已付款，Mercury 没到账怎么查？</h3><p>先确认你看到的是客户付款成功，还是 Stripe 已向银行发起 Payout。找到结算批次后，按预计到账日、结算净额和收款账户核对。需要银行追查时，再找这笔 Payout 的 Trace ID。</p><small>Stripe 结算至商户银行账户 · 以 Mercury 为例 · 2026-12-17.1</small><h4>只有客户付款成功，在哪里看银行结算？</h4><p>在正式账户里找到原订单的付款记录，再打开 Payouts 查看是否已经生成结算批次。若尚未发起，先看余额何时可用、自动或手动结算设置和账户待办。可用日期、发起日期与预计到达银行的日期要分开记录。</p><blockquote>例如客户付了 100 美元，这笔和另一笔 50 美元一起结算。假设批次仅扣了 5 美元费用，就应在银行找 145 美元的入账。实际金额以该批次明细为准。</blockquote><h4>Payout 的 pending、in_transit 和 paid 有什么区别？</h4><p>pending 表示尚未提交给银行，in_transit 表示已提交、正在转送。看到 paid 后，按详情中的预计到账日、币种、净额和银行尾号核对 Mercury 流水。有的结算先显示 paid，之后才变成 failed。先刷新同一笔记录再判断。</p><h4>过了预计到账日，Trace ID 去哪里找？</h4><p>打开 Payouts 中对应的一笔，在 Details 查看 Trace ID。Stripe 的追踪说明建议，预期款项经过 10 个工作日仍未入账时，向收款银行提供该编号查询。凭据可能仍在生成，也可能显示 Unsupported。此时保留批次编号，向 Stripe 查询可用的追踪信息。</p><blockquote>给银行的查询示例「请协助查询预计于 [日期] 到账的 [币种和净额]，收款账户尾号 [四位]，银行追踪号 [Trace ID]。请确认是否已入账或退回。」仅在银行官方渠道提供。</blockquote><h4>如果状态变成 failed 或 canceled 呢？</h4><p>记录失败原因、批次编号与状态变更时间，在 Stripe 官方后台核对收款账户和待处理事项。向银行确认该账户能否接收对应币种和转账方式。核实原批次与余额变化后，再按平台提示处理。客户订单已付款时，不要为了补银行入账而再次向客户扣款。</p><p><a href="https://docs.stripe.com/payouts/trace-id">Stripe · 银行结算追踪号</a> · <a href="https://docs.stripe.com/api/payouts/object">Stripe · Payout 状态定义</a> · <a href="https://docs.stripe.com/payouts">Stripe · 结算安排与预计到账日</a> · <a href="https://docs.stripe.com/reports/payout-reconciliation">Stripe · 结算批次对账报告</a></p></section><section id="answer-stripe-refund"><h3>Stripe 已退款，客户银行卡没收到怎么办？</h3><p>先在原付款记录里查退款状态，再判断原扣款是否已经撤销。银行卡退款有时会让原扣款消失，客户未必能看到单独一笔入账。需要银行查询时，可以找 ARN 等退款参考号。</p><small>商家处理 Stripe 银行卡退款 · 2026-12-17.1</small><h4>先确认退款金额和状态</h4><p>在正式账户找到原付款，展开时间线中的退款详情，核对发起日期、退款币种、金额和当前状态。部分退款只核对退回的那一部分。若卡退款仍是 pending，检查可用余额和账户通知。明确失败时，先核实失败原因与资金去向，再安排后续退款。</p><h4>原扣款不见了，为什么没有退款记录？</h4><p>在原付款的退款事件中打开 View Details，查看是否标明 reversal。部分在扣款后很快发起的退款会以撤销形式处理，原扣款从账单消失，也就没有另一笔贷记。请客户同时查购买当天的原始扣款与后续账单。</p><blockquote>例如客户周二付款，当天申请全额退款。若详情明确显示 reversal，先请客户核对周二那笔扣款是否还在。仅凭今天没有新增入账，无法判断退款失败。</blockquote><h4>在哪里查 ARN、STAN 或 RRN？</h4><p>在该笔退款详情中找银行参考号。Stripe 说明，收到收单参考号 ARN 最多可能需要 7 个工作日。撤销交易没有 ARN，部分卡组织可提供 STAN 或 RRN，也有交易无法提供参考号。提供给客户的是这笔退款对应的编号，商家结算到银行的 Trace ID 不能替代它。</p><h4>怎样向客户说明预计时间和下一步？</h4><p>普通银行卡退款可能需要约 5 至 10 个工作日才显示，具体取决于发卡行。若已超过预计时间，提供可用的退款参考号，请客户联系发卡行。记录后续查询结果。不要索取完整卡号、安全码或网银截图，也不要仅因客户暂时看不到就重复退款。</p><blockquote>可回复「我们于 [日期] 为订单 [尾号] 退回 [金额和币种]，目前状态为 [实际状态]。如原扣款仍在、也没有看到退款，可向发卡行提供 [参考号类型及编号] 协助查询。」</blockquote><p><a href="https://docs.stripe.com/refunds">Stripe · 卡退款、撤销与银行参考号</a> · <a href="https://docs.stripe.com/payouts/trace-id">Stripe · 银行结算追踪号</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="books"><h2>06 · 一笔订单怎样对到银行入账</h2>
 <p>看到一笔钱，你能否查清它从哪里来、因何发生、属于哪个公司或产品，以及凭证放在哪里？以下是核对资金变化的示例，收入确认与税务归类需要单独判断。</p>
-<h3>用三个编号连起来</h3>
+<h2>用三个编号连起来</h2>
 <p>假设同一结算批次包含两张美元订单，之后有一笔退款。编号和日期均为虚构。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>日期</th>
 <th>事项</th>
-<th style="text-align:right">金额（USD）</th>
+<th>金额（USD）</th>
 <th>关联编号</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>3 月 29 日</td>
 <td>产品 A 收款</td>
-<td style="text-align:right">+60.00</td>
+<td>+60.00</td>
 <td>订单 A、批次 P</td>
 </tr>
 <tr>
 <td>3 月 30 日</td>
 <td>产品 B 收款</td>
-<td style="text-align:right">+40.00</td>
+<td>+40.00</td>
 <td>订单 B、批次 P</td>
 </tr>
 <tr>
 <td>3 月 31 日</td>
 <td>产品 A 部分退款</td>
-<td style="text-align:right">−10.00</td>
+<td>−10.00</td>
 <td>订单 A、退款 R、批次 P</td>
 </tr>
 <tr>
 <td>3 月 31 日</td>
 <td>渠道费用</td>
-<td style="text-align:right">−3.00</td>
+<td>−3.00</td>
 <td>批次 P</td>
 </tr>
 <tr>
 <td>4 月 2 日</td>
 <td>银行入账</td>
-<td style="text-align:right">+87.00</td>
+<td>+87.00</td>
 <td>批次 P、银行记录 D</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p><strong>先算渠道净额，再匹配银行流水。</strong> 这批款项预计结算 60 + 40 − 10 − 3 = 87 美元。4 月入账的 87 美元与 3 月的订单和退款关联，不再作为新的客户付款加入订单合计。</p>
 <p>若银行只收到 85 美元，保留 2 美元差异。先检查币种、汇率、付款状态、银行费用、跨批次调整和结算明细，找到依据后再归类。不能为了对平账本就补一笔虚构手续费。</p>
-<h3>Stripe 报表怎么选</h3>
+<h2>Stripe 报表怎么选</h2>
 <ul>
 <li>自动结算可参考 <a href="https://docs.stripe.com/reports/payout-reconciliation">Payout reconciliation</a> 查看批次包含的交易。</li>
 <li>手动结算通常要对照 <a href="https://docs.stripe.com/reports/balance">Balance report</a> 和银行记录核实。期初余额、期末余额和未结算款也要列入核对。</li>
 </ul>
 <p>不同币种分别对账。换汇时记录两端的币种、金额、日期和汇率依据，不要把港元和美元的数字直接相加。</p>
-<h3>一家公司、多个产品</h3>
+<h2>一家公司、多个产品</h2>
 <p>产品 A 的广告支出 80 美元，两个产品共用主机 30 美元。可以把 30 美元留作公共费用，也可以按有依据的方式分摊。两种记录下公司总支出都应为 110 美元。</p>
 <p>另建所有人往来记录。创始人用个人卡垫付州费时，保留付款人与服务对象、收据及后续偿还情况。不要把个人垫付当作销售收入，也不要在偿还时再次记录同一笔原始成本。参阅 <a href="https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep">IRS 经营记录说明</a>。</p>
-<h3>每月关账前</h3>
+<h2>每月关账前</h2>
 <ul>
-<li class="todo">□　订单、退款、渠道费用和银行实收能按编号对应。</li>
-<li class="todo">□　未达款和差异有原因或跟进人，跨月记录仍可追溯。</li>
-<li class="todo">□　按公司、产品和币种复核汇总，公共费用没有重复。</li>
-<li class="todo">□　导出当月报表并保存原始凭证，更新<a href="#checklists">所有人往来表</a>。</li>
+<li><input type="checkbox" disabled=""> 订单、退款、渠道费用和银行实收能按编号对应。</li>
+<li><input type="checkbox" disabled=""> 未达款和差异有原因或跟进人，跨月记录仍可追溯。</li>
+<li><input type="checkbox" disabled=""> 按公司、产品和币种复核汇总，公共费用没有重复。</li>
+<li><input type="checkbox" disabled=""> 导出当月报表并保存原始凭证，更新<a href="#checklists">所有人往来表</a>。</li>
 </ul>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/settle/">核对结算批次与银行实收</a> · <a href="https://openllc.app/tools/ledger/">在本机记录收支</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-settle">核对结算批次与银行实收</a> · <a href="https://openllc.app/tools/ledger/">在本机记录收支</a></p>
 <p><a href="#payments">← Stripe 收款</a> · <a href="#contents">目录</a> · <a href="#funds">下一章 · 资金回国 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="funds"><h2>07 · 从公司收款到境内个人到账</h2>
+<section id="answer-settle"><h3>Stripe 结算到 Mercury，要再记一笔收入吗？</h3><p>先沿着订单找到结算批次，再把银行入账和该批次对应起来。核对客户付款合计时，避免把同一笔钱算两次。</p><small>对账示例 · 不涉及税务认定 · 2026-12-17.1</small><h4>先核对批次构成</h4><p>假设客户付款 1,000 美元，退款 50 美元，手续费 30 美元。该批次结算净额为 920 美元。</p><blockquote>USD 1,000 − USD 50 − USD 30 = USD 920</blockquote><h4>把银行到账关联到原批次</h4><p>把批次编号、转出日期、币种和收款账户与银行流水对应起来。跨月到账也要保留原付款日和实际到账日。若银行只收到 915 美元，先把 5 美元列为差异，查明是否有换汇、其他扣款或跨批调整，再归类。</p><p><a href="https://docs.stripe.com/reports/payout-reconciliation">Stripe · 结算批次对账报告</a></p></section><section id="answer-products"><h3>一家公司有多个产品，公共费用怎么记录？</h3><p>可以独立记录产品支出，也可以保留公司公共费用。暂不确定的项目留在待确认区。</p><small>跨州通用 · 不限主体 · 2026-12-17.1</small><h4>先核对用途</h4><p>核对交易、合同或收据。有明确产品归属时再选产品。</p><h4>检查公司合计</h4><p>例如 A 产品广告 80 美元、两款产品共用主机 30 美元。公司总支出为 110 美元。若将 30 美元按实际使用量分到两个产品，就不要再在公共费用中重复保留这笔金额。保留分配依据，账面示例不决定税务扣除。</p><p><a href="https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep">IRS · 经营凭证与记录</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="funds"><h2>07 · 从公司收款到境内个人到账</h2>
 <p>银行账户里有余额，并不能说明公司应当用什么名义向个人付款。先把业务事实和收款人身份核对清楚，再决定使用哪个账户、需要哪些材料，以及是否应在办理前咨询专业人士。</p>
-<h3>先拆开三段记录</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>先拆开三段记录</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>资金变化</th>
@@ -636,8 +627,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>可供核实的材料举例</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>客户向公司支付</td>
 <td>谁签约、卖了什么、何时交付？</td>
 <td>合同、订单、交付记录、支付渠道账单</td>
@@ -652,89 +642,88 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>账户能否接收这种款项？银行如何核实原始来源？</td>
 <td>上游付款证明、银行收付流水、币种和汇率记录、收款行要求的其他材料</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>一笔钱未必会走完三段。不要把公司销售收入、个人所得和同名账户间的转账记成同一件事。</p>
-<h3>公司向个人付款前</h3>
+<h2>公司向个人付款前</h2>
 <p>举例来说，创始人此前垫付了州注册费。应先找出州政府收据、个人付款记录、费用由公司承担的依据和拟偿还金额。若金额还包括报酬或其他款项，分别核对事实。不能把所有付款统一写成报销、工资、分红或借款。</p>
 <p>若不清楚持有结构、税务分类或公司文件允许哪种安排，先暂停付款，准备材料给熟悉两地规则的专业人士。不要用虚构合同补齐凭证。</p>
-<h3>是否需要香港个人账户？</h3>
+<h2>是否需要香港个人账户？</h2>
 <p>香港账户是可选环节。先问收款行能否按真实交易背景办理，再评估是否需要增加中间账户。按<a href="https://www.hkma.gov.hk/eng/smart-consumers/account-opening/information-required">香港金融管理局开户资料说明</a>，向拟使用的银行核实身份、住所、开户目的、预计交易和资金来源要求。</p>
 <p>建议把问题写成一封简短询问。</p>
 <blockquote>
 <p>本人是境外公司的【真实身份】，拟因【真实业务原因】从该公司账户收到【币种和金额范围】。请问此类个人账户能否受理？需要哪些来源、双方关系及用途材料？如果后续汇往本人在内地的账户，还需提供哪些资料？</p>
 </blockquote>
 <p>分别向汇出行、香港银行和境内收款行确认各自涉及的环节。记录回复日期和受理渠道。即使香港账户与境内账户同名，也要保留最初公司的付款依据。不要借用他人的账户或额度。</p>
-<h4>银行都确认可以办理后，怎样比较成本？</h4>
-<p>固定同一笔本金、报价时点和最终收款币种。分开记录从本金扣除的费用和另付费用。若经香港收付，逐段记录银行回单和实际兑换价，避免把香港入账和最终实收重复相加。任一环节无法确认账户用途时，先停下核实。<a href="https://openllc.app/answers/china-transfer/">查看两条路径的询证问题与费用算例</a>。</p>
-<h3>境内入账和结汇</h3>
+<h3>银行都确认可以办理后，怎样比较成本？</h3>
+<p>固定同一笔本金、报价时点和最终收款币种。分开记录从本金扣除的费用和另付费用。若经香港收付，逐段记录银行回单和实际兑换价，避免把香港入账和最终实收重复相加。任一环节无法确认账户用途时，先停下核实。<a href="#answer-china-transfer">查看两条路径的询证问题与费用算例</a>。</p>
+<h2>境内入账和结汇</h2>
 <p><strong>收汇、账户入账和兑换人民币要分开询问。</strong> 先确认款项属于哪类业务、适用何种账户，再问能否结汇和要提交的证据。</p>
 <ul>
 <li>《<a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">个人外汇管理办法</a>》第七条、第三十二条涉及交易真实性和个人外汇储蓄账户的收支范围。不能把这类个人账户默认当作公司的经营收款账户。</li>
 <li>《<a href="https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf">经常项目外汇业务指引（2020 年版）</a>》第 54–56 条规定，个人结汇和境内个人购汇的年度便利化额度分别为每人每年等值 5 万美元。该额度不能直接当作跨境汇款上限或受理保证。</li>
 <li>符合条件的境内个人经常项目结汇，可向银行核实凭身份证件及有交易金额的资金来源材料办理不占用便利化额度的业务。经营性收付和资本项目另行核实。不得拆分规避监管、借用额度或申报虚假用途。</li>
 </ul>
-<h3>个人税务记录</h3>
+<h2>个人税务记录</h2>
 <p>先核实个人税收居民身份、收入取得时间、所得来源和性质。不要仅按银行所在地、美国 LLC 分类或资金转回日期判断。对确属中国居民个人取得的境外所得，财政部、税务总局<a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html">2020 年第 3 号公告</a>规定在取得所得的次年 3 月 1 日至 6 月 30 日申报。按实际情况另核对抵免条件和完税凭证。</p>
 <p><strong>完成标志</strong>是每一段交易都有可解释的事实、日期、金额和凭证。只按最终目标账户的实际入账汇总实收，中间账户留作核对。仍在审核或发生退汇时保留原记录和跟进编号。</p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/funds/">核对付款依据和账户用途</a> · <a href="https://openllc.app/tools/funds/">整理资金回国资料清单</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-funds">核对付款依据和账户用途</a> · <a href="https://openllc.app/tools/funds/">整理资金回国资料清单</a></p>
 <p><a href="#books">← 对账</a> · <a href="#contents">目录</a> · <a href="#annual">下一章 · 年度合规 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="annual"><h2>08 · 年度维护与关联交易</h2>
+<section id="answer-funds"><h3>资金回国前，需要整理哪些业务材料？</h3><p>把客户付给公司、公司付给个人和个人汇入境内分开核对。每一段分别确认交易性质、账户用途、银行要求和税务记录。</p><small>跨境往来 · 仅用于资料整理 · 2026-12-17.1</small><h4>先确定公司为什么付给个人</h4><p>把销售合同、订单、结算单和公司银行入账对应起来。再核对公司向个人付款的实际事实，可能涉及劳务、费用报销、借款偿还或所有人分配，不能仅按哪个选项方便入账来命名。事实不清时先暂停，向熟悉双方规则的专业人士核实。</p><h4>怎样把一笔付款说明清楚？</h4><p>按真实情况准备依据。报销可整理原发票、垫付流水和审批，服务款可整理合同、交付和计价，分配可整理持有关系、账目和决议。把文件金额与实际付款对应。材料能解释业务，不代表银行已同意办理。</p><h4>汇款前分别问哪两家银行？</h4><p>向汇出行确认能否从该公司账户向该个人支付这类款项。向收款行确认能否使用本人拟收款账户，问清币种、真实用途、所需原件或翻译件、费用和退汇处理。境内个人外汇储蓄账户的收支范围有限，不能默认用它代收公司的经营款。</p><h4>按实际结果登记</h4><p>分别记录公司转出、可选的香港中间收付、境内账户入账和结汇凭证。保存各段原币金额、费用、汇率和关联编号。退回或待审核的款项不计入已到账。银行接受汇款后，仍需单独核对申报事项。</p><p><a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">国家外汇管理局 · 个人外汇管理办法</a> · <a href="https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf">国家外汇管理局 · 经常项目外汇业务指引（PDF，第 54–56 条）</a> · <a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html">财政部、税务总局 · 境外所得个人所得税政策</a></p></section><section id="answer-china-transfer"><h3>美国 LLC 的钱回国，直接汇到内地还是先到香港个人账户？</h3><p>先说明美国公司为什么要付款给你本人。如果只有公司销售收入，还说不清个人收款依据，就先留在公司账户核实。只有账户用途、交易性质及两地要求都明确后，才值得比较直汇和经香港收款的费用。</p><small>中国内地个人拟收取境外公司付款 · 仅作询证与费用比较，不构成账户准入结论 · 2026-12-17.1</small><h4>先把公司收到的钱和个人应得的钱分开</h4><p>以一笔软件订阅为例。客户向 LLC 购买服务，平台结算到公司账户，这两份记录可以解释公司的收入。即使你是唯一成员，仍要单独说明公司为什么向你支付这笔金额。先和熟悉中美情况的专业人士核实公司税务分类、双方关系、付款依据与申报安排。</p><blockquote>比如公司本月收到 3,000 美元，你曾垫付 180 美元的公司软件费。原始账单、个人付款流水和报销记录只能解释对应的 180 美元。剩余款项若没有其他依据，不能一起写成报销。</blockquote><h4>两条路径分别要向哪些银行确认？</h4><p>第一步先询问汇出行能否按这笔真实业务向个人付款，再问内地收款行个人账户能否办理该类收付。内地个人外汇储蓄账户有收支范围限制，不能默认用来收取公司的经营款。如果加入香港账户，还要确认该账户允许接收这笔公司付款并按实际用途汇出。</p><div class="table" tabindex="0"><table><thead><tr><th>核对事项</th><th>直接汇到内地</th><th>经本人香港账户</th></tr></thead><tbody><tr><td>付款关系</td><td>境外公司付给个人</td><td>公司付个人，再由本人跨境汇款</td></tr><tr><td>需要问的机构</td><td>公司汇出行、内地收款行</td><td>另问香港银行收款与汇出限制</td></tr><tr><td>要保留的凭证</td><td>付款依据及两端回单</td><td>另留香港收款、转出及换汇记录</td></tr><tr><td>暂停条件</td><td>收款依据或账户用途未确认</td><td>任一段用途、来源或材料未确认</td></tr></tbody></table></div><h4>银行说暂时不能收，下一步怎么办？</h4><p>先区分缺材料、账户类型不适用、业务性质待定和需要另行办理登记等不同原因。请银行说明适用的办理渠道。涉及出资返还、股权转让或跨境借贷时，先核对资本项目要求。若收款依据或账户用途仍不清楚，暂停转账。不要换用亲友账户、拆分金额、伪造合同或把经营收入改写为生活费。</p><h4>两边都确认可办理后，怎样比实际到手金额？</h4><p>固定同一付款本金和报价时间，逐段记录汇出费、中间行扣费、收款费及换汇价。先分清费用从本金扣除还是由公司另外支付。若途经香港再换一次币种，使用实际两段汇率。下例假设费用全从美元本金扣除，香港环节仍用美元，最后只换一次人民币。</p><blockquote>纯算术示例。直汇从 1,000 美元扣 10 美元，按每美元 7.10 元折算，实收 7,029 元。经香港两段共扣 17 美元，按 7.12 折算，实收 6,998.96 元。第二个汇率更高，最终少收 30.04 元。示例不代表银行报价或可行性。</blockquote><h4>钱到了以后，还要核对哪些事？</h4><p>分开记录公司汇出、香港账户收付（如有）、内地入账、结汇和税务申报。个人结汇的年度便利化额度不能证明这笔款项能进入个人账户。若属于中国税收居民个人，还需按所得性质和来源地核实申报、抵免及凭证要求。保存回单和银行答复，香港中间入账只计作过程。</p><blockquote>向银行说明「付款人是 ___ 公司，我与它的关系为 ___。本次付款事实为 ___，金额和币种为 ___，拟用 ___ 账户接收。我能提供 ___，请确认账户能否办理、所需材料、登记要求、结汇条件及退汇费用。」</blockquote><p><a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">国家外汇管理局 · 个人外汇管理办法</a> · <a href="https://www.hkma.gov.hk/eng/smart-consumers/account-opening/information-required">香港金融管理局 · 账户申请资料</a> · <a href="https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf">国家外汇管理局 · 经常项目外汇业务指引（PDF，第 54–56 条）</a> · <a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html">财政部、税务总局 · 境外所得个人所得税政策</a> · <a href="https://www.irs.gov/instructions/i5472">IRS · Form 5472 申报说明</a></p></section><section id="answer-hongkong"><h3>香港个人账户是否适合接收这笔款项？</h3><p>是否经过香港取决于实际用途和各家银行的要求。多经过一个账户，付款方、款项性质和应核实的事项仍然存在。</p><small>香港个人账户 · 先向开户行确认用途 · 2026-12-17.1</small><h4>先确认个人账户的使用范围</h4><p>先核实香港银行的开户资格和该账户用途。按实准备证件、居住信息、开户目的、预期交易及资金来源。把境外公司付款人、个人收款人和双方关系说清，逐项询问该账户可否接收、再汇出。</p><h4>从香港再转回内地还要留什么？</h4><p>保留公司付款依据、香港入账和汇出记录以及内地收款通知。即使两端是本人账户，也应能解释最初公司款项的来源。若任一银行无法确认可受理，先核对或更换合适的账户安排，勿拆分或借用账户。</p><p><a href="https://www.hkma.gov.hk/eng/smart-consumers/account-opening/information-required">香港金融管理局 · 账户申请资料</a> · <a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">国家外汇管理局 · 个人外汇管理办法</a></p></section><section id="answer-exchange"><h3>个人每年等值 5 万美元，究竟指什么？</h3><p>先区分跨境汇入、外汇入账和兑换人民币。年度便利化额度对应结汇和购汇业务，不能直接套用为每人可接收多少公司款。</p><small>中国内地 · 境内个人经常项目结汇 · 2026-12-17.1</small><h4>先区分汇款、结汇和购汇</h4><p>外汇局对个人结汇和境内个人购汇分别实行每人每年等值 5 万美元的便利化额度。它不等于跨境汇款上限，也不等于额度内的任何资金都能通过个人账户办理。先确认身份、交易类别与账户用途。</p><h4>超过便利化额度怎么办？</h4><p>符合条件的境内个人经常项目结汇，可向银行提交有效身份证件和能够证明资金来源及交易金额的材料，询问是否可以不占用便利化额度办理。资本项目及经营性收付另行核实。不得借用他人额度、拆分规避监管或虚构用途。</p><p><a href="https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf">国家外汇管理局 · 经常项目外汇业务指引（PDF，第 54–56 条）</a> · <a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">国家外汇管理局 · 个人外汇管理办法</a></p></section><section id="answer-income"><h3>中国税收居民个人收到境外款项，何时核对申报？</h3><p>公司营业收入、个人实际取得的所得和银行转账是不同记录。先核实个人税收居民身份和所得来源，再判断申报年度。</p><small>中国税收居民个人 · 境外所得核对 · 2026-12-17.1</small><h4>怎样确定所得来源与归属？</h4><p>整理实际提供劳务的地点、合同双方、公司与个人的法律关系、取得时间和金额。境外公司付款不必然代表同一种境外所得。不要只凭收款银行所在地、转账备注或美国 LLC 的税务分类确定中国税务处理。</p><h4>境外所得的申报时间与凭证</h4><p>对确认属于中国居民个人取得的境外所得，财政部、税务总局公告规定在取得所得的次年 3 月 1 日至 6 月 30 日申报。不要直接按资金转回日推算。按国家或地区整理收入、已纳税款和完税凭证，向主管税务机关核实抵免条件和适用年度。</p><p><a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html">财政部、税务总局 · 境外所得个人所得税政策</a></p></section><section id="answer-arrival"><h3>香港账户的中间入账也计入最终实收吗？</h3><p>统计最终实收时，按目标账户的入账记录汇总。中间转账留作核对，避免在合计中重复计算。</p><small>到账记录示例 · 不判断银行准入 · 2026-12-17.1</small><h4>确认目标账户</h4><p>以最终指定账户的银行入账为准。香港同名账户作为中间环节时，关联上游公司付款和后续转出，不在最终到账中重复计算。没有香港账户时直接按真实交易路径核对。</p><h4>遇到多笔实际入账怎样核对？</h4><p>例如两个独立客户批次，最终人民币实收分别为 4,200 元和 2,800 元，合计 7,000 元。已扣费用不再扣减。示例仅复核已发生的到账，不建议拆分汇款，不能合并不同币种的数字直接相加。</p><p><a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">国家外汇管理局 · 个人外汇管理办法</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="annual"><h2>08 · 年度维护与关联交易</h2>
 <p>按公司和年度各建一份记录。先分清州登记、联邦申报、银行核验及个人税务分别由谁负责。即使尚无销售，也应核对是否发生出资、代付或其他关联交易。</p>
-<h3>Wyoming 年报和许可税</h3>
+<h2>Wyoming 年报和许可税</h2>
 <ol>
 <li>在 <a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz 企业查询</a>核实公司名称、Filing ID、Initial Filing 和当前状态。</li>
 <li>在<a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">年报入口</a>核对本期记录。普通 Wyoming LLC 的年报到期日是每年成立周年所在月的第一天。例如登记日期为 2025 年 11 月 25 日，下一年的年报到期日为 2026 年 11 月 1 日。</li>
 <li>按<a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州务卿费表</a>与当期工作表核实在 Wyoming 境内持有并使用的适用资产金额。许可税取 <strong>60 美元</strong>与<strong>适用资产 × 0.0002</strong> 中的较高值。不能把全球销售额直接填入资产栏。</li>
 <li>已有代理代办时先问清是否已提交。自办时保留提交副本和付款凭证，再查询官方状态。逾期、需更正或状态异常时看当期官方说明，不要再交一份原始年报来尝试覆盖。</li>
 </ol>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
-<th style="text-align:right">假设的适用州内资产</th>
-<th style="text-align:right">按比例计算</th>
-<th style="text-align:right">取高后的许可税</th>
+<th>假设的适用州内资产</th>
+<th>按比例计算</th>
+<th>取高后的许可税</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:right">100,000 美元</td>
-<td style="text-align:right">20 美元</td>
-<td style="text-align:right">60 美元</td>
+<tbody><tr>
+<td>100,000 美元</td>
+<td>20 美元</td>
+<td>60 美元</td>
 </tr>
 <tr>
-<td style="text-align:right">400,000 美元</td>
-<td style="text-align:right">80 美元</td>
-<td style="text-align:right">80 美元</td>
+<td>400,000 美元</td>
+<td>80 美元</td>
+<td>80 美元</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>当前年报入口列出的在线处理费为 2.4%，最低 1 美元。以最低许可税为例，网上支付合计为 61.44 美元。年报费用超过 500 美元时不允许网上申报，按向导核对打印与邮寄要求。注册代理的续费及年报代办费另算。</p>
-<h3>没有营业收入，为什么还要检查 Form 5472？</h3>
+<h2>没有营业收入，为什么还要检查 Form 5472？</h2>
 <p>假设公司 12 月成立，创始人用个人卡支付了设立费用，之后又向企业账户转入启动资金。客户付款为零，仍然有两笔需要核实的往来。</p>
-<h4>第一步 · 核实实体范围</h4>
+<h3>第一步 · 核实实体范围</h3>
 <p>先查<a href="https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc">联邦税务分类</a>、直接和间接持有人及其税务身份、是否做过公司纳税选择。以下特别提示针对外国人全资持有、在美国设立、联邦所得税上不与所有人分开看待的实体（foreign-owned U.S. disregarded entity）。仅凭“单人 LLC”或个人国籍无法得出这一结论。</p>
-<h4>第二步 · 核对交易</h4>
+<h3>第二步 · 核对交易</h3>
 <p>对照 <a href="https://www.irs.gov/instructions/i5472">IRS Form 5472 说明</a>的 Who Must File、Exceptions 和 Part V。按每个关联方整理出资、分配、借款、偿还、代付、设立或解散相关事项。保留付款人、币种、日期、金额及依据。逐项确认哪些属于可报告交易、是否适用例外，以及是否需要单独附件。</p>
-<h4>第三步 · 核对表格、期限和送达</h4>
+<h3>第三步 · 核对表格、期限和送达</h3>
 <ul>
 <li>这类外国人全资持有的美国税务忽略实体如须申报，按特别说明将 Form 5472 附在形式性 Form 1120 后。核实每个关联方是否需要单独表格。该类实体不能电子申报 Form 5472，须查专用传真或邮寄地址。</li>
 <li>先确认税年结束日，再读适用年度 <a href="https://www.irs.gov/instructions/i1120">Form 1120 说明</a>。一般规则为税年结束后第 4 个月的第 15 日，另核对短税年、六月年结、周末和法定假日等例外。</li>
 <li>如需申请延期，核对 <a href="https://www.irs.gov/instructions/i7004">Form 7004</a> 及 Form 5472 中适用于该实体的特殊提交要求，在原截止日前处理。不要将常规表格地址或 EIN 传真号码直接套用。</li>
 <li>迟报或未按要求申报 Form 5472 可能产生 25,000 美元起的罚款。无法判断适用性、已逾期或收到通知时，尽快带原件和交易记录寻求专业帮助。</li>
 </ul>
-<h3>BOI、人员变动与账户核验</h3>
+<h2>BOI、人员变动与账户核验</h2>
 <p>按 <a href="https://www.fincen.gov/boi">FinCEN 当前 BOI 说明</a>，在美国法律下设立的实体免于这项报告。若实体在外国设立后才登记进入美国，应另查定义、豁免及适用期限。银行对受益人的核验、州年报及税务事项仍需分别处理。</p>
 <p>地址或负责人改变时，分别核对州、IRS、银行及支付平台留档。根据 <a href="https://www.irs.gov/forms-pubs/about-form-8822-b">IRS Form 8822-B 说明</a>，负责人变更须在 60 天内报告。只更换注册代理时，应先确认哪些信息实际发生了变化。</p>
 <p><strong>完成标志</strong>是每项义务都有适用性依据、期间、截止日、处理状态和证据位置。仍未确定的事项应列明下一次跟进日。</p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/federal/">核对关联交易与申报范围</a> · <a href="https://openllc.app/start/existing/">按已有公司进度开始</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-federal">核对关联交易与申报范围</a> · <a href="https://openllc.app/start/existing/">按已有公司进度开始</a></p>
 <p><a href="#funds">← 资金回国</a> · <a href="#contents">目录</a> · <a href="#exit">下一章 · 退出与归档 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="exit"><h2>09 · 停止经营、解散与归档</h2>
+<section id="answer-report"><h3>怀俄明州 LLC 年报日期怎么看？</h3><p>怀俄明州州务卿说明，LLC 年报到期日为成立周年所在月份的第一天。请用本公司的实际登记记录核实本期日期。</p><small>怀俄明州 LLC · 2026 年示例 · 2026-12-17.1</small><h4>先核实注册州和公司</h4><p>在 WyoBiz 查询企业，核对名称、Filing ID、Initial Filing 和当前状态。年报入口需要登记编号。已提交但需修正时，先看更正说明，不能把再交一份原始年报当成更正。</p><h4>按所属年度核对</h4><p>例如，初始登记日期为 2025 年 11 月 25 日，2026 年对应的年报到期日为 11 月 1 日。请再到州政府网站确认本期记录。</p><h4>年报许可税怎样计算？</h4><p>在怀俄明州境内持有并使用的适用资产金额乘以 0.0002，与 60 美元取较高值。资产口径请核对州工作表，勿用全球销售额代替。WyoBiz 目前另收 2.4% 在线处理费，最低 1 美元。年报费用超过 500 美元时不允许线上申报，请按向导打印并核对邮寄要求。</p><blockquote>适用资产 100,000 美元时计算值为 20 美元，采用 60 美元。若在线付费，另加 1.44 美元，共 61.44 美元。适用资产 400,000 美元时许可税为 80 美元，处理费另计。</blockquote><h4>日期已过，先查结果</h4><p>先查州记录和代理回执，核实是否已报、已付款、待更正或状态异常。设立说明提示，逾期 60 天仍未付可能面临解散。不要把这段时间当作新的截止日。状态异常时先向州务卿核实补救流程。</p><p><a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">怀俄明州州务卿 · 年报说明</a> · <a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">州务卿 · 设立费与年报许可税（PDF）</a> · <a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz · 企业名称与登记查询</a> · <a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf">州务卿 · LLC 成立表及代理同意书（PDF）</a></p></section><section id="answer-federal"><h3>没有营业收入的美国单人 LLC 还要查 Form 5472 吗？</h3><p>要核对所有权、美国联邦税务分类及关联交易。即使没有销售，公司设立、出资或分配也可能需要记录并报告。</p><small>美国联邦 · 外国人全资持有的美国税务忽略实体 · 2026-12-17.1</small><h4>先确认是否属于外国人全资持有的美国税务忽略实体</h4><p>查清公司设立地、直接与间接持有人、本年度税务身份和是否作过公司纳税选择。本篇针对由一名符合美国税法定义的外国人全资持有、联邦所得税上不与所有人分开看待的美国实体。持有人国籍不是唯一标准。多人 LLC 或已选择公司纳税的情形需要另查。</p><h4>没有销售时也检查 Part V</h4><p>从成立日起逐笔检查所有人及其他关联方的出资、分配、代付设立费、借款和偿还。保留付款方、日期、币种、金额和依据。按 IRS 的可报告交易定义及申报例外核实，不要仅凭收入为零就跳过。</p><blockquote>创始人用个人卡支付州费，之后又向公司转入启动资金。即使客户尚未付款，也要带上两笔凭证核对关联交易。</blockquote><h4>Form 5472 和形式性 Form 1120 有什么关系？</h4><p>这类实体如须申报，按 IRS 特别说明将 Form 5472 附在形式性 Form 1120 后。多名关联方需分别核对表份数。使用 5472 说明中的专用传真或邮寄渠道，不能照搬常规 1120 地址或直接电子申报。留存签署件、附件与发送证据。</p><h4>怎样核实 Form 7004 延期与原截止日？</h4><p>先确认税年截止日，再查适用年度 Form 1120 说明。一般规则为税年结束后第 4 个月的第 15 日，另查短税年、六月年结、周末和法定假日例外。需要延期时，应在原期限内按 5472 的特殊说明提交 Form 7004。逾期或不合规申报可能触发 25,000 美元起的罚款，请尽早找专业人士核对。</p><p><a href="https://www.irs.gov/instructions/i5472">IRS · Form 5472 申报说明</a> · <a href="https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc">IRS · LLC 分类与成员说明（不审核协议条款）</a> · <a href="https://www.irs.gov/instructions/i1120">IRS · Form 1120 期限与特殊情况</a></p></section><section id="answer-boi"><h3>美国成立的 LLC 还要向 FinCEN 报 BOI 吗？</h3><p>先看实体依据哪里的法律设立。美国本土设立与境外设立后登记进入美国，是两种不同情形。</p><small>FinCEN · 区分美国设立与境外设立后赴美登记 · 2026-12-17.1</small><h4>在美国州法下新设的公司</h4><p>按 FinCEN 当前公告，美国设立的实体免于该项受益所有权信息报告。仅因所有人住在中国，不会把一个在 Wyoming 新设的 LLC 变成外国设立实体。遇到付费催报邮件时，先从官方入口复核。</p><h4>境外设立后再登记进入美国</h4><p>如果实体依外国法律成立，之后通过提交文件在美国州或部落辖区登记经营，可能仍需申报。逐项查 reporting company 定义、豁免和期限。BOI 的豁免不免除银行的受益人核验、州年报或联邦税务核对。</p><p><a href="https://www.fincen.gov/boi">FinCEN · BOI 当前适用范围</a></p></section><section id="answer-calendar"><h3>年度维护时，哪些日期可以自己调整？</h3><p>把外部截止日期、服务续费日期和个人准备日分开。调整准备时间不改变外部期限。</p><small>跨州通用 · 外部期限按实际主体核实 · 2026-12-17.1</small><h4>查清日期来源</h4><p>年报等外部事项请查对应州主管机构的说明，服务续费请查合同。个人日历中可另设一个提前准备的日期。</p><h4>每年单独记录</h4><p>分别建立州年报、联邦及个人事项的记录，列出适用主体、税年、截止依据和负责跟进的人。上一年结果未定时保留待查标记，不要用创建下一年度任务的方式覆盖。换州后，请从对应州的官方查询开始。</p><p><a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">怀俄明州州务卿 · 年报说明</a> · <a href="https://www.irs.gov/instructions/i1120">IRS · Form 1120 期限与特殊情况</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="exit"><h2>09 · 停止经营、解散与归档</h2>
 <p>先确认你想结束什么。关闭一个产品、停止代理续费、注销平台账户、解散 LLC 和停用 IRS 企业税务账户分别由不同机构处理。</p>
-<h3>先画出依赖关系</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>先画出依赖关系</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>要停止的事项</th>
@@ -742,8 +731,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>容易遗漏</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>一款产品</td>
 <td>仍在履行的合同、订阅、用户通知和退款安排</td>
 <td>同一公司下其他产品仍在经营</td>
@@ -768,31 +756,31 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>管理文件、内部批准、债务清理和适用州手续</td>
 <td>还在其他州有登记或税务账户</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>这些事项相互依赖。先确认何时需要用账户支付费用或接收退款，再决定关停时间。不要照固定顺序一次关闭全部服务。</p>
-<h3>Wyoming 州手续</h3>
+<h2>Wyoming 州手续</h2>
 <p>查<a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">企业当前状态</a>，对照 <a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf">Articles of Dissolution 原表</a>。当前表格要求实体处于有效且符合良好存续条件的状态，申请人须能确认已满足解散和清算要求。表格列明费用为 60 美元，需按当期说明邮寄，不接受电子邮件提交。</p>
 <p>如果已被行政解散、出现争议或尚有未清债务，先向州务卿和专业人士核实适用路径。寄出文件后记录付款、物流与受理结果。正式生效日应以官方记录为准。</p>
-<h3>联邦及最后一期记录</h3>
+<h2>联邦及最后一期记录</h2>
 <ul>
 <li>按 <a href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS 关闭企业清单</a>核实最后一期申报、适用雇员事项、应付款项及记录留存。</li>
 <li>将解散、清算分配及所有人往来一并带入<a href="#annual">关联交易核对</a>。最后一个税年可能不足 12 个月，请重新核实期限。</li>
 <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/if-you-no-longer-need-your-ein">IRS 关于停用 EIN 的说明</a>指出，已分配的号码会永久关联该实体。核实尚未处理的申报和税款，再按官方要求准备停用申请。寄送当天复核地址与附件。</li>
 </ul>
-<h3>归档和收尾</h3>
+<h2>归档和收尾</h2>
 <p>请将内部批准记录、州文件、服务终止确认、银行对账单、支付平台导出、税表与附件、付款及投递回执分类保管。每类资料分别确认适用的保存期限。测试备份能否打开，并保留一个可继续接收后续通知的安全渠道。</p>
 <p><strong>完成标志</strong>是每个涉及的机构均有独立结果或待跟进记录。不要以余额为零、已停止使用网站或本机清单打勾代替正式结果。</p>
-<h3>在线继续</h3>
-<p><a href="https://openllc.app/answers/close/">核对退出前的遗留事项</a> · <a href="https://openllc.app/tools/backup/">查看本机备份与恢复</a></p>
+<h2>在线继续</h2>
+<p><a href="#answer-close">核对退出前的遗留事项</a> · <a href="https://openllc.app/tools/backup/">查看本机备份与恢复</a></p>
 <p>本机备份工具用于保存或读取 OpenLLC 中的记录，无法办理公司解散。</p>
 <p><a href="#annual">← 年度维护</a> · <a href="#contents">目录</a> · <a href="#checklists">复制核对表 →</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="checklists"><h2>空白核对表</h2>
+<section id="answer-close"><h3>决定注销公司，先核对哪些遗留事项？</h3><p>先确认退出范围，整理未履行的约定、未结款项和需保留的资料。具体手续请按注册地及实际情况核实。</p><small>跨州通用 · 不限主体 · 2026-12-17.1</small><h4>确认要结束什么</h4><p>停用产品、归档工作空间和注销公司是三件不同的事。先列出仍需处理的客户约定、账户和服务。</p><h4>保留办理依据</h4><p>先向登记州核实终止程序、生效日期和代理安排，再按实际情况核对最后一期申报、雇员事项及 IRS 企业税务账户关闭。导出历史材料后再取消外部服务。保留州回执、税务文件和后续联系渠道。</p><p><a href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS · 停止经营的联邦事项</a></p></section><p class="back"><a href="#toc">↑</a></p></article>
+<article id="checklists"><h2>空白核对表</h2>
 <p><a href="https://openllc.app/tools/">在线继续 · 查看六个免费工具</a></p>
 <p><a href="#contents">返回目录</a> · <a href="#glossary">术语表</a></p>
 <p>在本机复制需要的表格，另存到<strong>仓库外的私人目录</strong>。建议用短编号指向加密保存的凭证。不要在表中抄录完整税号、银行账号、证件号或验证码。GitHub 上显示的复选框供阅读，不会替你保存办理进度。</p>
-<h3>A · 一页业务概况</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>A · 一页业务概况</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>问题</th>
@@ -800,8 +788,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>待核实事项</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>哪款产品？公开网址？</td>
 <td></td>
 <td></td>
@@ -846,84 +833,81 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td></td>
 <td></td>
 </tr>
-</tbody>
-</table></div>
-<h3>B · 同口径比较两份报价</h3>
+</tbody></table></div>
+<h2>B · 同口径比较两份报价</h2>
 <p>统一填写美元。第三方报价如果含州费，请先拆出来。未知金额写「待报价」，不要填 0。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>费用</th>
-<th style="text-align:right">自己提交</th>
-<th style="text-align:right">第三方提交</th>
+<th>自己提交</th>
+<th>第三方提交</th>
 <th>报价来源和日期</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>州设立费</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>首次支付处理费</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>首年代理</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>代填、转寄或其他首期服务</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td><strong>首期小计</strong></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>下一年度代理续费</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>年报许可税与支付处理费</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>下一年度可选服务</td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td><strong>续期小计</strong></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <ul>
-<li class="todo">□　询问是否存在自动续费或默认代报，写下取消方式和截止日。</li>
-<li class="todo">□　确认登录账户、原件和后续通知归谁保管。</li>
-<li class="todo">□　另算会计、税务、其他州登记等费用。对比相同期间，不把首年折扣沿用至以后年度。</li>
+<li><input type="checkbox" disabled=""> 询问是否存在自动续费或默认代报，写下取消方式和截止日。</li>
+<li><input type="checkbox" disabled=""> 确认登录账户、原件和后续通知归谁保管。</li>
+<li><input type="checkbox" disabled=""> 另算会计、税务、其他州登记等费用。对比相同期间，不把首年折扣沿用至以后年度。</li>
 </ul>
-<h3>C · 办理跟进</h3>
+<h2>C · 办理跟进</h2>
 <p>每次提交保留一份当时的副本。补件时新增一行，不改写原记录。外部期限和自己希望提前准备的日期分开填。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>事项</th>
@@ -934,8 +918,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>凭证编号</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>州登记</td>
 <td></td>
 <td></td>
@@ -975,41 +958,38 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td></td>
 <td></td>
 </tr>
-</tbody>
-</table></div>
-<h3>D · 收款与所有人往来</h3>
+</tbody></table></div>
+<h2>D · 收款与所有人往来</h2>
 <p><strong>按结算批次对账。</strong> 下表适用于同一币种，换汇需另附兑换记录。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>批次</th>
 <th>币种</th>
-<th style="text-align:right">付款合计</th>
-<th style="text-align:right">退款</th>
-<th style="text-align:right">手续费</th>
-<th style="text-align:right">其他净调整</th>
-<th style="text-align:right">预计结算</th>
-<th style="text-align:right">实收</th>
-<th style="text-align:right">差异</th>
+<th>付款合计</th>
+<th>退款</th>
+<th>手续费</th>
+<th>其他净调整</th>
+<th>预计结算</th>
+<th>实收</th>
+<th>差异</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td></td>
 <td></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
-<td style="text-align:right"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p>预计结算 = 付款合计 − 退款 − 手续费 + 其他净调整。差异 = 实收 − 预计结算。已扣费用不要再减。</p>
 <p><strong>公司与所有人之间的往来单独记录。</strong> 先写事实，不确定的税务归类留给专业人士核对。</p>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -1020,8 +1000,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>待确认事项</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1029,10 +1008,9 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td></td>
 <td></td>
 </tr>
-</tbody>
-</table></div>
-<h3>E · 跨境收付</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+</tbody></table></div>
+<h2>E · 跨境收付</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>环节</th>
@@ -1043,8 +1021,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>依据或退回原因</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>公司付款</td>
 <td></td>
 <td></td>
@@ -1076,15 +1053,14 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td></td>
 <td></td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <ul>
-<li class="todo">□　各经办行确认了账户用途、交易类别和材料要求。</li>
-<li class="todo">□　目标账户只按实际入账汇总，保留中间流水供追溯。</li>
-<li class="todo">□　另行核实个人所得性质、取得时间和申报义务。</li>
+<li><input type="checkbox" disabled=""> 各经办行确认了账户用途、交易类别和材料要求。</li>
+<li><input type="checkbox" disabled=""> 目标账户只按实际入账汇总，保留中间流水供追溯。</li>
+<li><input type="checkbox" disabled=""> 另行核实个人所得性质、取得时间和申报义务。</li>
 </ul>
-<h3>F · 每年复制一次</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>F · 每年复制一次</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>事项</th>
@@ -1095,8 +1071,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>已完成的证据</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>州年报与许可税</td>
 <td></td>
 <td></td>
@@ -1152,14 +1127,14 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td></td>
 <td></td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p><a href="#annual">查看年度说明</a> · <a href="#sources">核对原始资料</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="glossary"><h2>中英文术语速查</h2>
-<p><a href="https://openllc.app/terms/">在线继续 · 查找术语对应的办理步骤</a></p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="glossary"><h2>中英文术语速查</h2>
+<p><a href="#glossary">在线继续 · 查找术语对应的办理步骤</a></p>
 <p>遇到表单先看字段属于谁。公司名称、个人姓名和品牌可能同时出现在同一页。下表用于定位问题，最终以该表本身的定义为准。</p>
-<h3>注册与治理</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>注册与治理</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>英文</th>
@@ -1167,8 +1142,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>核对时看哪里</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>LLC · Limited Liability Company</td>
 <td>有限责任公司</td>
 <td>州登记的实体形式，另查联邦税务分类</td>
@@ -1228,10 +1202,9 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>外地实体登记经营</td>
 <td>既有公司在另一司法辖区经营时需核实的登记</td>
 </tr>
-</tbody>
-</table></div>
-<h3>税号与申报</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+</tbody></table></div>
+<h2>税号与申报</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>英文</th>
@@ -1239,8 +1212,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>常见混淆</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>TIN</td>
 <td>纳税人识别号的统称</td>
 <td>先看要求哪一类号码</td>
@@ -1320,10 +1292,9 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>受益所有权信息</td>
 <td>FinCEN 报告与金融机构审查分别核实</td>
 </tr>
-</tbody>
-</table></div>
-<h3>开户与收款</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+</tbody></table></div>
+<h2>开户与收款</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>英文</th>
@@ -1331,8 +1302,7 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <th>核对时看哪里</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Legal Name</td>
 <td>法定名称</td>
 <td>正式登记文件或身份证明</td>
@@ -1402,22 +1372,21 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>解散文件</td>
 <td>按登记州核实受理条件和生效时间</td>
 </tr>
-</tbody>
-</table></div>
+</tbody></table></div>
 <p><a href="https://www.irs.gov/tin/taxpayer-identification-numbers-tin">IRS 税号分类</a> · <a href="#contents">返回目录</a> · <a href="#sources">官方来源</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="sources"><h2>官方来源与勘误</h2>
+<dl><dt><a href="#answer-path">LLC · 有限责任公司</a></dt><dd>核对公司资料时，先看在哪个州登记、谁是成员，以及成立文件中的公司全名。</dd><dt><a href="#answer-good-standing">Certificate of Good Standing · 州存续证明</a></dt><dd>用于说明公司在出具证明时的州登记状态。收件方可能另有出具时间要求。</dd><dt><a href="#answer-good-standing">Certificate ID · 证书核验编号</a></dt><dd>核验证明文件时使用的标识。查询时要按出具机构提供的入口操作。</dd><dt><a href="#answer-stripe-payout">Trace ID · 银行结算追踪号</a></dt><dd>用来向银行查询具体一笔结算的线索。查账时一并准备币种、金额和日期。</dd><dt><a href="#answer-stripe-refund">ARN · 银行卡退款收单参考号</a></dt><dd>查询银行卡退款进度时可能用到的编号，可以和退款日期、金额一起交给银行查询。</dd><dt><a href="#answer-stripe-accounts">Statement descriptor · 银行卡账单显示名称</a></dt><dd>持卡人在账单上看到的交易名称。最好能让客户识别对应的产品或商家。</dd><dt><a href="#answer-wyoming">Registered Agent · 注册代理</a></dt><dd>在州登记记录中代表公司接收指定文件的个人或机构。选择服务时要看接收范围、转寄方式和续费条件。</dd><dt><a href="#answer-formed">Filing ID · 州登记编号</a></dt><dd>查找州登记记录时使用。核对时，把州政府网站的查询结果与成立文件放在一起看。</dd><dt><a href="#answer-boi">BOI · 受益所有权信息</a></dt><dd>指企业受益所有权相关的信息。银行开户时的资料核验与向 FinCEN 报告是两件事。</dd><dt><a href="#answer-federal">Form 5472 · 关联交易信息申报表</a></dt><dd>用于披露特定关联交易的表格。判断是否涉及时，要核对公司的税务分类和交易记录。</dd><dt><a href="#answer-first">Payout · 向银行结算的款项</a></dt><dd>支付平台把可结算余额转到银行的一笔款项。一次结算可能对应多笔订单、费用或退款。</dd><dt><a href="#answer-received">CP 575 · EIN 分配通知</a></dt><dd>IRS 分配 EIN 时发出的通知。可以用来比对公司全名与税号是否对应。</dd><dt><a href="#answer-prepare">EIN · 雇主识别号</a></dt><dd>美国国税局给经营主体的识别号码。填写时对照 IRS 通知上的主体名称，注意和州登记编号区分。</dd><dt><a href="#answer-tin">TIN · 纳税人识别号</a></dt><dd>税务识别号码的统称。先看表格是在询问个人还是公司，再核对它具体要求哪种号码。</dd><dt><a href="#answer-tin">ITIN · 个人纳税人识别号</a></dt><dd>个人使用的一种美国税务识别号码。填写涉及负责人的栏目时，先核对表格对该栏的说明。</dd><dt><a href="#answer-tin">SSN · 社会保障号码</a></dt><dd>在美国用于识别个人的号码。涉及个人号码的栏目，请直接查看正式表格的填写要求。</dd><dt><a href="#answer-ss4">SS-4 · 申请 EIN 的表格</a></dt><dd>向 IRS 申请 EIN 时用的表格。提交前，核对版本、公司法定名称和负责人信息。</dd><dt><a href="#answer-ss4">Legal name · 法定名称</a></dt><dd>以登记文件中的法定名称为准，注意核对后缀、空格和拼写。</dd><dt><a href="#answer-ss4">Mailing address · 收件地址</a></dt><dd>用于接收信件的地址。先确认信件由谁接收、如何转交。</dd><dt><a href="#answer-ss4">City, state, and ZIP code · 城市、州与邮编</a></dt><dd>核对城市、州和邮编是否与同一栏的街道地址对应。</dd><dt><a href="#answer-ss4">Trade name · 商号</a></dt><dd>对外经营使用的名称，可能与登记文件上的法定名称不同。</dd><dt><a href="#answer-business">Business Description · 业务简介</a></dt><dd>用简短的文字说明卖什么、客户是谁、怎样交付和收费。</dd><dt><a href="#answer-report">Annual Report · 年报</a></dt><dd>这里指公司向注册州提交的年度资料。州年报与联邦税务申报应分别核对。</dd><dt><a href="#answer-agreement">Operating Agreement · 运营协议</a></dt><dd>记录成员、管理方式等内部安排的文件。使用时核对签署人、日期和当前版本。</dd></dl><p class="back"><a href="#toc">↑</a></p></article>
+<article id="sources"><h2>官方来源与勘误</h2>
 <p><a href="https://openllc.app/updates/">在线继续 · 查看公开勘误与版本记录</a></p>
 <p>最近核对日期为 <strong>2026 年 12 月 17 日</strong>。链接可能变更。先确认域名、机构、受理业务和适用地区，再看生效日期或修订月份。准备提交时重新打开原始页面，旧版离线手册不会自动更新。</p>
-<h3>登记、代理与年报</h3>
-<div class="table" tabindex="0" role="region" aria-label="核对表"><table>
+<h2>登记、代理与年报</h2>
+<div class="table" tabindex="0"><table>
 <thead>
 <tr>
 <th>想确认什么</th>
 <th>原始入口</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>是否适合跨州经营</td>
 <td><a href="https://legacy.sba.gov/business-guide/launch-your-business/register-your-business">SBA · Register your business</a></td>
 </tr>
@@ -1437,9 +1406,8 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <td>州政府收费、年报与解散</td>
 <td><a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">收费表</a> · <a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">年报向导</a> · <a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf">解散原表</a></td>
 </tr>
-</tbody>
-</table></div>
-<h3>联邦、税号与变更</h3>
+</tbody></table></div>
+<h2>联邦、税号与变更</h2>
 <ul>
 <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number">IRS · 申请 EIN</a> · <a href="https://www.irs.gov/businesses/employer-identification-number">号码和证明找回</a></li>
 <li><a href="https://www.irs.gov/pub/irs-pdf/fss4.pdf">SS-4 空白表</a> · <a href="https://www.irs.gov/instructions/iss4">同版填写说明</a> · <a href="https://www.irs.gov/filing/where-to-file-your-taxes-for-form-ss-4">邮寄与传真分流</a></li>
@@ -1447,25 +1415,325 @@ ul,ol{padding-left:1.45em}li{margin:9px 0}.todo{list-style:none;margin-left:-1.3
 <li><a href="https://www.irs.gov/instructions/i5472">Form 5472</a> · <a href="https://www.irs.gov/instructions/i1120">Form 1120</a> · <a href="https://www.irs.gov/instructions/i7004">Form 7004</a> · <a href="https://www.irs.gov/forms-pubs/about-form-8822-b">Form 8822-B</a></li>
 <li><a href="https://www.fincen.gov/boi">FinCEN · BOI</a> · <a href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS · 关闭企业</a> · <a href="https://www.irs.gov/businesses/small-businesses-self-employed/if-you-no-longer-need-your-ein">IRS · 停用 EIN</a></li>
 </ul>
-<h3>开户与支付渠道</h3>
+<h2>开户与支付渠道</h2>
 <ul>
 <li>Mercury 的<a href="https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account">开户资格</a>、<a href="https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries">限制地区</a>、<a href="https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents">文件清单</a>、<a href="https://support.mercury.com/hc/en-us/articles/28771757604244-Getting-an-EIN">EIN</a> 和<a href="https://support.mercury.com/hc/en-us/articles/56096756757396-Verifying-your-personal-or-business-address">地址证明</a>。</li>
 <li>Stripe 的<a href="https://stripe.com/global">支持地区</a>、<a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">美国账户</a>、<a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">跨地区申请</a>、<a href="https://stripe.com/legal/restricted-businesses">受限业务</a>、<a href="https://docs.stripe.com/get-started/checklist/website">网站检查</a> 和<a href="https://docs.stripe.com/reports/payout-reconciliation">结算对账</a>。</li>
 </ul>
-<h3>香港账户与内地收付</h3>
+<h2>香港账户与内地收付</h2>
 <ul>
 <li><a href="https://www.hkma.gov.hk/eng/smart-consumers/account-opening/information-required">香港金融管理局 · 开户所需资料</a></li>
 <li><a href="https://www.safe.gov.cn/safe/2022/0818/21330.html">国家外汇管理局 · 个人外汇管理办法</a> · <a href="https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf">经常项目外汇业务指引</a></li>
 <li><a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html">财政部、国家税务总局 · 关于境外所得有关个人所得税政策的公告</a></li>
 </ul>
-<h3>链接打不开或内容冲突</h3>
+<h2>链接打不开或内容冲突</h2>
 <ol>
 <li>从主管机构官网重新进入。Mercury 可在帮助中心搜索 “Gathering your documents” 或 “Getting an EIN”。税务总局可按公告全名搜索。</li>
 <li>检查问的是申请、资格还是最终证明。银行允许先递件和要求最终核验号码是两个阶段。表格换版后，不要只凭旧栏位编号填写。</li>
-<li>仍有出入时先暂停该项操作，保存公开网址、日期、适用范围和具体差异。按<a href="#contribute">贡献说明</a>公开勘误，个人申请资料不要提交到 Issue。</li>
+<li>仍有出入时先暂停该项操作，保存公开网址、日期、适用范围和具体差异。按<a href="https://github.com/openllc-app/openllc/blob/main/CONTRIBUTING.md">贡献说明</a>公开勘误，个人申请资料不要提交到 Issue。</li>
 </ol>
-<p><a href="#contents">返回目录</a> · <a href="#start">项目首页</a></p>
-<p class="back"><a href="#toc">↑ 返回目录</a></p></article><article id="contribute"><h2>参与 OpenLLC</h2>
+<p><a href="#contents">返回目录</a> · <a href="https://github.com/openllc-app/openllc">项目首页</a></p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-bank-and-payments"><h2>从产品到第一笔收款</h2>
+<p><a href="#answer-stripe-vs-paddle">比较 Stripe 和 Paddle，按订单金额与笔数调整费用示例</a></p>
+<p>先选一款已有客户的产品。用一笔订单说明销售方、购买人、交付内容和结算账户之间的关系。整理资料时无需公开客户姓名、付款凭据或银行账号。</p>
+<h2>决定注册前先核对</h2>
+<ul>
+<li><a href="https://stripe.com/global">Stripe 支持地区</a>列的是渠道覆盖范围。再查<a href="https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US">美国账户要求</a>和<a href="https://stripe.com/legal/restricted-businesses">受限业务清单</a>，核实申请人、实际经营地点与产品。美国客户或美国公司都不保证能够开通。</li>
+<li>如果主要经营地与开户地区不同，先比对<a href="https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US">跨地区开户要求</a>。地址、业务或结算银行有疑问时，把实际情况交给渠道确认，再决定是否花钱设立公司。</li>
+</ul>
+<h2>准备企业账户</h2>
+<p>以 Mercury 为例，核实公司登记地、现有或计划中的美国业务、实际经营地址、受益人资料和限制地区。准备成立文件、EIN 证明、身份证明和<a href="#answer-business">英文业务简介</a>。代理地址不能替代实际经营地址。等待 EIN 时可否申请，与最终需要哪些证明分开核对。</p>
+<p><a href="#answer-mercury">逐项核对 Mercury 资格与证明</a> · <a href="#answer-mercury-address">中国住址和地址证明</a> · <a href="#answer-supplement">银行要求补件</a></p>
+<h2>付款、结算和银行到账</h2>
+<ol>
+<li>用未登录的浏览器打开产品页。参照 <a href="#answer-stripe-website">SaaS 订阅页示例</a>走一遍购买和取消流程。按 <a href="https://docs.stripe.com/get-started/checklist/website">Stripe 网站检查清单</a>核对交付、币种、收费周期、客服、取消和退款入口。</li>
+<li>区分测试和正式环境。正式付款成功后，在对应产品下记录订单号、支付标识与原币金额。不要用测试订单代替首笔真实收入。</li>
+<li>按<a href="#answer-first">结算批次</a>核对退款、手续费和银行实收。保留未核实差异。继续查看<a href="#ref-funds-and-ops">资金往来示例</a>。</li>
+</ol>
+<h2>根据款项去向排查</h2>
+<ul>
+<li>已经有两款产品，准备接入同一个账户。先核对<a href="#answer-stripe-accounts">实际销售方和银行卡账单名称</a>。</li>
+<li>客户付款成功，商家的银行账户却没收到钱。先查<a href="#answer-stripe-payout">结算状态与银行追踪号</a>。</li>
+<li>商家发起退款，客户的卡上却没多一笔入账。先查<a href="#answer-stripe-refund">原扣款是否撤销和退款参考号</a>。</li>
+</ul>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-dissolution"><h2>停止经营前的准备</h2>
+<p>当前仅提供退出评估。完整注销办理流程留待后续版本。</p>
+<ol>
+<li>列出仍在履行的订阅、退款、争议、合同和未清账单，记录各项责任人。</li>
+<li>确认关闭各服务前能导出哪些历史记录，分别保存订单、结算、银行、税务及州登记文件。</li>
+<li>到实际注册州的网站查询公司状态与终止手续。Wyoming 公司可从 <a href="https://wyobiz.wyo.gov/">WyoBiz</a> 开始。核实生效条件、代理安排和后续信件去向。</li>
+<li>参阅 <a href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS 关闭企业指引</a>，与专业人士核实最后申报期间、期限、账户和材料保留安排。</li>
+</ol>
+<p>把计划停止日期、实际生效日期和各项确认回执分开记录。删除 OpenLLC 账户不会代替任何外部手续。</p>
+<h2>先选对入口</h2>
+<p><a href="#answer-close">停止经营与公司退出</a> · <a href="https://openllc.app/answers/cancel/">取消平台续费</a> · <a href="https://openllc.app/answers/account/">注销 OpenLLC 账户</a></p>
+<p>若有外国所有人、公司和所有人之间仍有资金或资产往来，请把解散和清算记录一并带给税务专业人士，核实<a href="#answer-federal">最后一期关联交易申报</a>。注销平台账户不会替代公司手续。</p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-ein-and-fax"><h2>EIN 与 Form SS-4 核对</h2>
+<p><a href="#answer-prepare">没有 SSN 或 ITIN，先判断申请渠道</a> · <a href="#answer-wait">已提交但没回音</a> · <a href="#answer-received">通知遗失，查询 CP 575 或 147C</a></p>
+<p><a href="#ein">按顺序阅读 EIN 与税号章节</a></p>
+<h2>手工核对入口</h2>
+<p><a href="https://www.irs.gov/pub/irs-pdf/fss4.pdf">SS-4 原表</a> · <a href="https://www.irs.gov/instructions/iss4">IRS 逐栏填写说明</a> · <a href="https://www.irs.gov/filing/where-to-file-your-taxes-for-form-ss-4">邮寄和传真分流</a></p>
+<p>不要把注册代理所在地、创始人居住地和主要营业地当成同一个地点。若受理路径不清楚，先确认自己的适用条件再发送。收到 IRS 通知后，按<a href="#answer-mercury">银行材料清单</a>区分正式证明和申请副本。</p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-formation"><h2>Wyoming 单人 LLC 注册准备</h2>
+<p><a href="#answer-wyoming-vs-delaware">比较怀俄明州与特拉华州</a> · <a href="#answer-wyoming-llc-cost">核对设立与首轮续费预算</a></p>
+<p>适用于新设普通 Wyoming 单人 LLC。若已有其他州或境外公司，先查是否需要办理外州或外国实体登记。尚未确定注册地时，先做<a href="#answer-path">主体与经营地点核对</a>，不要仅凭注册费选州。</p>
+<h2>自助提交的五个检查点</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>去哪里办理</th>
+<th>通过的标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. 查名</td>
+<td><a href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx">WyoBiz 名称查询</a></td>
+<td>已查全名和关键词，留有备用名称。先查<a href="https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx">网上办理限制</a>，尤其是 A 开头的名称</td>
+</tr>
+<tr>
+<td>2. 选代理</td>
+<td><a href="https://sos.wyo.gov/Business/CommercialRegAgent.aspx">州务卿代理资料</a></td>
+<td>有代理书面同意、准确的名称、州内街道及套间号，知道哪些邮件会被转寄</td>
+</tr>
+<tr>
+<td>3. 对照原表</td>
+<td><a href="https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf">Articles of Organization 与同意书</a></td>
+<td>已区分代理、公司通信和主要办公地址，核对过公开字段和签署身份</td>
+</tr>
+<tr>
+<td>4. 提交</td>
+<td><a href="https://wyobiz.wyo.gov/Business/RegistrationType.aspx">WyoBiz 登记向导</a></td>
+<td>确认符合线上办理要求后才继续。需走纸质流程时按原表说明寄送。两种方式择一</td>
+</tr>
+<tr>
+<td>5. 查结果</td>
+<td><a href="#answer-formed">核对回执与补件</a></td>
+<td>保存已交副本、付款凭证和登记结果。确认登记编号及日期后再录入公司档案</td>
+</tr>
+</tbody></table></div>
+<p><a href="https://openllc.app/answers/wyoming/steps/name/">按步骤跟着做</a> · <a href="https://sos.wyo.gov/Business/docs/BusinessFees.pdf">查看州政府收费表</a></p>
+<p>如果开户时对方另要 Certificate of Good Standing，先看<a href="#answer-good-standing">如何用 Filing ID 免费生成州存续证明</a>，已有证书则可<a href="#answer-good-standing">用 Certificate ID 核验</a>。</p>
+<h2>比较两份报价</h2>
+<p>以网上新设普通 LLC 为例，州费 100 美元，按 WyoBiz 当前公布的 2.4% 刷卡费率另付 2.40 美元。若单独购买首年 25 美元的代理服务，三项共 127.40 美元。该算例没有包含额外转寄、年报代办、代理续费或其他服务。收费可能变化，以提交时的页面为准。</p>
+<p>请把服务商报价中的州费、支付处理费和代理费拆开。核对是否自动加入代办、何时扣款、怎样取消，以及谁能取得原始申请和登记文件。<a href="#answer-compare">对比自助与第三方</a></p>
+<h2>成立之后</h2>
+<p>核对<a href="#answer-agreement">运营协议草稿</a>、<a href="#ref-ein-and-fax">EIN</a>、<a href="#ref-tax-compliance">年报与关联交易</a>。<a href="https://www.fincen.gov/boi">FinCEN 现行说明</a>区分在美国设立的实体与境外设立后在美国登记的实体。银行受益人核验仍需另做。</p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-funds-and-ops"><h2>从海外收款到境内到账</h2>
+<p><a href="#answer-china-transfer">先核对公司付款依据，再比较直汇与经香港的实收</a></p>
+<p>先挑一笔真实订单，按时间核对每一段记录。公司收入到账后，如果还涉及向个人付款，先写下这笔款项的真实用途和依据。</p>
+<h2>核对一笔结算</h2>
+<p>例如两笔订单合计 100 美元，其中退款 10 美元，平台扣费 3 美元。只考虑这三项时，预计结算 87 美元。如果银行显示 85 美元，先把差额 2 美元列为待查，再对照结算批次、换汇记录和银行费用，避免凭猜测填账。</p>
+<h2>跨境前分别问清楚</h2>
+<ol>
+<li><strong>公司账户</strong>　谁是收款人，付款依据是什么，能提供哪些合同、决议、订单和银行凭证？用途或税务处理不明确时，请先向具备相应资质的专业人士确认。</li>
+<li><strong>可选的香港个人账户</strong>　先向银行确认是否接受该付款方、该性质的款项和预期用途。见<a href="#ref-hk-bank">香港账户核对清单</a>。</li>
+<li><strong>境内个人账户</strong>　持真实业务背景向收款行核实能否入账、所需材料、币种、费用及后续手续。向相关专业人士核实申报事项。</li>
+</ol>
+<p>按每一段的付款人、收款人、币种、到账金额、日期及凭证编号逐项对照。任何一段未确认时，先保留待核对状态。OpenLLC 不执行转账，也无法预先确认银行受理或资金路径的合规性。</p>
+<h2>汇入、结汇和个税要分别确认</h2>
+<ul>
+<li><a href="#answer-funds">公司付给个人</a>时，先确认合同、公司决定、付款依据和真实用途。没有依据时，不要为了入账便利把款项写成工资、分红或报销。</li>
+<li><a href="#answer-exchange">个人结汇的便利化额度</a>不等于个人账户可以接收的经营款上限。问收款行是否适用于该账户和业务，不能通过拆分或借用他人额度规避审核。</li>
+<li><a href="#answer-income">境外所得申报</a>要结合个人税收居民身份、所得来源、取得时间和已纳税凭证核对。即使尚未结汇或仍留在境外，也要独立确认。</li>
+</ul>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-glossary"><h2>常用术语速查</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>中文含义</th>
+<th>核对时看什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LLC</td>
+<td>有限责任公司</td>
+<td>实际注册州、成员和公司文件</td>
+</tr>
+<tr>
+<td>Registered Agent</td>
+<td>注册代理</td>
+<td>服务期限、联系地址和转寄范围</td>
+</tr>
+<tr>
+<td>Articles of Organization</td>
+<td>公司成立文件</td>
+<td>公司法定名称和登记记录</td>
+</tr>
+<tr>
+<td>Operating Agreement</td>
+<td>运营协议</td>
+<td>成员、管理方式和签署版本</td>
+</tr>
+<tr>
+<td>EIN</td>
+<td>雇主识别号</td>
+<td>IRS 通知及对应主体</td>
+</tr>
+<tr>
+<td>SS-4</td>
+<td>EIN 申请表</td>
+<td><a href="#ref-ein-and-fax">当期表格和说明</a></td>
+</tr>
+<tr>
+<td>BOI</td>
+<td>受益所有权信息</td>
+<td><a href="https://www.fincen.gov/boi">FinCEN 当前说明</a></td>
+</tr>
+<tr>
+<td>Payout</td>
+<td>渠道结算</td>
+<td>批次、币种与银行到账记录</td>
+</tr>
+<tr>
+<td>Refund</td>
+<td>退款</td>
+<td>原订单和冲抵批次</td>
+</tr>
+<tr>
+<td>Statement</td>
+<td>对账单</td>
+<td>账户、期间和完整交易明细</td>
+</tr>
+</tbody></table></div>
+<p>返回<a href="#ref-intro">按进度开始</a>。</p>
+<h2>容易混淆的编号和文件</h2>
+<ul>
+<li><strong>Filing ID</strong> 用于查州登记，<a href="#answer-received">EIN</a>用来识别联邦税务主体。CP 575 是 IRS 分配号码的通知，Letter 147C 可用于核实已分配号码。</li>
+<li><strong>Form SS-4</strong> 用于申请 EIN。<a href="#answer-federal">Form 5472</a>用于核实某些关联交易申报，不能用申请 EIN 的渠道提交。</li>
+<li><strong>BOI</strong> 是受益所有权信息。<a href="#answer-boi">FinCEN 报告</a>和开户机构要求的受益人资料要分别核实。</li>
+</ul>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-hk-bank"><h2>香港个人账户的可选核对清单</h2>
+<p>先确定个人账户在这笔交易中的用途。若现有账户已能满足需求，可以跳过开户准备。</p>
+<h2>联系银行前</h2>
+<p>整理申请人居住地、开户目的、预计币种、付款方及款项来源。先询问银行如何安全提交材料，避免通过未经核实的链接传递证件。</p>
+<h2>比较两家银行时使用同一组问题</h2>
+<ul>
+<li>是否接受本人的证件、居住地和办理方式？到店前是否需要预约或预审？</li>
+<li>账户能否接收预期付款人汇来的这类款项？需要哪些用途和来源证明？</li>
+<li>账户维护、入账、中转、换汇和转出分别如何收费？报价有效期到哪一天？</li>
+<li>如需转至境内个人账户，汇出行和收款行各自需要哪些资料？出现退汇如何查询？</li>
+</ul>
+<p>记录答复日期、渠道、适用账户类型和待确认条件，再回到<a href="#ref-funds-and-ops">资金往来核对</a>。</p>
+<h2>确认后再决定是否需要中间账户</h2>
+<p>先让香港银行核实个人账户是否接受这笔公司付款，再核实内地银行对下一段入账的要求。若两家银行答复不同，保留原始问题、日期和答复，逐一澄清。资金经过本人香港账户后，仍需说明上游交易与来源。</p>
+<p><a href="https://www.hkma.gov.hk/eng/smart-consumers/account-opening/information-required">香港金融管理局开户资料说明</a> · <a href="#answer-hongkong">香港个人账户核对</a> · <a href="#answer-exchange">内地结汇与材料</a></p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-intro"><h2>按你的进度开始</h2>
+<p>有了产品、准备开通收款时，先记下三件事。谁与客户签约，谁向渠道申请，钱最终结算到谁的账户？如果三者不同，先确认渠道是否支持这种安排，再决定是否需要新公司。</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>现在的情况</th>
+<th>下一步</th>
+<th>核对后应该留下什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>已有订单，需要收款</td>
+<td><a href="#ref-bank-and-payments">核对渠道要求</a></td>
+<td>支持的主体、地区、产品与待补件</td>
+</tr>
+<tr>
+<td>考虑注册美国公司</td>
+<td><a href="#ref-formation">比较 Wyoming 办理方式</a></td>
+<td>费用明细和待核实的条件</td>
+</tr>
+<tr>
+<td>已提交注册申请</td>
+<td>查原申请的状态、通知和回复方式</td>
+<td>申请编号和原始回执</td>
+</tr>
+<tr>
+<td>已有公司</td>
+<td><a href="#ref-ein-and-fax">核对 EIN 记录</a>和<a href="#ref-tax-compliance">年度资料</a></td>
+<td>成立文件、通知、期间与适用事项</td>
+</tr>
+<tr>
+<td>已经收到款</td>
+<td><a href="#ref-funds-and-ops">核对每一段资金往来</a></td>
+<td>订单、结算、到账和差异说明</td>
+</tr>
+<tr>
+<td>准备停止经营</td>
+<td><a href="#ref-dissolution">退出前评估</a></td>
+<td>仍在履行的合同、账单和申报事项</td>
+</tr>
+</tbody></table></div>
+<p>遇到不熟悉的名称，可以查<a href="#ref-glossary">术语表</a>。收到机构通知时，先核实通知来源、要求和期限。产品里的勾选只记录自己的核对进度。</p>
+<h2>付款前值得先算的四笔账</h2>
+<ul>
+<li>已有付费客户，先比较 <a href="#answer-stripe-vs-paddle">Stripe 与 Paddle 的收费和销售责任</a>，按自己的订单数量试算。</li>
+<li>准备设立单人 LLC，先看 <a href="#answer-wyoming-vs-delaware">Wyoming 与 Delaware 的年度义务</a>，再决定公司注册地。</li>
+<li>拿到代理报价，用<a href="#answer-wyoming-llc-cost">从设立到第一次续费的预算</a>核对包内和包外费用。</li>
+<li>公司向本人付款前，先查<a href="#answer-china-transfer">内地直汇和经香港收款分别要确认哪些条件</a>。</li>
+</ul>
+<h2>已有产品，想尽快接收美元付款</h2>
+<p>先读<a href="#answer-assess">接入 Stripe 前的主体自查</a>。如果暂时不能证明地址、经营地点或渠道资格，把问题提交给机构确认。决定新设公司后，再进入<a href="#answer-wyoming">自主注册步骤</a>或<a href="#answer-compare">第三方报价比较</a>。已成立的公司直接核对<a href="#answer-mercury">开户资料</a>。</p>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-references"><h2>如何核对信息来源</h2>
+<p>把办事入口与经验分享分开。查询时记录适用地区、主体、表格版本、查询日期和原始链接。转载文章与当前说明不一致时，向受理方确认。</p>
+<ul>
+<li><a href="https://wyobiz.wyo.gov/">Wyoming 州务卿业务入口</a>　查询州登记、表格与代理信息。</li>
+<li><a href="https://www.irs.gov/businesses/employer-identification-number">IRS EIN</a> 与 <a href="https://www.irs.gov/instructions/iss4">SS-4 说明</a>　核对申请条件和表格版本。</li>
+<li><a href="https://www.irs.gov/forms-pubs/about-form-5472">IRS Form 5472</a>　查看适用说明和修订情况。</li>
+<li><a href="https://www.fincen.gov/boi">FinCEN BOI</a>　核对当前适用范围。</li>
+<li><a href="https://stripe.com/global">Stripe 支持地区</a>　查找对应地区入口，具体资格需进一步核实。</li>
+</ul>
+<p>如收到补件或拒绝通知，先通过机构官网进入自己的申请记录。不要在查询链接、公开评论或项目 Issue 里附上证件、税号、银行信息和通知原件。</p>
+<h2>找不到原页面怎么办？</h2>
+<ul>
+<li>Wyoming 登记可从 <a href="https://wyobiz.wyo.gov/">WyoBiz</a> 的 Business Entity Search、Register a Business 和 Annual Report 进入。核对表格版本、适用州和实体类型。</li>
+<li>Mercury 资料页若出现验证提示，从 <a href="https://support.mercury.com/">Mercury 帮助中心</a> 搜索 Eligibility and requirements、Gathering your documents 或 Getting an EIN。不要复制其他人的开户答案。</li>
+<li><a href="https://www.safe.gov.cn/">国家外汇管理局</a>可搜索《个人外汇管理办法》及《经常项目外汇业务指引》。在<a href="https://www.chinatax.gov.cn/">国家税务总局</a>搜索《关于境外所得有关个人所得税政策的公告》（2020 年第 3 号）。</li>
+<li>机构页面与手册冲突时，暂停该步，记录链接、日期和冲突位置，通过<a href="https://openllc.app/updates/">更新与勘误</a>查看修订或在文章下方报告。请勿附上个人证件、税号或实际回执。</li>
+</ul>
+<p class="back"><a href="#toc">↑</a></p></article>
+<article id="ref-tax-compliance"><h2>日常记录与年度复核</h2>
+<p>先按公司、会计年度和办理事项建档。Wyoming 年报、联邦信息申报和受益所有权报告各有判断条件。完成一项不能证明其他事项已处理。</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>要核对的事项</th>
+<th>先查什么</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wyoming LLC 年报</td>
+<td>WyoBiz 中的 Filing ID、初次登记日期、状态和州内适用资产</td>
+<td><a href="#answer-report">确定日期、许可税和逾期处理</a></td>
+</tr>
+<tr>
+<td>联邦关联交易</td>
+<td>实体税务分类、直接和间接持有人、出资、分配、代付及其他往来</td>
+<td><a href="#answer-federal">核实 Form 5472、形式性 1120 与延期</a></td>
+</tr>
+<tr>
+<td>BOI</td>
+<td>依据美国法律设立，还是境外设立后到美国登记</td>
+<td><a href="#answer-boi">核对 FinCEN 当前范围</a></td>
+</tr>
+<tr>
+<td>地址与负责人变动</td>
+<td>哪些州、联邦及金融机构记录发生变化</td>
+<td><a href="https://www.irs.gov/forms-pubs/about-form-8822-b">IRS Form 8822-B</a> 要求负责人变更在 60 天内报告。不要把所有代理变动都视为负责人变更</td>
+</tr>
+</tbody></table></div>
+<h2>真实业务如何留证</h2>
+<p>例如，创始人先垫付注册费，几个月后公司收到第一笔订阅款。按时间记录两笔交易，标清付款人、收款人、原币金额、业务原因和凭证。即使第一年还没有客户收入，也要带上成立费用和所有人往来核对申报义务。</p>
+<h2>需要特别确认的情况</h2>
+<p>税年不足一年、成员或持股结构变动、作过税务分类选择、注销、逾期或收到 IRS 来信时，先核对适用期间和通知期限，再请专业人士复核。请保留签署件、全部附件、发送记录和后续回执。请勿把提醒日当成法定期限。</p>
+<p><a href="https://wyobiz.wyo.gov/Business/AnnualReport.aspx">州年报入口</a> · <a href="https://www.irs.gov/instructions/i5472">IRS 5472 说明</a> · <a href="https://www.irs.gov/instructions/i1120">IRS 1120 期限</a> · <a href="https://www.fincen.gov/boi">FinCEN BOI</a></p>
+<p class="back"><a href="#toc">↑</a></p></article><article id="contribute"><h2>参与 OpenLLC</h2>
 <p>欢迎补充实操中遇到的卡点、核对官方页面变化，或直接修正一段说明。文档使用简体中文，关键表格名、字段名和官网按钮保留英文，方便读者在原页面定位。</p>
 <h3>先选反馈方式</h3>
 <ul>

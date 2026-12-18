@@ -8,6 +8,10 @@
 
 用 [WyoBiz 企业查询](https://wyobiz.wyo.gov/Business/FilingSearch.aspx)找到公司，记录 Filing ID、Initial Filing 和当前状态，再打开[年报向导](https://wyobiz.wyo.gov/Business/AnnualReport.aspx)。普通 Wyoming LLC 的年报到期日是每年成立周年所在月的第一天。林舟首次年报应看 **2027 年 11 月 1 日**，不要等到 11 月 25 日。
 
+![怀俄明州普通 LLC 年报日期示例，2026 年 11 月 25 日成立，首次年报到期日为 2027 年 11 月 1 日。](figures/anniversary.png)
+
+*图 8-1　按[州年报说明](https://wyobiz.wyo.gov/Business/AnnualReport.aspx)推算的虚构日期。把红字标出的到期日与代理续费日分开记录。*
+
 根据[州务卿费表](https://sos.wyo.gov/Business/docs/BusinessFees.pdf)，许可税取 60 美元与适用州内资产 × 0.0002 中的较高值。按当期工作表识别在该州持有并使用的适用资产，不能拿全球销售额代替。
 
 - 适用资产 10 万美元，计算值 20 美元，取 60 美元。若按 2.4% 网上刷卡费率计算，合计 61.44 美元。

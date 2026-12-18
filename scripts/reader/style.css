@@ -250,3 +250,31 @@ body:has(#online:target) aside a[href="#online"],
 body:has(#contribute:target) aside a[href="#contribute"],
 body:has(#license:target) aside a[href="#license"],
 body:has(#references:target) aside a[href="#references"]{color:var(--rust);font-weight:650;background:#f6f4ef;box-shadow:inset 2px 0 #b85c28;padding-left:10px}
+
+/* Keep the diagram, its source and its non-script zoom control together. */
+.example{margin:24px 0 30px;break-inside:avoid}
+.example .sheet{border:var(--rule);overflow-x:auto;scrollbar-color:#858681 var(--paper);scrollbar-width:thin}
+.example .sheet a,.example img{display:block;width:100%;height:auto}
+.example .sheet a{cursor:zoom-in}
+.example .sheet a:focus-visible{outline-offset:-3px}
+.example figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:15px;font-size:14px;color:var(--gray);line-height:1.65;padding-top:10px}
+.example .zoom,.example .shrink{flex:none;font-weight:550;min-height:32px}
+.example .shrink{display:none}
+@media screen{
+ .sheet:target a{min-width:1000px;cursor:auto}
+ .sheet:target+figcaption .zoom{display:none}
+ .sheet:target+figcaption .shrink{display:block}
+ .sheet:target+figcaption .shrink:before{content:'← 左右滑动 →　';font-weight:400;color:var(--gray)}
+}
+@media screen and (max-width:700px){
+ .example{margin:18px 0 24px}
+ .example figcaption{display:block}
+ .example .zoom,.example .shrink{line-height:40px;min-height:40px}
+}
+@media print{
+ .example{margin:12pt 0}
+ .example .sheet{overflow:visible;max-width:151mm;margin-inline:auto}
+ .example figcaption{font-size:9pt;max-width:151mm;margin:auto;padding-top:5pt}
+ .example .zoom,.example .shrink{display:none}
+ .example img{print-color-adjust:exact}
+}

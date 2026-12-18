@@ -28,6 +28,10 @@
 
 > We offer an online scheduling tool for freelance designers. Customers pay USD 12 per month and access the service through a web browser.
 
+![英文业务介绍逐句拆解，时隙是一款面向自由设计师的预约工具，每月收费 12 美元，通过浏览器交付。](figures/description.png)
+
+*图 4-1　林舟的虚构示例。用红字标出的四个问题检查自己的业务介绍，再把回答与产品网站对照。*
+
 ## 4. 提交后只跟进原申请
 
 把提交日、申请编号、下次查看日期和材料版本记在[表 C](checklists.md#C)。收到补件邮件后，独立登录官方后台，确认通知和截止时间，再逐条回答。

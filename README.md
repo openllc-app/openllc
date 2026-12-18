@@ -1,6 +1,6 @@
 # OpenLLC · 美国单人 LLC 自助手册
 
-[从第一章开始](docs/01-start.md) · [按进度选读](docs/README.md) · [下载离线版 ZIP](https://github.com/openllc-app/openllc/archive/refs/heads/main.zip) · [复制六份核对表](docs/checklists.md)
+[从第一章开始](docs/01-start.md) · [按进度选读](docs/README.md) · [下载离线版 ZIP](https://github.com/openllc-app/openllc/archive/refs/heads/main.zip) · [复制六份核对表](docs/checklists.md) · [看图例](docs/figures/README.md)
 
 一个美国客户愿意每月付你 12 美元。你需要先开公司吗？钱到了 Stripe，怎样确认银行收到多少？公司有了余额，又该怎样向银行说明款项的来由？
 
@@ -15,6 +15,8 @@
 ## 怎么读
 
 每章从一个实际问题出发，依次说明怎么做、常见卡点和完成凭证。读到章末就能进入下一章。遇到具体困难再展开专题，或查[中英文术语](docs/glossary.md)和[官方来源](docs/sources.md)。
+
+**看图操作**　打开[公司地址栏](docs/figures/wy-address.png)、[SS-4 第 7 栏](docs/figures/ss4-fields.png)或[对账示例](docs/figures/payout.png)。图中红字是编者提示，正式办理时请打开对应机构的最新页面或原表。
 
 **离线阅读**　下载 ZIP 并解压，双击根目录的 `openllc-handbook.html`。正文、问答和参考资料都在文件里。无需安装、登录或联网。默认打印正文与实用附录，外部链接需要联网。
 

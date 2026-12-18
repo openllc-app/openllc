@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'">
+<title>OpenLLC 手册图例 · 排版原稿</title>
+<style>
+*{box-sizing:border-box}
+:root{--red:#b12824;--ink:#242421;--line:1px solid #d9d8d1;--ui:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;--serif:Georgia,"Songti SC","Noto Serif CJK SC",serif}
+body{background:#efece5;margin:0;color:var(--ink);font:18px/1.5 var(--ui);font-variant-numeric:tabular-nums}
+figure{width:860px;margin:0 0 30px;background:#fcfbf8;padding:22px 26px 25px;position:relative}
+figcaption{display:flex;gap:12px;align-items:center;font-size:20px;font-weight:650;margin:0 0 19px}
+figcaption::before{content:"";width:22px;height:2px;background:#b85c28}
+figcaption span{margin-left:auto;color:#5d6059;font-size:15px;font-weight:450}
+img{display:block;width:100%}
+.paper{border:var(--line);background:white;padding:10px}
+.side{position:relative;display:grid;grid-template-columns:570px 1fr;align-items:center}
+.notes{position:absolute;inset:0 0 0 598px}
+.note{position:absolute;transform:translateY(-50%);font-size:18px;line-height:1.48;color:var(--red);font-weight:600;white-space:nowrap}
+.note small{display:block;font:450 16px/1.4 var(--ui);margin-top:3px}
+.note::before{content:"";position:absolute;top:50%;right:calc(100% + 10px);width:var(--len,38px);border-top:2px solid}
+.note::after{content:"";position:absolute;right:calc(100% + var(--len,38px));top:calc(50% - 4px);width:8px;height:8px;transform:rotate(45deg);border-left:2px solid;border-bottom:2px solid}
+#wy-address .side{margin-top:22px}
+#wy-address .note{--len:60px}
+#ss4-fields .paper{padding:14px}
+.below{display:flex;color:var(--red);font-weight:600;padding-top:28px}
+.below span{position:relative;padding-left:18px;flex:1}
+.below span::before{content:"";position:absolute;top:-53px;left:42px;height:49px;width:2px;background:var(--red)}
+.below span::after{content:"";position:absolute;top:-53px;left:38px;width:8px;height:8px;transform:rotate(45deg);border-left:2px solid;border-top:2px solid}
+#description .side{grid-template-columns:526px 1fr}
+#description .notes{left:570px}
+#description .paper{padding:18px 22px;font:25px/1.5 var(--serif)}
+#description p{margin:0;padding:8px 0}
+#description p+p{border-top:var(--line)}
+mark{color:inherit;background:transparent;border-bottom:2px solid var(--red)}
+#pricing .paper{padding:0 28px 18px;width:535px}
+#pricing .notes{left:583px}
+#pricing .note{--len:72px}
+.brand{display:flex;align-items:center;gap:9px;border-bottom:var(--line);padding:14px 0 13px;font-size:18px;font-weight:650}
+.brand svg{width:26px;height:26px}
+.brand small{margin-left:auto;font-weight:400;color:#545650}
+.price{font:600 31px/1.5 Georgia,var(--ui);margin:16px 0 4px}
+.price small{font:600 18px var(--ui)}
+#pricing p{margin:5px 0;font-size:16px}
+.cta{display:block;color:white;background:#273c39;text-align:center;border-radius:4px;margin:15px 0 13px;padding:10px 0}
+.support{font-size:15px;color:#46514e;padding-top:9px}
+.ledger{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:5px 22px}
+.ledger div,.ledger data{padding:12px 0;border-bottom:var(--line);display:flex;align-items:baseline;gap:16px}
+.ledger data{font:600 21px/1.35 ui-monospace,Menlo,monospace;justify-content:end}
+.ledger small{color:#5b605d;font-size:16px}
+.ledger .net{font-weight:650;border-top:1px solid var(--ink);border-bottom:0}
+.ledger .bank{background:#eeefe8;border-bottom:0;font-weight:650}
+.ledger .bank small{color:#41453d}
+#payout .notes{left:616px}
+#payout .note{--len:43px}
+.flow{display:grid;grid-template-columns:44px 1fr 155px 162px;align-items:center;padding:0 20px;column-gap:12px}
+.flow>*{padding:14px 0}
+.flow span{font:20px Georgia;color:#636860}
+.flow small{color:#50534c;font-size:16px}
+.flow b{font-weight:620}
+.flow b em{font-style:normal;color:#82877c;padding:0 9px}
+.flow .stop{display:flex;align-items:center;grid-column:1/-1;gap:13px;color:var(--red);padding:5px 0;font-size:18px;font-weight:600}
+.stop:before,.stop:after{content:"";border-top:1px dashed;flex:1}
+.flow .next{border-top:var(--line);grid-column:1/-1;padding:0}
+.flow .quiet{color:#595a55}
+.calendar{display:grid;grid-template-columns:1fr 52px 1fr;gap:15px;align-items:center}
+.calendar .paper{text-align:center;padding:16px 0 14px}
+.calendar .name{font-size:16px;color:#575b52;letter-spacing:.04em}
+.calendar time{display:block;font-size:19px;padding:8px 0}
+time b{font-size:30px;margin-left:7px}
+.calendar small{display:block;font-size:16px;margin:6px auto 0}
+.calendar mark{color:var(--red)}
+.calendar .arrow{text-align:center;font-size:29px}
+.calendar .tip{color:var(--red);font-size:18px;font-weight:650;line-height:1.65}
+</style>
+<figure id="wy-address">
+  <figcaption>三个地址，分别填在哪一栏？<span>Wyoming · 州登记原表节选</span></figcaption>
+  <div class="side"><div class="paper"><img src="excerpts/wy.png" alt="州登记表第 3 至 5 项"></div>
+    <div class="notes">
+      <div class="note" style="top:33%">第 3 项　代理人<small>名称与州内实际地址</small></div>
+      <div class="note" style="top:66%">第 4 项　通信地址<small>公司在哪里收信？</small></div>
+      <div class="note" style="top:88%">第 5 项　主要办公室<small>公司实际在哪里办公？</small></div>
+    </div>
+  </div>
+</figure>
+<figure id="certificate">
+  <figcaption>申请新证书和核验旧证书，用的编号不同<span>WyoBiz · 页面节选</span></figcaption>
+  <div class="side"><div class="paper"><img src="excerpts/cert.png" alt="存续证明页面"></div>
+    <div class="notes">
+      <div class="note" style="top:15%;--len:461px">生成新证书<small>用公司的 Filing ID</small></div>
+      <div class="note" style="top:65%;--len:460px">验证已有证书<small>用文件上的 Certificate ID</small></div>
+    </div>
+  </div>
+</figure>
+<figure id="ss4-fields">
+  <figcaption>成年创始人申请时，先找第 7 栏的下半行<span>IRS · SS-4 · 2026 年 12 月版节选</span></figcaption>
+  <div class="paper"><img src="excerpts/ss4.png" alt="SS-4 表格 1 至 7d 栏"></div>
+  <div class="below"><span>7c　实际负责人的姓名</span><span>7d　按说明选择适用的识别号</span></div>
+</figure>
+<figure id="description">
+  <figcaption>把业务介绍拆成两句话<span>时隙 · 虚构示例</span></figcaption>
+  <div class="side"><div class="paper" lang="en">
+    <p>We offer an <mark>online scheduling tool</mark><br>for <mark>freelance designers</mark>.</p>
+    <p>Customers pay <mark>USD 12 per month</mark> and<br>access the service <mark>through a web browser</mark>.</p>
+  </div>
+  <div class="notes">
+    <div class="note" style="top:20%;--len:138px">产品 · 在线预约工具</div>
+    <div class="note" style="top:38%;--len:259px">客户 · 自由设计师</div>
+    <div class="note" style="top:62%;--len:86px">收费 · 每月 12 美元</div>
+    <div class="note" style="top:80%;--len:60px">交付 · 通过浏览器使用</div>
+  </div></div>
+</figure>
+<figure id="pricing">
+  <figcaption>付款前，客户能看清哪些信息？<span>时隙 · 虚构订阅页</span></figcaption>
+  <div class="side"><div class="paper">
+    <div class="brand"><svg viewBox="0 0 28 28" fill="none" stroke="#273c39" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="22" height="20" rx="4"/><path d="M3 11H25M9 3V7M19 3V7M10 17l3 3 5-5"/></svg>时隙预约<small>Pinehour Studio LLC</small></div>
+    <div class="price">US$12 <small>／月</small></div>
+    <p>个人版 · 付款成功后即可在浏览器中创建预约页。</p>
+    <div class="cta">订阅个人版　·　每月支付 12 美元</div>
+    <p>按月自动续费。可在账户设置中取消，</p>
+    <p>取消后仍可用至当前付费周期结束。</p>
+    <div class="support">退款规则　 ·　 隐私说明　 ·　 联系客服</div>
+  </div>
+  <div class="notes">
+    <div class="note" style="top:9%;--len:51px">标明实际销售方</div>
+    <div class="note" style="top:29%;--len:372px">金额、币种和周期</div>
+    <div class="note" style="top:41%;--len:154px">说明付款后得到什么</div>
+    <div class="note" style="top:74%;--len:200px">写清何时停止续费</div>
+    <div class="note" style="top:90%;--len:249px">给出退款和客服入口</div>
+  </div></div>
+</figure>
+<figure id="payout">
+  <figcaption>批次 P-01　为什么银行只收到 214 美元？<span>时隙 · 虚构账例 · USD</span></figcaption>
+  <div class="side">
+    <div class="paper ledger">
+      <div>客户付款<small>20 笔 × 12 美元</small></div><data>240.00</data>
+      <div>全额退款<small>退款 R-01</small></div><data>− 12.00</data>
+      <div>本批费用<small>假设报表金额</small></div><data>− 14.00</data>
+      <div class="net">预计结算<small>P-01</small></div><data class="net">214.00</data>
+      <div class="bank">银行实收<small>B-01 · 次月到账</small></div><data class="bank">214.00</data>
+    </div>
+    <div class="notes">
+      <div class="note" style="top:12%">先加总付款</div>
+      <div class="note" style="top:40%">扣除退款和费用<small>已扣过的别再减一次</small></div>
+      <div class="note" style="top:69%">拿净额去找流水</div>
+      <div class="note" style="top:88%">差额为 0<small>到账不重复记销售</small></div>
+    </div>
+  </div>
+</figure>
+<figure id="transfer">
+  <figcaption>一笔结算，分三段看凭证<span>林舟的资金记录 · 虚构示例</span></figcaption>
+  <div class="paper flow">
+    <span>01</span><b>支付平台 <em>→</em> 公司账户</b><small>结算单、银行流水</small><b>已到账 214 美元</b>
+    <div class="stop">到这里先停一下，公司为什么要向个人付款？</div>
+    <span>02</span><b>公司账户 <em>→</em> 林舟个人</b><small>付款依据、凭证</small><b class="quiet">待确认，未付款</b>
+    <div class="next"></div>
+    <span>03</span><b>个人资金 <em>→</em> 境内账户</b><small>收款行材料要求</small><b class="quiet">未办理</b>
+  </div>
+</figure>
+<figure id="anniversary">
+  <figcaption>把成立日期换成首次年报提醒<span>Wyoming · 虚构日期</span></figcaption>
+  <div class="calendar">
+    <div class="paper"><span class="name">Initial Filing · 成立登记</span>
+      <time>2026 年 <b>11 月 25 日</b></time>
+      <div class="tip">先找成立月份</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="paper"><span class="name">Annual Report · 首次到期</span>
+      <time>2027 年 <b>11 月 <mark>1 日</mark></b></time>
+      <div class="tip">取当月第一天，别等到 25 日</div>
+    </div>
+  </div>
+</figure>
+</html>

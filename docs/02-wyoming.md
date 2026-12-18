@@ -27,6 +27,10 @@
 - **Mailing Address，第 4 项**　公司实际能收信的地址。确认 IRS 通知到达时谁会通知你。
 - **Principal Office，第 5 项**　公司主要办公地址。林舟在中国办公，不能因购买了代理服务就把代理办公室写成自己的实际办公地。
 
+![Wyoming 登记表第 3 项填代理人及其州内地址，第 4 项填公司通信地址，第 5 项填主要办公地址。](figures/wy-address.png)
+
+*图 2-1　[州登记原表](https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf)第 2 页节选。红字为编者注，先区分地址用途再填表。*
+
 登记信息可能公开。不要在无关栏位或附件中放入证件、个人税号和银行资料。
 
 ## 4. 只提交一次
@@ -38,6 +42,10 @@
 ## 5. 查结果，建立公司档案
 
 回到企业查询，找到公司，逐字比对法定名称，保存 Filing ID、Initial Filing、实际生效日和当前状态。下载州方返回的成立文件，再单独保管运营协议、成员及出资记录。对方另要存续证明时，从[证书入口](https://wyobiz.wyo.gov/Business/ViewCertificate.aspx)用 Filing ID 生成，用 Certificate ID 验真。
+
+![WyoBiz 页面上方 Generate 使用公司的 Filing ID，下方 Validate 使用已有证书的 Certificate ID。](figures/certificate.png)
+
+*图 2-2　[WyoBiz 存续证明页面](https://wyobiz.wyo.gov/Business/ViewCertificate.aspx)节选。红字为编者注。只需使用与你的目的相符的一个入口。*
 
 **常见卡点**　款已扣却查不到公司。先用原申请编号联系州方，收到补正通知就按原申请回复。银行扣款只能证明付款。
 

@@ -39,6 +39,46 @@ def markup(node):
     return html.tostring(node, encoding='unicode', method='html')
 
 
+def embed_figures(root, name):
+    """A figure is a local PNG followed by one caption. No remote resources or scripts."""
+    for image in root.xpath('.//img'):
+        src = image.get('src', '')
+        filename = posixpath.normpath(posixpath.join(posixpath.dirname(name), src))
+        if not re.fullmatch(r'docs/figures/[a-z0-9-]+\.png', filename):
+            raise ValueError('Unsupported figure in ' + name + ': ' + src)
+        path = ROOT / filename
+        if path.resolve() != path or not path.is_file() or path.stat().st_size > 1024 * 1024:
+            raise ValueError('Missing, linked or oversized figure: ' + filename)
+        data = path.read_bytes()
+        if not data.startswith(b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR') or not image.get('alt', '').strip():
+            raise ValueError('PNG and alt text required: ' + filename)
+        wrapper = image.getparent()
+        caption = wrapper.getnext()
+        if (wrapper.tag != 'p' or len(wrapper) != 1 or wrapper.text_content().strip()
+                or caption is None or caption.tag != 'p' or len(caption) != 1 or caption[0].tag != 'em'):
+            raise ValueError('Put the image and its italic caption in separate paragraphs: ' + filename)
+        key = path.stem
+        image.set('src', 'data:image/png;base64,' + base64.b64encode(data).decode())
+        image.set('width', str(int.from_bytes(data[16:20], 'big')))
+        image.set('height', str(int.from_bytes(data[20:24], 'big')))
+        wrapper.tag = 'figure'
+        wrapper.set('class', 'example')
+        wrapper.set('id', 'fig-' + key)
+        panel = html.Element('div', {'class': 'sheet', 'id': 'zoom-' + key, 'tabindex': '0',
+                                     'role': 'region', 'aria-label': image.get('alt')})
+        link = html.Element('a', {'href': '#zoom-' + key, 'title': '放大图片'})
+        link.append(image)
+        panel.append(link)
+        wrapper.append(panel)
+        caption.tag = 'figcaption'
+        caption[0].tag = 'span'
+        for action, prefix, label in [('zoom', 'zoom-', '放大图片'), ('shrink', 'fig-', '恢复原图')]:
+            control = html.Element('a', {'class': action, 'href': '#' + prefix + key})
+            control.text = label
+            caption.append(control)
+        wrapper.append(caption)
+
+
 def render(source, name, level=3):
     source = re.sub(r'<!-- [a-z0-9-]+ -->', '', source)
     source = re.sub(r'^<a id="[A-F]"></a>\s*', '', source, flags=re.M)
@@ -60,6 +100,7 @@ def render(source, name, level=3):
         if u.scheme or u.netloc or target not in TARGETS:
             raise ValueError(f'Unknown link in {name}: {href}')
         el.set('href', '#' + (u.fragment or TARGETS[target]))
+    embed_figures(root, name)
     for table in root.xpath('.//table'):
         headers = table.xpath('thead/tr/th')
         for th in headers:
@@ -183,6 +224,13 @@ def build():
                 contribute=render(contribute, 'CONTRIBUTING.md'),
                 art=base64.b64encode((ASSETS/'cover.webp').read_bytes()).decode(),
                 refs='\n'.join(topic(name, 'references') for name in sorted(TARGETS) if name.startswith('docs/reference/')))
+    # Reuse visible captions so the index stays in chapter order.
+    figures = html.fragment_fromstring(data['chapters'], create_parent='div').xpath('.//figure')
+    data['illustration_count'] = len(figures)
+    data['illustrations'] = ''.join(
+        f'<a href="#{fig.get("id")}">{escape(fig.xpath("figcaption/span")[0].text_content())}</a>'
+        for fig in figures
+    )
     result = Template(raw('scripts/reader/template.html')).substitute(data) + '\n'
     doc = html.fromstring(result)
     ids = doc.xpath('//@id')
@@ -191,11 +239,16 @@ def build():
     for href in doc.xpath('//a/@href'):
         if not (href.startswith(('https://', 'mailto:')) or href.startswith('#') and href[1:] in ids):
             raise ValueError('Broken link: ' + href)
-    if doc.xpath('//script|//iframe|//link|//object|//form|//img[not(starts-with(@src,"data:image/webp;base64,"))]'):
+    if doc.xpath('//script|//iframe|//link|//object|//form') or any(
+        not src.startswith(('data:image/webp;base64,', 'data:image/png;base64,')) for src in doc.xpath('//img/@src')
+    ):
         raise ValueError('Offline document may not load active or remote content')
     for n in doc.xpath('//a[@href]'):
         if n.get('href').startswith('https://') and not urlsplit(n.get('href')).hostname:
             raise ValueError('Missing link host')
+    examples = {node.get('id') for node in doc.xpath('//figure[@class="example"]')}
+    if examples != {'fig-' + path.stem for path in (DOCS / 'figures').glob('*.png')}:
+        raise ValueError('A figure is missing from the handbook')
     if len(doc.xpath('//section[starts-with(@id, "answer-")]')) != len(list((DOCS/'answers').glob('*.md'))):
         raise ValueError('Orphaned answers')
     return result

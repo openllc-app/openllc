@@ -52,3 +52,12 @@
 [查看美国账户申请条件](https://openllc.app/answers/stripe/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_guide) · [按现有收款情况生成清单](https://openllc.app/start/pay/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=05_payments_action)
 
 [← 企业开户](04-banking.md) · [目录](README.md) · [下一章 · 记账与对账 →](06-books.md)
+
+## 本章问答
+
+- [核对美国 Stripe 申请条件](answers/stripe.md)
+- [准备网站审核](answers/stripe-website.md)
+- [多产品与账户安排](answers/stripe-accounts.md)
+- [核对第一笔收款](answers/first.md)
+- [追踪未到账的结算款](answers/stripe-payout.md)
+- [核对退款进度](answers/stripe-refund.md)

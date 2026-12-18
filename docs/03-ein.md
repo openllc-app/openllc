@@ -48,3 +48,11 @@
 [选择 EIN 申请方式](https://openllc.app/answers/prepare/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_guide) · [手动核对 SS-4 栏位](https://openllc.app/tools/ss4/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=03_ein_action)
 
 [← 注册](02-wyoming.md) · [目录](README.md) · [下一章 · 企业开户 →](04-banking.md)
+
+## 本章问答
+
+- [辨认三种美国税号](answers/tin.md)
+- [申请 EIN](answers/prepare.md)
+- [填写 SS-4](answers/ss4.md)
+- [追踪 EIN 申请](answers/wait.md)
+- [补办 EIN 确认文件](answers/received.md)

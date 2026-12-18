@@ -61,3 +61,12 @@
 [按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://openllc.app/tools/cost/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)
 
 [← 收款需求](01-start.md) · [目录](README.md) · [下一章 · EIN 与 SS-4 →](03-ein.md)
+
+## 本章问答
+
+- [设立与首轮续费预算](answers/wyoming-llc-cost.md)
+- [自主办理和代理报价](answers/compare.md)
+- [自主注册 Wyoming LLC](answers/wyoming.md)
+- [成立文件核对](answers/formed.md)
+- [起草运营协议](answers/agreement.md)
+- [存续证明与验真](answers/good-standing.md)

@@ -43,3 +43,8 @@
 [核对结算批次与银行实收](https://openllc.app/answers/settle/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=06_books_guide) · [在本机记录收支](https://openllc.app/tools/ledger/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=06_books_action)
 
 [← Stripe 收款](05-payments.md) · [目录](README.md) · [下一章 · 资金回国 →](07-funds.md)
+
+## 本章问答
+
+- [Stripe 与银行对账](answers/settle.md)
+- [多产品费用分摊](answers/products.md)

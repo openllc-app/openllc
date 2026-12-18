@@ -39,3 +39,7 @@
 本机备份工具用于保存或读取 OpenLLC 中的记录，无法办理公司解散。
 
 [← 年度维护](08-annual.md) · [目录](README.md) · [复制核对表 →](checklists.md)
+
+## 本章问答
+
+- [注销前核对事项](answers/close.md)

@@ -1,0 +1,170 @@
+[
+  {
+    "en": "LLC",
+    "cn": "有限责任公司",
+    "article": "path",
+    "section": "compare",
+    "meaning": "核对公司资料时，先看在哪个州登记、谁是成员，以及成立文件中的公司全名。"
+  },
+  {
+    "en": "Certificate of Good Standing",
+    "cn": "州存续证明",
+    "article": "good-standing",
+    "section": "generate",
+    "meaning": "用于说明公司在出具证明时的州登记状态。收件方可能另有出具时间要求。"
+  },
+  {
+    "en": "Certificate ID",
+    "cn": "证书核验编号",
+    "article": "good-standing",
+    "section": "validate",
+    "meaning": "核验证明文件时使用的标识。查询时要按出具机构提供的入口操作。"
+  },
+  {
+    "en": "Trace ID",
+    "cn": "银行结算追踪号",
+    "article": "stripe-payout",
+    "section": "trace",
+    "meaning": "用来向银行查询具体一笔结算的线索。查账时一并准备币种、金额和日期。"
+  },
+  {
+    "en": "ARN",
+    "cn": "银行卡退款收单参考号",
+    "article": "stripe-refund",
+    "section": "arn",
+    "meaning": "查询银行卡退款进度时可能用到的编号，可以和退款日期、金额一起交给银行查询。"
+  },
+  {
+    "en": "Statement descriptor",
+    "cn": "银行卡账单显示名称",
+    "article": "stripe-accounts",
+    "section": "brand",
+    "meaning": "持卡人在账单上看到的交易名称。最好能让客户识别对应的产品或商家。"
+  },
+  {
+    "en": "Registered Agent",
+    "cn": "注册代理",
+    "article": "wyoming",
+    "section": "agent",
+    "meaning": "在州登记记录中代表公司接收指定文件的个人或机构。选择服务时要看接收范围、转寄方式和续费条件。"
+  },
+  {
+    "en": "Filing ID",
+    "cn": "州登记编号",
+    "article": "formed",
+    "section": "name",
+    "meaning": "查找州登记记录时使用。核对时，把州政府网站的查询结果与成立文件放在一起看。"
+  },
+  {
+    "en": "BOI",
+    "cn": "受益所有权信息",
+    "article": "boi",
+    "section": "domestic",
+    "meaning": "指企业受益所有权相关的信息。银行开户时的资料核验与向 FinCEN 报告是两件事。"
+  },
+  {
+    "en": "Form 5472",
+    "cn": "关联交易信息申报表",
+    "article": "federal",
+    "section": "scope",
+    "meaning": "用于披露特定关联交易的表格。判断是否涉及时，要核对公司的税务分类和交易记录。"
+  },
+  {
+    "en": "Payout",
+    "cn": "向银行结算的款项",
+    "article": "first",
+    "section": "batch",
+    "meaning": "支付平台把可结算余额转到银行的一笔款项。一次结算可能对应多笔订单、费用或退款。"
+  },
+  {
+    "en": "CP 575",
+    "cn": "EIN 分配通知",
+    "article": "received",
+    "section": "original",
+    "meaning": "IRS 分配 EIN 时发出的通知。可以用来比对公司全名与税号是否对应。"
+  },
+  {
+    "en": "EIN",
+    "cn": "雇主识别号",
+    "article": "prepare",
+    "section": "entity",
+    "meaning": "美国国税局给经营主体的识别号码。填写时对照 IRS 通知上的主体名称，注意和州登记编号区分。"
+  },
+  {
+    "en": "TIN",
+    "cn": "纳税人识别号",
+    "article": "tin",
+    "section": "terms",
+    "meaning": "税务识别号码的统称。先看表格是在询问个人还是公司，再核对它具体要求哪种号码。"
+  },
+  {
+    "en": "ITIN",
+    "cn": "个人纳税人识别号",
+    "article": "tin",
+    "section": "terms",
+    "meaning": "个人使用的一种美国税务识别号码。填写涉及负责人的栏目时，先核对表格对该栏的说明。"
+  },
+  {
+    "en": "SSN",
+    "cn": "社会保障号码",
+    "article": "tin",
+    "section": "terms",
+    "meaning": "在美国用于识别个人的号码。涉及个人号码的栏目，请直接查看正式表格的填写要求。"
+  },
+  {
+    "en": "SS-4",
+    "cn": "申请 EIN 的表格",
+    "article": "ss4",
+    "section": "edition",
+    "meaning": "向 IRS 申请 EIN 时用的表格。提交前，核对版本、公司法定名称和负责人信息。"
+  },
+  {
+    "en": "Legal name",
+    "cn": "法定名称",
+    "article": "ss4",
+    "section": "legal",
+    "meaning": "以登记文件中的法定名称为准，注意核对后缀、空格和拼写。"
+  },
+  {
+    "en": "Mailing address",
+    "cn": "收件地址",
+    "article": "ss4",
+    "section": "address",
+    "meaning": "用于接收信件的地址。先确认信件由谁接收、如何转交。"
+  },
+  {
+    "en": "City, state, and ZIP code",
+    "cn": "城市、州与邮编",
+    "article": "ss4",
+    "section": "address",
+    "meaning": "核对城市、州和邮编是否与同一栏的街道地址对应。"
+  },
+  {
+    "en": "Trade name",
+    "cn": "商号",
+    "article": "ss4",
+    "section": "legal",
+    "meaning": "对外经营使用的名称，可能与登记文件上的法定名称不同。"
+  },
+  {
+    "en": "Business Description",
+    "cn": "业务简介",
+    "article": "business",
+    "section": "question",
+    "meaning": "用简短的文字说明卖什么、客户是谁、怎样交付和收费。"
+  },
+  {
+    "en": "Annual Report",
+    "cn": "年报",
+    "article": "report",
+    "section": "date",
+    "meaning": "这里指公司向注册州提交的年度资料。州年报与联邦税务申报应分别核对。"
+  },
+  {
+    "en": "Operating Agreement",
+    "cn": "运营协议",
+    "article": "agreement",
+    "section": "match",
+    "meaning": "记录成员、管理方式等内部安排的文件。使用时核对签署人、日期和当前版本。"
+  }
+]

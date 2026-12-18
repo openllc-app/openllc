@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "chapters": [
+    {
+      "id": "assess",
+      "title": "收款评估与主体选择",
+      "summary": "核对现有产品、经营主体和收款条件。",
+      "short": "收款与主体选择",
+      "file": "01-start.md",
+      "articles": [
+        "assess",
+        "stripe-vs-paddle",
+        "path",
+        "wyoming-vs-delaware"
+      ]
+    },
+    {
+      "id": "register",
+      "title": "注册准备与成立",
+      "summary": "从选州、查名和代理同意书，到提交、核实登记与保存原件。",
+      "short": "公司注册与成立",
+      "file": "02-wyoming.md",
+      "articles": [
+        "wyoming-llc-cost",
+        "compare",
+        "wyoming",
+        "formed",
+        "agreement",
+        "good-standing"
+      ]
+    },
+    {
+      "id": "ein",
+      "title": "EIN 与经营准备",
+      "summary": "按进度查看申请、填写、等待和归档。",
+      "short": "EIN 与税号",
+      "file": "03-ein.md",
+      "articles": [
+        "tin",
+        "prepare",
+        "ss4",
+        "wait",
+        "received"
+      ]
+    },
+    {
+      "id": "bank",
+      "title": "企业开户",
+      "summary": "先核开户资格、地址和证明文件，再准备英文业务简介及补件。",
+      "short": "企业银行开户",
+      "file": "04-banking.md",
+      "articles": [
+        "mercury",
+        "mercury-address",
+        "business",
+        "supplement"
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Stripe 收款、结算与退款",
+      "summary": "从准备网站和区分产品账户开始，跟踪客户付款、银行结算与银行卡退款。根据钱应当到谁的账户，选择对应的查询步骤。",
+      "short": "Stripe 收款",
+      "file": "05-payments.md",
+      "articles": [
+        "stripe",
+        "stripe-website",
+        "stripe-accounts",
+        "first",
+        "stripe-payout",
+        "stripe-refund"
+      ]
+    },
+    {
+      "id": "books",
+      "title": "经营与记账",
+      "summary": "从客户付款追溯到结算和银行入账。",
+      "short": "经营与记账",
+      "file": "06-books.md",
+      "articles": [
+        "settle",
+        "products"
+      ]
+    },
+    {
+      "id": "funds",
+      "title": "资金回国",
+      "summary": "区分公司向个人付款、香港中转、境内到账、结汇和个税申报。",
+      "short": "资金回国",
+      "file": "07-funds.md",
+      "articles": [
+        "funds",
+        "china-transfer",
+        "hongkong",
+        "exchange",
+        "income",
+        "arrival"
+      ]
+    },
+    {
+      "id": "annual",
+      "title": "年度维护",
+      "summary": "分开核对州年报、联邦关联交易申报和受益所有权信息报告。",
+      "short": "年度维护与合规",
+      "file": "08-annual.md",
+      "articles": [
+        "report",
+        "federal",
+        "boi",
+        "calendar"
+      ]
+    },
+    {
+      "id": "exit",
+      "title": "变更与退出",
+      "summary": "区分公司变更、停止服务与关闭账户。",
+      "short": "变更与退出",
+      "file": "09-exit.md",
+      "articles": [
+        "close"
+      ]
+    }
+  ]
+}

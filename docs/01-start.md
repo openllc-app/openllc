@@ -51,3 +51,10 @@
 [核对 Stripe 支持范围](https://openllc.app/answers/assess/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_guide) · [做一次收款自查](https://openllc.app/tools/check/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_action)
 
 [返回目录](README.md) · [下一章 · Wyoming 自助注册 →](02-wyoming.md)
+
+## 本章问答
+
+- [接入 Stripe 需要美国公司吗](answers/assess.md)
+- [Stripe 与 Paddle 的选择](answers/stripe-vs-paddle.md)
+- [注册前的准备](answers/path.md)
+- [如何选择注册州](answers/wyoming-vs-delaware.md)

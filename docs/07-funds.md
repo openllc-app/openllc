@@ -51,3 +51,12 @@
 [核对付款依据和账户用途](https://openllc.app/answers/funds/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_guide) · [整理资金回国资料清单](https://openllc.app/tools/funds/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=07_funds_action)
 
 [← 对账](06-books.md) · [目录](README.md) · [下一章 · 年度合规 →](08-annual.md)
+
+## 本章问答
+
+- [资金回国所需材料](answers/funds.md)
+- [直汇与香港路径](answers/china-transfer.md)
+- [核实香港个人账户用途](answers/hongkong.md)
+- [个人购汇与结汇额度](answers/exchange.md)
+- [境外收入与税务核对](answers/income.md)
+- [核对最终实收金额](answers/arrival.md)

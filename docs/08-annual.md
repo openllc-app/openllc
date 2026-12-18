@@ -48,3 +48,10 @@
 [核对关联交易与申报范围](https://openllc.app/answers/federal/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=08_annual_guide) · [按已有公司进度开始](https://openllc.app/start/existing/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=08_annual_action)
 
 [← 资金回国](07-funds.md) · [目录](README.md) · [下一章 · 退出与归档 →](09-exit.md)
+
+## 本章问答
+
+- [怀俄明州年报](answers/report.md)
+- [Form 5472 申报核对](answers/federal.md)
+- [BOI 申报范围](answers/boi.md)
+- [设置合规提醒](answers/calendar.md)

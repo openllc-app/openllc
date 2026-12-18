@@ -1,60 +1,50 @@
-# 01 · 先确认收款需求，再决定是否注册
+# 01 · 先确认谁收款，再决定要不要开公司
 
-**本章要做完的事**是写下一项有依据的决定。可以沿用现有主体、继续评估新公司，也可以先暂停申请。美国客户、美元定价、美国银行账户和美国公司是四个独立条件。
+**本章目标**　把一笔订单说清楚，决定下一步是询问支付平台、比较其他渠道，还是准备注册。暂时不用付钱。
 
-## 先用一张订单还原业务
+> **林舟的订单**　林舟住在中国内地，做了一款给自由设计师用的预约软件「时隙」。一位美国客户愿意每月付 12 美元，问能不能刷卡。林舟想用 Stripe，但还没有公司。这是贯穿全书的虚构案例。
 
-假设你在中国开发一款面向设计师的排期工具，每月收费 12 美元。先写下客户从哪里找到产品、谁与客户签约、谁收款、由谁提供退款。已有平台代收时，查看合同和客户收据上的销售方，再判断换渠道后哪些责任要由自己承担。
+## 1. 写下三个名字
 
-| 要回答的问题 | 可用证据 | 容易混淆的地方 |
-| --- | --- | --- |
-| 谁是法律上的销售方？ | 服务协议、收据、合同 | 网站品牌和销售方可能不同 |
-| 主营业务在哪里开展？ | 真实办公地点、团队与交付方式 | 客户所在地不能代替经营地点 |
-| 谁申请支付服务？ | 申请账户的国家、主体类型、代表人 | 创始人身份与公司注册地分开核实 |
-| 钱结算给谁？ | 户名、币种、银行所在地区和支持的账户类型 | 能接收转账不代表支付渠道接受这个账户 |
+打开一张真实订单。还没收款时，就用报价邮件，标明哪些是计划。把以下三项填入[表 A · 业务概况](checklists.md#A)。
 
-## 先验证最难满足的条件
+- **销售方**。客户和谁签约？由谁开具凭证、承担退款？林舟目前以个人名义报价。
+- **产品名**。客户在网站和账单上认得什么名字？这里是「时隙」。
+- **收款人**。准备由谁申请支付服务，结算给谁？林舟还没确定，先写「待定」。
 
-以 Stripe 为例，按顺序查看[支持地区](https://stripe.com/global)、[美国账户条件](https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US)、[跨地区申请要求](https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US)和[受限业务](https://stripe.com/legal/restricted-businesses)。对于不明确的情况，先说明事实，再请渠道确认。
+三个名字可以有差别。你需要能解释它们的关系。以后改由公司签约时，还要处理原来的客户约定，不能直接把以前的个人销售记在新公司名下。
 
-可以复制下面的问题，把方括号替换成实际情况。
+## 2. 先问最可能卡住的条件
 
-> I live in [country or region] and operate [product] from [location]. My customers are mainly in [markets]. I am considering a single-member LLC in Wyoming. Which business address, identity and payout account documents would you accept for this setup?
+从 [Stripe 支持地区](https://stripe.com/global) 开始，再看[美国账户条件](https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account?locale=en-US)、[跨地区申请要求](https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-another-country?locale=en-US)和[受限业务](https://stripe.com/legal/restricted-businesses)。把客户所在地、创始人居住地、实际经营地和拟开户地区分开写。客户在美国、愿意付美元，都不能单独决定你能开哪种账户。
 
-不要用虚构的美国办公室、员工或交易来补齐申请。若无法提供某项证明，询问是否有适用的替代材料，保留答复日期和适用条件。
+林舟把下面的问题发给渠道。换成你自己的真实情况再问。
 
-## 选择公司形式和州
+> 我在中国内地开发和运营在线预约软件，客户主要在美国。如果由我全资持有的 Wyoming LLC 销售，团队仍在中国，贵方接受这种经营安排吗？需要哪些实际地址、电话、税号及银行证明？目前只有注册代理提供的州内地址。
 
-本手册以单人 LLC 为例。若已有公司、有多名出资人、计划融资、在美国雇人或存放货物，先把持有关系与经营地点列出来，核实其他州的登记和税务事项。可从 [SBA 的登记指引](https://legacy.sba.gov/business-guide/launch-your-business/register-your-business) 和 [IRS 对 LLC 的分类说明](https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc)开始。
+保存答复和日期。渠道要你证明实际经营地点时，注册代理合同只能说明你聘请了代理。如果得不到明确答复，先把这一项留在待办中。
 
-决策时对比至少两个完整年度的支出。把设立费、支付处理费、注册代理、邮件服务、年报许可税、记账与专业服务分开。无法确认的项目保留为「待报价」，不要按零元计算。
+## 3. 选一条能走通的路
 
-以 2026 税年普通 LLC 为例，先看设立与一次年度州费，另列代理、刷卡、加急和专业服务。实际经营地可能另有登记义务。
+**现有主体符合条件**，就优先验证它能否签约、收款和结算。**考虑由平台转售**，先问客户能否接受平台作为账单上的销售方，再比较费用和责任。**确实需要美国公司**，先弄清公司解决哪项问题，还有哪些条件仍要单独满足。
 
-| 州 | 普通设立 | 一次年度义务 |
-| --- | --- | --- |
-| 怀俄明州 | [州费 100 美元](https://sos.wyo.gov/Business/docs/BusinessFees.pdf) | [年报许可税](https://wyobiz.wyo.gov/Business/AnnualReport.aspx)至少 60 美元，按适用资产复核，通常在成立周年所在月的 1 日到期 |
-| 特拉华州 | [州费 110 美元](https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf) | [年度税 400 美元](https://corp.delaware.gov/alt-entitytaxinstructions/)，通常在次年 6 月 1 日前缴清，普通 LLC 无需交该州公司注册部门的年度报告 |
+决定注册前，再看 [SBA 登记指引](https://legacy.sba.gov/business-guide/launch-your-business/register-your-business)和 [IRS 的 LLC 分类说明](https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc)。在哪里开展业务、是否涉及其他州登记、谁持有公司、每年能否负担维护和申报费用，都比单看注册费更重要。若在境内出资或实际经营涉及跨境投资、外汇或税务问题，先就自己的情况咨询有关机构或专业人士。
 
-特拉华州年度税[调整自 2026 年 1 月 1 日生效](https://legis.delaware.gov/BillDetail?legislationId=143069)。若投资人提到 Delaware Corporation，请重新确认实体形式。[比较选州条件与跨州经营情形](https://openllc.app/answers/wyoming-vs-delaware/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=decision_wyoming_vs_delaware)。
+**常见卡点**　只拿到了代理商的开户承诺。请直接向银行和支付平台询问。若证据缺口仍在，暂停注册也是合理结果。
 
-## 离开本章前
+## 本章完成清单
 
-- [ ] 已写明销售方、实际经营地和拟用结算账户。
-- [ ] 已核对产品是否受限制，至少记录一个具体的准入问题及其答复。
-- [ ] 已明确为什么需要新公司，或为什么暂时继续使用现有安排。
+- [ ] 写清销售方、产品名、申请主体和预期结算账户。
+- [ ] 留下渠道要求、已具备的证据和仍待回答的问题。
+- [ ] 写下一句决定及理由。只有确定要新设公司的人才进入下一章。
 
-还没决定时，填写[业务概况表](checklists.md)。已经有公司可以直接看[企业开户](04-banking.md)或[支付接入](05-payments.md)。
+[目录](README.md) · [下一章 · 注册公司 →](02-wyoming.md)
 
-## 在线继续
-
-[核对 Stripe 支持范围](https://openllc.app/answers/assess/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_guide) · [做一次收款自查](https://openllc.app/tools/check/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_action)
-
-[返回目录](README.md) · [下一章 · Wyoming 自助注册 →](02-wyoming.md)
-
-## 本章问答
+## 按需查阅
 
 - [接入 Stripe 需要美国公司吗](answers/assess.md)
 - [Stripe 与 Paddle 的选择](answers/stripe-vs-paddle.md)
 - [注册前的准备](answers/path.md)
 - [如何选择注册州](answers/wyoming-vs-delaware.md)
+
+**在线工具与指引**　[核对 Stripe 支持范围](https://openllc.app/answers/assess/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_guide) · [做一次收款自查](https://openllc.app/tools/check/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=01_start_action)

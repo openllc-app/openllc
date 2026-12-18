@@ -2,7 +2,9 @@
 
 [在线继续 · 查看公开勘误与版本记录](https://openllc.app/updates/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=docs_sources)
 
-最近核对日期为 **2026 年 12 月 17 日**。链接可能变更。先确认域名、机构、受理业务和适用地区，再看生效日期或修订月份。准备提交时重新打开原始页面，旧版离线手册不会自动更新。
+主线关键资料抽查于 **2026 年 12 月 18 日**。各篇核验范围与日期可能不同。链接可能变更。先确认域名、机构、受理业务和适用地区，再看生效日期或修订月份。准备提交时重新打开原始页面，旧版离线手册不会自动更新。
+
+正文中的报价为算例。公司文件和问答里的核验日期各自独立。使用旧文件时，请先确认表格版本、条款和截止方式。
 
 ## 登记、代理与年报
 
@@ -32,6 +34,8 @@
 - [香港金融管理局 · 开户所需资料](https://www.hkma.gov.hk/eng/smart-consumers/account-opening/information-required)
 - [国家外汇管理局 · 个人外汇管理办法](https://www.safe.gov.cn/safe/2022/0818/21330.html) · [经常项目外汇业务指引](https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf)
 - [财政部、国家税务总局 · 关于境外所得有关个人所得税政策的公告](https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html)
+
+- [个人所得税法 · 第十三条](https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html)
 
 ## 链接打不开或内容冲突
 

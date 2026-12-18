@@ -1,68 +1,55 @@
-# 02 · 在 Wyoming 自主注册单人 LLC
+# 02 · 在 Wyoming 自己注册单人 LLC
 
-适用于在怀俄明州新设的普通 LLC，只有一名成员。已在别处设立、准备到 Wyoming 登记经营的实体，或 Series LLC、DAO 等特殊类型，请先确认应走的程序。
+**本章目标**　完成普通单人 LLC 的州登记，拿到能用于申请 EIN 的成立资料。已有公司的读者可直接从第 5 步开始。外州实体登记、Series LLC 和 DAO 不适用这套步骤。
 
-## 1. 查名并确认提交方式
+> **林舟的选择**　假设林舟已确认拟用的主体结构适合自己的业务，决定使用虚构名称 Pinehour Studio LLC。产品仍叫「时隙」。以下只演示办理方法，不代表名称可用、公司已获批或银行会接受申请。
 
-打开 [WyoBiz 企业查询](https://wyobiz.wyo.gov/Business/FilingSearch.aspx)。先搜拟用全名，再去掉后缀搜核心词，检查相近名称和不同拼写。准备一个备选名称。名称要包含州认可的实体标识，例如 LLC。
+## 1. 先算两笔钱
 
-查不到同名记录不能保证名称获准。提交前再看 [WyoBiz 网上登记说明](https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx)。当前页面提示，以字母 A 开头的名称需走纸质人工审核。遇到该类限制时，不要为了绕过页面提示反复创建申请。
+打开[州政府费表](https://sos.wyo.gov/Business/docs/BusinessFees.pdf)和[网上登记说明](https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx)，在[表 B](checklists.md#B)把州费与服务报价分开填。普通 LLC 设立费为 100 美元，网上支付处理费为 2.4%，最低 1 美元。以下按网上刷卡、初次代理报价 25 美元、首次年报按最低许可税计算。
 
-## 2. 确认代理和地址
+- **现在付**　100 + 2.40 + 25 = **127.40 美元**。25 美元是虚构报价，未包括转寄等服务。
+- **首次州年报**　首次州年报 60 + 1.44 = **61.44 美元**，另加代理续费和适用的税务等成本。实际年报金额见[第八章](08-annual.md)。
 
-通过[州务卿的注册代理资料](https://sos.wyo.gov/Business/CommercialRegAgent.aspx)核对资格。要求代理提供法定名称、州内实际街道和套间号、书面同意文件、服务清单和续费条件。与代理确认是否接收税务来函、普通信件和快递，扫描、转寄或保留原件怎么收费。
+先看套餐中是否已经包含州费。把续费价格、默认续订和取消期限单列。以上两笔都不代表经营一年的全部成本。
 
-拿出 [Articles of Organization 及代理同意书原表](https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf)，将三种地址分栏核对。
+## 2. 查名，再选提交方式
 
-| 原表 | 对应信息 | 核对方法 |
-| --- | --- | --- |
-| 第 3 项 · Registered Agent | 注册代理名称与 Wyoming 实际地址 | 对照代理提供的资料，不能只写邮政信箱或投递箱 |
-| 第 4 项 · Mailing Address | 公司能收到邮件的地址 | 确认收件人、可处理的信件和转寄方式 |
-| 第 5 项 · Principal Office | 公司的主要办公地址 | 按实际情况填写，不能仅因购买了代理服务就直接复用其地址 |
+在 [WyoBiz 企业查询](https://wyobiz.wyo.gov/Business/FilingSearch.aspx) 输入拟用全名，再去掉 LLC 后缀搜核心词和常见拼写，留一个备选名。查不到同名也要等州政府审查。名称须含允许的实体标识。
 
-进入[登记向导](https://wyobiz.wyo.gov/Business/RegistrationType.aspx)时，请先读公开信息提示。不要把护照号、个人税号、银行卡信息或与登记无关的资料写进公开栏位或附件。
+查看登记说明中的纸质提交限制。州网站目前提示以字母 A 开头的名称须提交纸质文件人工审查。遇到限制，先向州务卿确认路径。
 
-## 3. 比较一份真实报价
+## 3. 取得代理同意，分清三个地址
 
-下表以普通 LLC 在网上提交、注册代理另收每年 25 美元为例。州收费见[州政府费表](https://sos.wyo.gov/Business/docs/BusinessFees.pdf)，网上处理费见[登记说明](https://wyobiz.wyo.gov/Business/RegistrationInstr.aspx)。代理金额是假设报价，未计转寄、额外证明、专业服务和其他州的费用。
+按[州务卿的代理说明](https://sos.wyo.gov/Business/CommercialRegAgent.aspx)选择有资格的注册代理，取得书面同意。问清服务期限、哪些信件可代收、如何转寄原件和紧急通知。打开 [Articles of Organization 及代理同意书](https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesOrganization.pdf)，先在私人副本上试填。
 
-| 项目 | 算法 | 示例金额 |
-| --- | --- | ---: |
-| 州设立费 | 一次 | 100.00 美元 |
-| 网上支付处理费 | 100 × 2.4%，最低 1 美元 | 2.40 美元 |
-| 第一年注册代理 | 按示例报价 | 25.00 美元 |
-| **上述三项合计** | 100 + 2.40 + 25 | **127.40 美元** |
+- **Registered Agent，第 3 项**　填代理法定名称与 Wyoming 实际街道地址，含适用的套间号。仅填邮政信箱不够。
+- **Mailing Address，第 4 项**　公司实际能收信的地址。确认 IRS 通知到达时谁会通知你。
+- **Principal Office，第 5 项**　公司主要办公地址。林舟在中国办公，不能因购买了代理服务就把代理办公室写成自己的实际办公地。
 
-比较套餐时问清政府费用是否包含、代理续费价、是否默认加入年报代办、取消截止日，以及谁持有账户和申请原件。代理续费和州年报分开记，详见[年度维护](08-annual.md)。
+登记信息可能公开。不要在无关栏位或附件中放入证件、个人税号和银行资料。
 
-按最低许可税、两次网上刷卡的假设，设立和首次州年报共 102.40 + 61.44 = 163.84 美元。另加首期代理、代理续费、邮件和适用的税务服务。同一项费用不要既放进套餐又单独计算。[查看逐项预算和报价填写示例](https://openllc.app/answers/wyoming-llc-cost/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=decision_wyoming_llc_cost)。
+## 4. 只提交一次
 
-## 4. 提交前最后一次核对
+进入[登记向导](https://wyobiz.wyo.gov/Business/RegistrationType.aspx)，选择新设的 Limited Liability Company。逐项填写名称、地址、联系人和组织人信息。组织人负责办理成立手续，签字本身不能证明持有权益。确认代理同意、签署权限、生效日和费用，再付款并下载回执。
 
-- [ ] 选择新设实体的正确类型。逐字符比对拟用名称和 LLC 后缀。
-- [ ] 核实注册代理同意、地址、联系人、组织人及签字人身份。组织人是办理设立手续的人，不能仅凭签字推断成员权益。
-- [ ] 核实生效日期、需要公开的字段及费用。无法做出页面要求的声明时先暂停。
-- [ ] 网上和纸质方式只选其一。纸质申请按原表检查签字、代理同意书、付款及寄送要求。原表列出的处理时间为州务卿收件后最多 15 个工作日，另计邮递和补正。
+选择纸质方式时，按当期表格签字，附代理同意书及指定付款材料，寄往表中地址。州表列明收件后处理最长 15 个工作日，邮递和补正另计。不要同时在线再交一份。
 
-## 5. 确认公司真的成立了
+## 5. 查结果，建立公司档案
 
-保存提交副本、付款凭证、申请编号和来信。扣款后查不到结果，先从原申请和州官方记录核实，不要立即重付。需要补正时保留通知、期限、修改前后两个版本和新回执。
+回到企业查询，找到公司，逐字比对法定名称，保存 Filing ID、Initial Filing、实际生效日和当前状态。下载州方返回的成立文件，再单独保管运营协议、成员及出资记录。对方另要存续证明时，从[证书入口](https://wyobiz.wyo.gov/Business/ViewCertificate.aspx)用 Filing ID 生成，用 Certificate ID 验真。
 
-取得正式结果后，记录法定名称、Filing ID、Initial Filing、实际生效日及登记状态。把签署的运营协议与草稿分开保存，另留成员、管理安排和实际出资凭证。以登记记录为依据安排[年报核对](08-annual.md)，再确认是否已有 EIN。
+**常见卡点**　款已扣却查不到公司。先用原申请编号联系州方，收到补正通知就按原申请回复。银行扣款只能证明付款。
 
-### 对方另要 Certificate of Good Standing 怎么办？
+## 本章完成清单
 
-[州务卿在线服务](https://wyobiz.wyo.gov/Business/Default.aspx)提供免费打印和核验。打开[证书页面](https://wyobiz.wyo.gov/Business/ViewCertificate.aspx)，生成新证书时，在 Generate 区输入公司的 Filing ID。已有证书要验真时，在 Validate 区输入文件上的 Certificate ID。先核对收件方要求的文件名称和出具日期，再决定是否需要重新生成。
+- [ ] 已取得正式成立文件，名称、州登记编号和日期相符。
+- [ ] 已保存代理合同、书面同意和实际付款凭证。
+- [ ] 已记下代理续费日与首次州年报日期，并确认是否有人代办 EIN。
 
-[查看查号、下载和核验步骤](https://openllc.app/answers/good-standing/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=case_good_standing)
+[← 收款需求与选州](01-start.md) · [目录](README.md) · [下一章 · 申请 EIN →](03-ein.md)
 
-## 在线继续
-
-[按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://openllc.app/tools/cost/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)
-
-[← 收款需求](01-start.md) · [目录](README.md) · [下一章 · EIN 与 SS-4 →](03-ein.md)
-
-## 本章问答
+## 按需查阅
 
 - [设立与首轮续费预算](answers/wyoming-llc-cost.md)
 - [自主办理和代理报价](answers/compare.md)
@@ -70,3 +57,5 @@
 - [成立文件核对](answers/formed.md)
 - [起草运营协议](answers/agreement.md)
 - [存续证明与验真](answers/good-standing.md)
+
+**在线工具与指引**　[按五个步骤核对设立资料](https://openllc.app/answers/wyoming/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_guide) · [试算注册和续费成本](https://openllc.app/tools/cost/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=02_wyoming_action)

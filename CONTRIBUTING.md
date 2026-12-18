@@ -39,3 +39,18 @@
 - 新增问答时在相应章节末尾加入相对链接，并更新本仓库的 `docs/handbook.json` 目录。文字修订递增问答 `revision` 的末尾序号，仅在重新核实官方依据后更新核验日期。
 - `docs/glossary.md` 是中英文速查表，`docs/terms.json` 是带有原文定位的术语说明。
 - 发布时按本仓库的章节和问答更新 `openllc-handbook.html`，核对内链、来源、许可与打印样式。离线阅读不应加载外部脚本或资源。
+
+## 维护者如何生成离线版
+
+读者直接打开根目录的单文件即可。以下命令只用于维护者从本仓库重新生成手册。建议用 Python 3.9 或更高版本，在仓库外创建虚拟环境。
+
+```sh
+python3 -m venv ../openllc-reader-env
+../openllc-reader-env/bin/python -m pip install -r scripts/requirements.txt
+../openllc-reader-env/bin/python scripts/build_handbook.py
+../openllc-reader-env/bin/python scripts/build_handbook.py --check
+```
+
+九章各保留「本章完成清单」、前后章导航和「按需查阅」。导航放在清单后面，专题的链接顺序对应 `docs/handbook.json`，章末最后一段是在线入口。正文、问答、表格和来源取自 `docs/`，封面、阅读路线的引言、样式与内嵌素材在 `scripts/reader/`。修改版本日期时要区分排版更新与事实核验。
+
+提交生成物前，在断网状态下尝试从章节进入问答并返回，检查手机上的表格和桌面打印预览。默认打印范围是主线、六份核对表、术语表和来源。附录里的专题问答和补充参考保留在 HTML 中。不要把个人填写过的表格提交到仓库。

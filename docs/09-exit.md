@@ -1,45 +1,47 @@
-# 09 · 停止经营、解散与归档
+# 09 · 停止经营时，哪些事要分别收尾？
 
-先确认你想结束什么。关闭一个产品、停止代理续费、注销平台账户、解散 LLC 和停用 IRS 企业税务账户分别由不同机构处理。
+**本章目标**　先决定要停止什么，再列出每个机构还在等的动作。继续经营的人可以把这一章留作备用。
 
-## 先画出依赖关系
+> **林舟的退出预案**　假设两年后，林舟决定停止「时隙」的新订阅。还有用户在已付费服务期内，上一批订单也可能退款。林舟先停掉新销售，保留客服、支付和银行渠道，等未完成事项有了处理方案，再决定公司是否解散。
 
-| 要停止的事项 | 停止前确认 | 容易遗漏 |
-| --- | --- | --- |
-| 一款产品 | 仍在履行的合同、订阅、用户通知和退款安排 | 同一公司下其他产品仍在经营 |
-| 收款渠道 | 待结算款、退款、拒付、准备金和报表下载 | 停止新收款后仍有旧交易调整 |
-| 企业银行账户 | 待收款、待付款、退款及外部费用支付方式 | 提前关户导致缺少收付渠道或历史凭证 |
-| 注册代理或收件服务 | 州登记状态、待接收通知和后续通信地址 | 停止续费不会自动完成解散 |
-| 公司登记 | 管理文件、内部批准、债务清理和适用州手续 | 还在其他州有登记或税务账户 |
+## 1. 明确边界
 
-这些事项相互依赖。先确认何时需要用账户支付费用或接收退款，再决定关停时间。不要照固定顺序一次关闭全部服务。
+只下架一个产品时，检查同一公司是否还经营其他产品。仅关闭一个支付账户、停止代理续费或删除 OpenLLC 账户，都不能代替州层面的公司解散。
 
-## Wyoming 州手续
+复制[表 C](checklists.md#C)。为客户合同、支付平台、银行、代理、各州登记和税务账户各列一行，写明负责人、最早可关闭时间，以及关闭前还要靠它完成什么事。
 
-查[企业当前状态](https://wyobiz.wyo.gov/Business/FilingSearch.aspx)，对照 [Articles of Dissolution 原表](https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf)。当前表格要求实体处于有效且符合良好存续条件的状态，申请人须能确认已满足解散和清算要求。表格列明费用为 60 美元，需按当期说明邮寄，不接受电子邮件提交。
+## 2. 先安排客户和资金
 
-如果已被行政解散、出现争议或尚有未清债务，先向州务卿和专业人士核实适用路径。寄出文件后记录付款、物流与受理结果。正式生效日应以官方记录为准。
+- **客户**　列出最后一次扣费、服务截止日、通知安排、数据导出和退款处理方式。检查自动续费是否按计划终止。
+- **支付平台**　下载订单、结算、退款和争议记录。还有待结算款、拒付或准备金时，问清资金如何处理、谁能继续查报表。
+- **银行与代理**　保留必要的收付、收件和转寄能力。先确定如何支付剩余费用、接收税务信件，再安排关停。
 
-## 联邦及最后一期记录
+## 3. 办理适用的州手续
 
-- 按 [IRS 关闭企业清单](https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business)核实最后一期申报、适用雇员事项、应付款项及记录留存。
-- 将解散、清算分配及所有人往来一并带入[关联交易核对](08-annual.md)。最后一个税年可能不足 12 个月，请重新核实期限。
-- [IRS 关于停用 EIN 的说明](https://www.irs.gov/businesses/small-businesses-self-employed/if-you-no-longer-need-your-ein)指出，已分配的号码会永久关联该实体。核实尚未处理的申报和税款，再按官方要求准备停用申请。寄送当天复核地址与附件。
+查 [Wyoming 登记状态](https://wyobiz.wyo.gov/Business/FilingSearch.aspx)，按运营协议和适用规则保留内部批准、债务安排及清算记录。打开 [Articles of Dissolution 原表](https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf)，逐项检查签署声明。
 
-## 归档和收尾
+当前原表要求公司处于有效且良好存续状态，并满足表内解散和清算要求。费用为 60 美元，按当期指引随付款材料邮寄，不接受电子邮件提交。保留物流和州方结果，以正式记录确认生效日。有其他州登记时，还要分别了解当地退出手续。
 
-请将内部批准记录、州文件、服务终止确认、银行对账单、支付平台导出、税表与附件、付款及投递回执分类保管。每类资料分别确认适用的保存期限。测试备份能否打开，并保留一个可继续接收后续通知的安全渠道。
+已被行政解散、存在争议、未清债务或无法确认签署条件时，先向州务卿和专业人士咨询，不要直接套用这条路径。
 
-**完成标志**是每个涉及的机构均有独立结果或待跟进记录。不要以余额为零、已停止使用网站或本机清单打勾代替正式结果。
+## 4. 单独处理联邦税务和档案
 
-## 在线继续
+对照 [IRS 关闭企业清单](https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business)，确认最后一期报表、应付税款、雇员事项和留存期限。最后一个税年可能不足一年。将实际发生的解散、清算和所有人分配一并交给专业人士复核，回看[第八章](08-annual.md)。
 
-[核对退出前的遗留事项](https://openllc.app/answers/close/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_guide) · [查看本机备份与恢复](https://openllc.app/tools/backup/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_action)
+EIN 一经分配就与该实体永久关联。若不再使用，按 [IRS 停用说明](https://www.irs.gov/businesses/small-businesses-self-employed/if-you-no-longer-need-your-ein)完成应办申报和税款处理，按要求申请停用。不要把这件事和州解散合成同一张申请。
 
-本机备份工具用于保存或读取 OpenLLC 中的记录，无法办理公司解散。
+**常见卡点**　关户后才发现报表无法下载。林舟在关闭任何后台前，先把原始导出和回执放进私人目录，再换一台设备试着打开备份。
 
-[← 年度维护](08-annual.md) · [目录](README.md) · [复制核对表 →](checklists.md)
+## 本章完成清单
 
-## 本章问答
+- [ ] 每个机构都有独立结果或待办，客户退款和后续收信仍有渠道。
+- [ ] 州文件、最后一期账单、银行流水、税表及投递回执已分类归档。
+- [ ] 已验证备份可读，知道谁负责处理后续通知。
+
+[← 年度维护](08-annual.md) · [目录](README.md) · [打开核对表 →](checklists.md)
+
+## 按需查阅
 
 - [注销前核对事项](answers/close.md)
+
+**在线工具与指引**　[核对退出前的遗留事项](https://openllc.app/answers/close/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_guide) · [查看本机备份与恢复](https://openllc.app/tools/backup/?utm_source=github&utm_medium=referral&utm_campaign=llc_handbook&utm_content=09_exit_action)
